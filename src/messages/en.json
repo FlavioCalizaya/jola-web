@@ -536,8 +536,12 @@
     "history": {
       "eyebrow": "Our history",
       "title": "OUR STORY",
-      "pendingTitle": "School history pending confirmation",
-      "pendingBody": "JOLA's official history and milestones will be published here once verified by the school."
+      "paragraphs": [
+        "JOLA is a dream come true: a place where children learn while enjoying the process, without stress, without pressure and in a natural way. A place where the different needs of each child are met, where they feel heard and know that everyone is special in their own way.",
+        "JOLA began during the COVID pandemic, when parents were looking for personalized instruction to keep their children learning and on track in school. This is where we saw the many different struggles of each student: as they are all different, they faced lockdown in their homes in different ways, some better than others. This is where JOLA came in: children needed to feel safe and cared for, both outside and inside their homes, in order to excel in school.",
+        "Thus, our mission was born: to foster our students’ love of learning, encourage them to try new and exciting things, and give them a solid foundation on which to build. Our vision is to develop people of integrity, confidence and responsibility who aspire to reach their full potential by providing them with a welcoming, happy, safe and supportive learning environment in which all are equal and all their achievements are celebrated.",
+        "But not only that: we saw that in this era everything has become digital and our students are all digital natives. We took on the purpose of fulfilling this need as well, becoming the first school in Cochabamba to bring digital tools for students to work with and exploit their natural abilities. Now this is a reality, and we are in constant movement to move forward."
+      ]
     },
     "cta": {
       "title": "COME AND SEE JOLA FOR YOURSELF.",

@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { getPublishedTestimonials } from "@/services/content";
 
+import { Photo } from "../ui/Photo";
 import { Reveal } from "../ui/Reveal";
 import { TestimonialCarousel } from "./TestimonialCarousel";
 
@@ -16,6 +17,17 @@ export async function Testimonials({ locale }: { locale: Locale }) {
       className="relative isolate overflow-hidden bg-navy-deep py-24 text-white lg:py-32"
       id="testimonials"
     >
+      <Photo
+        src="/images/placeholders/story-moments.jpg"
+        alt={t("title")}
+        sizes="100vw"
+        className="absolute inset-0 -z-20 h-full w-full"
+        imageClassName="object-cover"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 -z-10 bg-navy-deep/86"
+      />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-40 top-1/3 size-[28rem] rounded-full border border-white/[0.05]"

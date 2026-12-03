@@ -16,7 +16,8 @@
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
     "db:seed": "prisma db seed",
-    "db:studio": "prisma studio"
+    "db:studio": "prisma studio",
+    "email:test": "node --env-file=.env scripts/test-email.mjs"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"

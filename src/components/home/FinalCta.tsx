@@ -14,7 +14,6 @@ export async function FinalCta() {
       <Photo
         src="/images/placeholders/final-cta.jpg"
         alt={t("alt")}
-        badge={false}
         sizes="100vw"
         className="absolute inset-0 -z-20 h-full w-full"
         imageClassName="object-cover object-center"

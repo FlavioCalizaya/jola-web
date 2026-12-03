@@ -27,7 +27,6 @@ export function PageCta({
       <Photo
         src={image}
         alt={imageAlt}
-        badge={false}
         sizes="100vw"
         className="absolute inset-0 -z-20 h-full w-full"
       />

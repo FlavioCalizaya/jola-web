@@ -536,8 +536,12 @@
     "history": {
       "eyebrow": "Nuestra historia",
       "title": "NUESTRA TRAYECTORIA",
-      "pendingTitle": "Historia institucional por confirmar",
-      "pendingBody": "La historia oficial y los hitos de JOLA se publicarán aquí cuando el colegio los verifique."
+      "paragraphs": [
+        "JOLA es un sueño hecho realidad: un lugar donde los niños aprenden disfrutando el proceso, sin estrés, sin presión y de forma natural. Un lugar donde se atienden las diferentes necesidades de cada niño, donde se sienten escuchados y saben que todos son especiales a su manera.",
+        "JOLA surgió durante la pandemia de COVID, cuando los padres buscaban clases personalizadas para que sus hijos sigieran aprendiendo y al día con la escuela. Allí vimos las múltiples dificultades de cada estudiante: como todos son diferentes, enfrentaron el confinamiento en sus hogares de maneras distintas, algunos mejor que otros. Ahí fue donde JOLA cobró sentido: los niños necesitaban sentirse seguros y cuidados, tanto fuera como dentro de casa, para poder destacarse en la escuela.",
+        "Así nació nuestra misión: fomentar en nuestros estudiantes el amor por el aprendizaje, animarlos a probar cosas nuevas y emocionantes, y darles una base sólida sobre la cual construir. Nuestra visión es formar personas íntegras, seguras y responsables que aspiren a alcanzar su máximo potencial, ofreciéndoles un entorno de aprendizaje acogedor, feliz, seguro y de apoyo, donde todos son iguales y se celebran todos sus logros.",
+        "Pero no solo eso: vimos que en esta era todo se ha vuelto digital y nuestros estudiantes son nativos digitales. Asumimos también el propósito de cubrir esta necesidad, convirtiéndonos en el primer colegio de Cochabamba en incorporar herramientas digitales para que los estudiantes trabajen y potencien sus habilidades naturales. Hoy esto es una realidad y seguimos en constante movimiento para avanzar."
+      ]
     },
     "cta": {
       "title": "VEN A CONOCER JOLA.",

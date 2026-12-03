@@ -103,8 +103,19 @@ export default async function AboutPage({
 
       <section
         id="mission-vision"
-        className="scroll-mt-28 bg-navy-deep py-24 text-white lg:py-32"
+        className="relative isolate scroll-mt-28 overflow-hidden bg-navy-deep py-24 text-white lg:py-32"
       >
+        <Photo
+          src="/images/placeholders/campus-students.jpg"
+          alt={t("missionVision.title")}
+          sizes="100vw"
+          className="absolute inset-0 -z-20 h-full w-full"
+          imageClassName="object-cover"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-navy-deep/82"
+        />
         <div className="shell">
           <Reveal className="max-w-2xl">
             <p className="eyebrow text-gold-soft">{t("missionVision.eyebrow")}</p>
@@ -184,17 +195,29 @@ export default async function AboutPage({
       </section>
 
       <section id="history" className="scroll-mt-28 bg-mist py-24 lg:py-32">
-        <div className="shell grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:gap-20">
-          <Reveal>
-            <p className="eyebrow text-teal-deep">{t("history.eyebrow")}</p>
-            <h2 className="display-lg mt-5 text-navy">{t("history.title")}</h2>
+        <div className="shell grid gap-12 lg:grid-cols-[1fr_1fr] lg:items-center lg:gap-20">
+          <Reveal className="relative">
+            <div className="absolute -right-4 -bottom-4 hidden h-full w-full border border-gold/35 lg:block" />
+            <Photo
+              src="/images/placeholders/story-learning.jpg"
+              alt={t("history.title")}
+              className="relative aspect-[4/5] w-full"
+              sizes="(max-width: 1024px) 100vw, 45vw"
+            />
           </Reveal>
           <Reveal delay={0.08}>
-            <PendingNotice
-              title={t("history.pendingTitle")}
-              body={t("history.pendingBody")}
-              className="bg-white"
-            />
+            <p className="eyebrow text-teal-deep">{t("history.eyebrow")}</p>
+            <h2 className="display-lg mt-5 text-navy">{t("history.title")}</h2>
+            <div className="mt-7 space-y-5">
+              {(t.raw("history.paragraphs") as string[]).map((paragraph) => (
+                <p
+                  key={paragraph}
+                  className="body-lg text-ink-soft first:text-navy first:font-display first:text-2xl first:leading-snug sm:first:text-[1.7rem]"
+                >
+                  {paragraph}
+                </p>
+              ))}
+            </div>
           </Reveal>
         </div>
       </section>

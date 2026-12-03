@@ -1,0 +1,290 @@
+[
+  {
+    "placeholder": "about-hero.jpg",
+    "source": "classmates-working-together-min-scaled.jpg",
+    "confidence": "alta",
+    "note": "Foto de alumnos trabajando juntos"
+  },
+  {
+    "placeholder": "academics-hero.jpg",
+    "source": "SmartBoard.jpg",
+    "confidence": "alta",
+    "note": "Pizarra digital del campus"
+  },
+  {
+    "placeholder": "admissions-hero.jpg",
+    "source": "student4-1.jpg",
+    "confidence": "media",
+    "note": "Imagen ancha usada en el sitio anterior"
+  },
+  {
+    "placeholder": "beyond-arts.jpg",
+    "source": "P1030308-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "beyond-clubs.jpg",
+    "source": "P1020399-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "beyond-community.jpg",
+    "source": "WhatsApp-Image-2022-01-09-at-9.09.49-PM.jpeg",
+    "confidence": "alta",
+    "note": "Foto del campus usada en /campus"
+  },
+  {
+    "placeholder": "beyond-leadership.jpg",
+    "source": "P1030122-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "beyond-music.jpg",
+    "source": "P1030123-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "beyond-sports.jpg",
+    "source": "P1030293-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "campus-arts.jpg",
+    "source": "P1030083-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "campus-classrooms.jpg",
+    "source": "SmartBoard.jpg",
+    "confidence": "alta",
+    "note": "Aula con pizarra digital"
+  },
+  {
+    "placeholder": "campus-music.jpg",
+    "source": "P1020474-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "campus-outdoor.jpg",
+    "source": "P1020401-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "campus-robotics.jpg",
+    "source": "P1030386-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "campus-science.jpg",
+    "source": "P1020468-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "campus-sports.jpg",
+    "source": "P1030304-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "campus-students.jpg",
+    "source": "P1030438-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "contact-hero.jpg",
+    "source": "IMG_20220314_130822-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del colegio"
+  },
+  {
+    "placeholder": "director.jpg",
+    "source": "HISTORY2.jpg",
+    "confidence": "alta",
+    "note": "Retrato usado en /directors-message (536x768)"
+  },
+  {
+    "placeholder": "experience-arts.jpg",
+    "source": "P1030339-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "experience-equestrian.jpg",
+    "source": "P1030482-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "experience-music.jpg",
+    "source": "P1030300-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "experience-robotics.jpg",
+    "source": "P1030301-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "experience-science.jpg",
+    "source": "P1030402-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "experience-sports.jpg",
+    "source": "P1030352-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "final-cta.jpg",
+    "source": "banner1.jpg",
+    "confidence": "media",
+    "note": "Banner institucional"
+  },
+  {
+    "placeholder": "hero-home.jpg",
+    "source": "banner1.jpg",
+    "confidence": "alta",
+    "note": "Banner principal del sitio anterior (1920x821)"
+  },
+  {
+    "placeholder": "journey-early-years.jpg",
+    "source": "play-colors-blots-hands-word.jpg",
+    "confidence": "alta",
+    "note": "Imagen usada en /early-childhood-education"
+  },
+  {
+    "placeholder": "journey-elementary.jpg",
+    "source": "elementary-school-kids-using-tablet-computers-in-59UDPB3.jpg",
+    "confidence": "alta",
+    "note": "Imagen usada en /elementary-middle-education"
+  },
+  {
+    "placeholder": "journey-high.jpg",
+    "source": "interested-students-globe.jpg",
+    "confidence": "media",
+    "note": "Estudiantes con globo terráqueo"
+  },
+  {
+    "placeholder": "journey-middle.jpg",
+    "source": "group-children-colored-t-shirts-sitting-table-with-raised-hands.jpg",
+    "confidence": "alta",
+    "note": "Imagen usada en /elementary-middle-education"
+  },
+  {
+    "placeholder": "life-hero.jpg",
+    "source": "group-children-colored-t-shirts-sitting-table-with-raised-hands.jpg",
+    "confidence": "alta",
+    "note": "Grupo de niños en clase"
+  },
+  {
+    "placeholder": "minds.jpg",
+    "source": "asian-boy-typing-laptop-keyboard-classmates-sitting-table-watching-him-d22..jpg",
+    "confidence": "alta",
+    "note": "Estudiante usando computadora"
+  },
+  {
+    "placeholder": "og-image.jpg",
+    "source": "classmates-working-together-min-scaled.jpg",
+    "confidence": "alta",
+    "note": "Imagen grande (2560x1706) para redes"
+  },
+  {
+    "placeholder": "small-classes.jpg",
+    "source": "classmates-working-together-min1.jpg",
+    "confidence": "alta",
+    "note": "Grupo pequeño de estudiantes"
+  },
+  {
+    "placeholder": "souls.jpg",
+    "source": "play-colors-blots-hands-word.jpg",
+    "confidence": "media",
+    "note": "Manos con colores"
+  },
+  {
+    "placeholder": "stallions.jpg",
+    "source": "P1030478-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "story-learning.jpg",
+    "source": "IMG_20220314_130822-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del colegio"
+  },
+  {
+    "placeholder": "story-moments.jpg",
+    "source": "IMG_20220418_114204-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del colegio"
+  },
+  {
+    "placeholder": "story-stallions.jpg",
+    "source": "P1030445-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "stories-hero.jpg",
+    "source": "P1030083-MIN.jpg",
+    "confidence": "media",
+    "note": "Foto del campus (galería home)"
+  },
+  {
+    "placeholder": "what-makes-jola.jpg",
+    "source": "classmates-working-together-min1.jpg",
+    "confidence": "alta",
+    "note": "Alumnos trabajando juntos"
+  },
+  {
+    "placeholder": "why-bilingual.jpg",
+    "source": "interested-students-globe.jpg",
+    "confidence": "alta",
+    "note": "Globo terráqueo / internacional"
+  },
+  {
+    "placeholder": "why-character.jpg",
+    "source": "play-colors-blots-hands-word.jpg",
+    "confidence": "media",
+    "note": "Actividad creativa"
+  },
+  {
+    "placeholder": "why-personalized.jpg",
+    "source": "classmates-working-together-min1.jpg",
+    "confidence": "media",
+    "note": "Atención小 grupos"
+  },
+  {
+    "placeholder": "why-small-classes.jpg",
+    "source": "group-children-colored-t-shirts-sitting-table-with-raised-hands.jpg",
+    "confidence": "media",
+    "note": "Grupo pequeño en clase"
+  },
+  {
+    "placeholder": "why-steam.jpg",
+    "source": "SmartBoard.jpg",
+    "confidence": "alta",
+    "note": "Tecnología en el aula"
+  },
+  {
+    "placeholder": "why-technology.jpg",
+    "source": "asian-boy-typing-laptop-keyboard-classmates-sitting-table-watching-him-d22..jpg",
+    "confidence": "alta",
+    "note": "Estudiante con computadora"
+  }
+]

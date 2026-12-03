@@ -30,7 +30,6 @@ export async function Hero() {
           src="/images/placeholders/hero-home.jpg"
           alt={t("mediaAlt")}
           priority
-          badge={false}
           sizes="100vw"
           className="absolute inset-0 -z-20 h-full w-full"
           imageClassName="object-cover object-[center_38%]"

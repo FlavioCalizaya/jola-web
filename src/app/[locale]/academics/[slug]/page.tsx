@@ -158,7 +158,6 @@ export default async function AcademicDetailPage({ params }: PageProps) {
         <Photo
           src={image}
           alt={alt}
-          badge={false}
           sizes="100vw"
           className="absolute inset-0 -z-20 h-full w-full"
           imageClassName="object-cover object-center"

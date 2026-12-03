@@ -25,7 +25,6 @@ export function PageHero({
         src={image}
         alt={alt}
         priority
-        badge={false}
         sizes="100vw"
         className="absolute inset-0 -z-20 h-full w-full"
         imageClassName="object-cover"

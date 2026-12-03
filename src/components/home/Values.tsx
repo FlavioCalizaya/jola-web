@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 
 import { Link } from "@/i18n/navigation";
 
+import { Photo } from "../ui/Photo";
 import { Reveal } from "../ui/Reveal";
 
 export async function Values() {
@@ -21,9 +22,20 @@ export async function Values() {
       className="relative isolate scroll-mt-28 overflow-hidden bg-navy-deep py-24 text-white lg:py-32"
       id="values"
     >
+      <Photo
+        src="/images/placeholders/campus-outdoor.jpg"
+        alt={t("title")}
+        sizes="100vw"
+        className="absolute inset-0 -z-20 h-full w-full"
+        imageClassName="object-cover"
+      />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 opacity-30"
+        className="absolute inset-0 -z-10 bg-navy-deep/84"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 -z-10 opacity-40"
         style={{
           backgroundImage:
             "radial-gradient(circle at 70% 50%, rgba(7,139,135,0.35), transparent 50%)",
