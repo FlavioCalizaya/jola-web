@@ -37,7 +37,7 @@ export default async function AdmissionsPage({
 
   const t = await getTranslations("Admissions");
   const home = await getTranslations("Home.Admissions");
-  const visit = await getTranslations("BookVisit");
+  const visit = await getTranslations("PreInscription");
   const common = await getTranslations("Common");
 
   const steps = home.raw("steps") as Array<{

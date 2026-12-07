@@ -3,7 +3,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
-import { VisitForm } from "@/components/forms/VisitForm";
+import { PreInscriptionForm } from "@/components/forms/PreInscriptionForm";
 import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { WhatsAppIcon } from "@/components/ui/SocialIcon";
@@ -25,7 +25,7 @@ export async function generateMetadata({
   });
 }
 
-export default async function BookVisitPage({
+export default async function PreInscriptionPage({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -34,7 +34,7 @@ export default async function BookVisitPage({
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
 
-  const t = await getTranslations("BookVisit");
+  const t = await getTranslations("PreInscription");
   const contact = await getTranslations("Contact.details");
   const direct = await getTranslations("Contact.direct");
   const items = t.raw("aside.items") as string[];
@@ -53,7 +53,7 @@ export default async function BookVisitPage({
       <section className="bg-cream py-20 lg:py-28">
         <div className="shell grid gap-10 lg:grid-cols-[1.45fr_0.55fr] lg:items-start lg:gap-14">
           <Reveal y={18}>
-            <VisitForm />
+            <PreInscriptionForm />
           </Reveal>
 
           <Reveal delay={0.08} className="lg:sticky lg:top-28">

@@ -98,3 +98,114 @@ export const visitStatuses = [
   "COMPLETED",
   "CANCELLED",
 ] as const;
+
+export type PreInscriptionMessages = {
+  studentName: string;
+  birthDate: string;
+  studentIdNumber: string;
+  currentGrade: string;
+  previousSchool: string;
+  changeReason: string;
+  heardAbout: string;
+  guardianName: string;
+  phone: string;
+  consent: string;
+  tooLong: string;
+};
+
+const defaultPreInscriptionMessages: PreInscriptionMessages = {
+  studentName: "Please enter the student's full name.",
+  birthDate: "Please enter a valid date of birth.",
+  studentIdNumber: "Please enter the CI or RUDE number.",
+  currentGrade: "Please enter the grade the student currently attends.",
+  previousSchool: "Please enter the previous school.",
+  changeReason: "Please tell us the reason for changing schools.",
+  heardAbout: "This value is too long.",
+  guardianName: "Please enter the parent or guardian name.",
+  phone: "Please enter a valid phone number.",
+  consent: "Please confirm that we may contact you about this application.",
+  tooLong: "This value is too long.",
+};
+
+export function createPreInscriptionSchema(
+  messages: PreInscriptionMessages = defaultPreInscriptionMessages,
+) {
+  return z.object({
+    studentName: z
+      .string()
+      .trim()
+      .min(2, messages.studentName)
+      .max(160, messages.tooLong),
+    birthDate: z
+      .string()
+      .trim()
+      .min(1, messages.birthDate)
+      .refine(
+        (value) => {
+          const selected = new Date(`${value}T12:00:00`);
+          if (Number.isNaN(selected.getTime())) return false;
+          const today = new Date();
+          today.setHours(23, 59, 59, 999);
+          const oldest = new Date("1900-01-01T00:00:00");
+          return selected <= today && selected >= oldest;
+        },
+        { message: messages.birthDate },
+      ),
+    studentIdNumber: z
+      .string()
+      .trim()
+      .min(3, messages.studentIdNumber)
+      .max(40, messages.tooLong),
+    currentGrade: z
+      .string()
+      .trim()
+      .min(1, messages.currentGrade)
+      .max(80, messages.tooLong),
+    previousSchool: z
+      .string()
+      .trim()
+      .min(2, messages.previousSchool)
+      .max(200, messages.tooLong),
+    changeReason: z
+      .string()
+      .trim()
+      .min(5, messages.changeReason)
+      .max(2000, messages.changeReason),
+    heardAbout: optionalText(200, messages.heardAbout),
+    guardianName: z
+      .string()
+      .trim()
+      .min(2, messages.guardianName)
+      .max(160, messages.tooLong),
+    phone: z
+      .string()
+      .trim()
+      .min(7, messages.phone)
+      .max(30, messages.phone)
+      .regex(/^[+()\d\s.\-]+$/, messages.phone),
+    consent: z.boolean().refine((value) => value === true, {
+      message: messages.consent,
+    }),
+    /** Hidden anti-spam field: real visitors leave it empty. */
+    companyWebsite: z.string().max(200, messages.tooLong).optional(),
+    /** Hidden timestamp used for a minimum completion time check. */
+    formStartedAt: z.number().int().positive().optional(),
+  });
+}
+
+export const preInscriptionSchema = createPreInscriptionSchema();
+
+export type PreInscriptionInput = z.infer<typeof preInscriptionSchema>;
+
+export const preInscriptionStatuses = [
+  "NEW",
+  "REVIEWING",
+  "CONTACTED",
+  "ADMITTED",
+  "WAITLISTED",
+  "REJECTED",
+  "CANCELLED",
+] as const;
+
+export type PreInscriptionStatusValue =
+  (typeof preInscriptionStatuses)[number];

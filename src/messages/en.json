@@ -2,7 +2,7 @@
   "Common": {
     "brand": "JOLA School",
     "tagline": "Challenging Minds. Nurturing Souls.",
-    "bookVisit": "Book a visit",
+    "bookVisit": "Pre-registration",
     "discover": "Discover JOLA",
     "learnMore": "Learn more",
     "readMore": "Read more",
@@ -68,7 +68,7 @@
     "admissionsMenu": {
       "process": "Process",
       "requirements": "Requirements",
-      "bookVisit": "Book a visit",
+      "bookVisit": "Pre-registration",
       "contact": "Contact admissions"
     }
   },
@@ -115,7 +115,7 @@
         "links": {
           "process": "Process",
           "requirements": "Requirements",
-          "bookVisit": "Book a visit",
+          "bookVisit": "Pre-registration",
           "contact": "Contact admissions"
         }
       }
@@ -130,7 +130,7 @@
       "socialPending": "Official profile pending",
       "pendingNote": "Official contact details and social profiles will be published once confirmed by JOLA."
     },
-    "bookVisit": "Book a campus visit",
+    "bookVisit": "Apply for pre-registration",
     "contentNote": "Photography and selected content are clearly marked placeholders pending authorization from JOLA.",
     "rights": "© {year} JOLA School. All rights reserved.",
     "enquiries": "Admissions enquiries"
@@ -157,8 +157,8 @@
       "description": "Discover the JOLA admissions journey: discover, visit, apply and join the school community in Cochabamba, Bolivia."
     },
     "bookVisit": {
-      "title": "Book a visit",
-      "description": "Request a campus visit to JOLA School in Cochabamba. Tell us about your family and the admissions team will follow up."
+      "title": "Pre-registration",
+      "description": "Start your child's application to JOLA School in Cochabamba. Complete the student's information and the admissions team will follow up."
     },
     "stories": {
       "title": "JOLA Stories",
@@ -822,22 +822,69 @@
       "button": "Book a campus visit"
     }
   },
-  "BookVisit": {
+  "PreInscription": {
     "hero": {
-      "eyebrow": "Book a visit",
-      "title": "COME AND SEE JOLA",
-      "description": "Choose a time to see the campus and meet the admissions team. We will follow up using the details you provide.",
-      "alt": "Illustrative placeholder — JOLA campus visit"
+      "eyebrow": "Pre-registration",
+      "title": "START YOUR APPLICATION",
+      "description": "Complete the student's information to start the admissions process. The admissions team will contact you about availability and next steps.",
+      "alt": "Illustrative image — JOLA admissions process"
     },
     "aside": {
       "eyebrow": "What to expect",
-      "title": "A VISIT THAT ANSWERS YOUR QUESTIONS",
+      "title": "A CLEAR, PERSONALIZED PROCESS",
       "items": [
-        "See the learning environment and campus.",
-        "Meet the people who work with students every day.",
-        "Ask about the level, curriculum and admissions process."
+        "Completing this form does not guarantee admission.",
+        "Because of our individualized methodology, only 12 students are admitted per grade.",
+        "The school will contact you about availability and next steps."
       ],
-      "note": "Visits are arranged with the admissions team. Submitting this form is a request, not a confirmed appointment."
+      "note": "The information provided will be used only to communicate with the family."
+    },
+    "form": {
+      "eyebrow": "Student information (applicant)",
+      "title": "Pre-registration application",
+      "intro": "Welcome to the admissions application process. Please provide accurate and truthful information.",
+      "admissionsNote": "Completing this form does not guarantee admission: because of our individualized methodology, only 12 students are admitted per grade. The school will contact you about availability and next steps.",
+      "fields": {
+        "studentName": { "label": "Full name", "placeholder": "Student's full name" },
+        "birthDate": { "label": "Date of birth" },
+        "studentIdNumber": { "label": "CI or RUDE number", "placeholder": "E.g.: 12345678" },
+        "currentGrade": { "label": "Current grade (2026 school year)", "placeholder": "E.g.: 5th grade" },
+        "previousSchool": { "label": "Previous school", "placeholder": "Name of the previous school" },
+        "changeReason": { "label": "Reason for changing schools", "placeholder": "Tell us why you are changing schools" },
+        "heardAbout": { "label": "How did you hear about the school?", "placeholder": "E.g.: social media, recommendation, etc." },
+        "guardianName": { "label": "Parent or guardian name", "placeholder": "Full name" },
+        "phone": { "label": "Contact phone number", "placeholder": "+591 000 00000" }
+      },
+      "consent": "I agree to be contacted about this pre-registration application.",
+      "privacyNote": "Your information is stored securely and used only to manage this application.",
+      "requiredNote": "Fields marked * are required.",
+      "optional": "Optional",
+      "submit": "Send application",
+      "submitting": "Sending your application…",
+      "successTitle": "Thank you — your application has been received.",
+      "successBody": "The admissions team will contact you about availability and next steps.",
+      "successAgain": "Send another application",
+      "errorTitle": "We couldn't send your application.",
+      "errorBody": "Please try again in a moment, or contact admissions directly.",
+      "errorValidation": "Please review the highlighted fields.",
+      "errorDuplicate": "We recently received a similar application. If you already sent it, you don't need to send it again.",
+      "errorRate": "Too many applications have been received from this connection. Please try again later.",
+      "errorUnavailable": "The application service is temporarily unavailable. Please try again later.",
+      "errorSpam": "The form could not be submitted. Please try again.",
+      "honeypotLabel": "Company website (leave blank)",
+      "errors": {
+        "studentName": "Please enter the student's full name.",
+        "birthDate": "Please enter a valid date of birth.",
+        "studentIdNumber": "Please enter the CI or RUDE number.",
+        "currentGrade": "Please enter the grade the student currently attends.",
+        "previousSchool": "Please enter the previous school.",
+        "changeReason": "Please tell us the reason for changing schools.",
+        "heardAbout": "This value is too long.",
+        "guardianName": "Please enter the parent or guardian name.",
+        "phone": "Please enter a valid phone number.",
+        "consent": "Please confirm that we may contact you about this application.",
+        "tooLong": "This value is too long."
+      }
     }
   },
   "Contact": {

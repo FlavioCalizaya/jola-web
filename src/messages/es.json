@@ -2,7 +2,7 @@
   "Common": {
     "brand": "JOLA School",
     "tagline": "Desafiamos mentes. Nutrimos almas.",
-    "bookVisit": "Agenda una visita",
+    "bookVisit": "Pre-inscripción",
     "discover": "Conoce JOLA",
     "learnMore": "Conoce más",
     "readMore": "Leer más",
@@ -68,7 +68,7 @@
     "admissionsMenu": {
       "process": "Proceso",
       "requirements": "Requisitos",
-      "bookVisit": "Agenda una visita",
+      "bookVisit": "Pre-inscripción",
       "contact": "Contactar admisiones"
     }
   },
@@ -115,7 +115,7 @@
         "links": {
           "process": "Proceso",
           "requirements": "Requisitos",
-          "bookVisit": "Agenda una visita",
+          "bookVisit": "Pre-inscripción",
           "contact": "Contactar admisiones"
         }
       }
@@ -130,7 +130,7 @@
       "socialPending": "Perfil oficial por confirmar",
       "pendingNote": "Los datos de contacto y las redes oficiales se publicarán cuando JOLA los confirme."
     },
-    "bookVisit": "Agenda una visita al campus",
+    "bookVisit": "Solicita una pre-inscripción",
     "contentNote": "Las fotografías y algunos contenidos son marcadores de posición claramente identificados, a la espera de autorización de JOLA.",
     "rights": "© {year} JOLA School. Todos los derechos reservados.",
     "enquiries": "Consultas de admisiones"
@@ -157,8 +157,8 @@
       "description": "Conoce el proceso de admisiones de JOLA: conoce, visita, postula y únete a la comunidad educativa en Cochabamba, Bolivia."
     },
     "bookVisit": {
-      "title": "Agenda una visita",
-      "description": "Solicita una visita al campus de JOLA School en Cochabamba. Cuéntanos sobre tu familia y el equipo de admisiones se pondrá en contacto."
+      "title": "Pre-inscripción",
+      "description": "Inicia la postulación de tu hijo/a a JOLA School en Cochabamba. Completa la información del estudiante y el equipo de admisiones se pondrá en contacto."
     },
     "stories": {
       "title": "Historias JOLA",
@@ -822,22 +822,69 @@
       "button": "Agenda una visita al campus"
     }
   },
-  "BookVisit": {
+  "PreInscription": {
     "hero": {
-      "eyebrow": "Agenda una visita",
-      "title": "VEN A CONOCER JOLA",
-      "description": "Elige un momento para conocer el campus y al equipo de admisiones. Nos pondremos en contacto con los datos que nos proporciones.",
-      "alt": "Imagen de referencia — visita al campus de JOLA"
+      "eyebrow": "Pre-inscripción",
+      "title": "INICIA TU POSTULACIÓN",
+      "description": "Completa la información del estudiante para iniciar el proceso de admisión. El equipo de admisiones se comunicará contigo para informarte del cupo y los pasos a seguir.",
+      "alt": "Imagen de referencia — proceso de admisión de JOLA"
     },
     "aside": {
       "eyebrow": "Qué puedes esperar",
-      "title": "UNA VISITA QUE RESPONDE TUS PREGUNTAS",
+      "title": "UN PROCESO CLARO Y PERSONALIZADO",
       "items": [
-        "Conocer el entorno de aprendizaje y el campus.",
-        "Conocer a las personas que trabajan con los estudiantes cada día.",
-        "Preguntar sobre el nivel, el currículo y el proceso de admisiones."
+        "Completar este formulario no garantiza la admisión.",
+        "Por nuestra metodología individualizada solo se admiten 12 estudiantes por curso.",
+        "El colegio se comunicará contigo para informarte del cupo y los pasos a seguir."
       ],
-      "note": "Las visitas se coordinan con el equipo de admisiones. Enviar este formulario es una solicitud, no una cita confirmada."
+      "note": "Los datos proporcionados serán utilizados únicamente para mantener comunicación con la familia."
+    },
+    "form": {
+      "eyebrow": "Información del estudiante (postulante)",
+      "title": "Solicitud de pre-inscripción",
+      "intro": "Bienvenido al proceso de solicitud de admisión. Por favor, completa la información solicitada de manera precisa y veraz.",
+      "admissionsNote": "Completar este formulario no garantiza la admisión: por nuestra metodología individualizada solo se admiten 12 estudiantes por curso. El colegio se comunicará contigo para informarte del cupo y los pasos a seguir.",
+      "fields": {
+        "studentName": { "label": "Nombre completo", "placeholder": "Nombre completo del estudiante" },
+        "birthDate": { "label": "Fecha de nacimiento" },
+        "studentIdNumber": { "label": "Número de CI o RUDE", "placeholder": "Ej.: 12345678" },
+        "currentGrade": { "label": "Grado que cursa actualmente (gestión 2026)", "placeholder": "Ej.: 5.º de primaria" },
+        "previousSchool": { "label": "Colegio de procedencia", "placeholder": "Nombre del colegio anterior" },
+        "changeReason": { "label": "Motivo del cambio de colegio", "placeholder": "Cuéntanos el motivo del cambio" },
+        "heardAbout": { "label": "¿Cómo se enteró del colegio?", "placeholder": "Ej.: redes sociales, recomendación, etc." },
+        "guardianName": { "label": "Nombre del padre, madre o tutor", "placeholder": "Nombre completo" },
+        "phone": { "label": "Número de teléfono de contacto", "placeholder": "+591 000 00000" }
+      },
+      "consent": "Acepto ser contactado/a en relación con esta solicitud de pre-inscripción.",
+      "privacyNote": "Tus datos se almacenan de forma segura y se utilizan únicamente para gestionar esta solicitud.",
+      "requiredNote": "Los campos con * son obligatorios.",
+      "optional": "Opcional",
+      "submit": "Enviar solicitud",
+      "submitting": "Enviando tu solicitud…",
+      "successTitle": "Gracias: hemos recibido tu solicitud.",
+      "successBody": "El equipo de admisiones se pondrá en contacto contigo para informarte sobre el cupo y los pasos a seguir.",
+      "successAgain": "Enviar otra solicitud",
+      "errorTitle": "No pudimos enviar tu solicitud.",
+      "errorBody": "Vuelve a intentarlo en un momento o contacta directamente a admisiones.",
+      "errorValidation": "Revisa los campos destacados.",
+      "errorDuplicate": "Recibimos recientemente una solicitud similar. Si ya la enviaste, no necesitas volver a hacerlo.",
+      "errorRate": "Se han recibido demasiadas solicitudes desde esta conexión. Inténtalo más tarde.",
+      "errorUnavailable": "El servicio de solicitudes no está disponible temporalmente. Inténtalo más tarde.",
+      "errorSpam": "No se pudo enviar el formulario. Inténtalo de nuevo.",
+      "honeypotLabel": "Sitio web de la empresa (dejar en blanco)",
+      "errors": {
+        "studentName": "Ingresa el nombre completo del estudiante.",
+        "birthDate": "Ingresa una fecha de nacimiento válida.",
+        "studentIdNumber": "Ingresa el número de CI o RUDE.",
+        "currentGrade": "Ingresa el grado que cursa actualmente.",
+        "previousSchool": "Ingresa el colegio de procedencia.",
+        "changeReason": "Cuéntanos el motivo del cambio de colegio.",
+        "heardAbout": "Este valor es demasiado largo.",
+        "guardianName": "Ingresa el nombre del padre, madre o tutor.",
+        "phone": "Ingresa un número de teléfono válido.",
+        "consent": "Confirma que podemos contactarte sobre esta solicitud.",
+        "tooLong": "Este valor es demasiado largo."
+      }
     }
   },
   "Contact": {
