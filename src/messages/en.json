@@ -175,16 +175,83 @@
   },
   "Home": {
     "Hero": {
-      "eyebrow": "A bilingual school in Cochabamba, Bolivia",
-      "titleLine1": "CHALLENGING MINDS.",
-      "titleLine2": "NURTURING SOULS.",
-      "subtitle": "A bilingual education that inspires students to learn, create, lead and make a difference in their world.",
-      "primaryCta": "Discover JOLA",
-      "secondaryCta": "Book a visit",
+      "region": "JOLA School homepage",
       "scroll": "Scroll to discover",
-      "mediaAlt": "Illustrative placeholder for JOLA hero photography — students arriving on campus",
-      "mediaNote": "Hero film placeholder — replace with authorized JOLA footage.",
-      "trust": "Bilingual education · K–12 · Cochabamba"
+      "trust": "Bilingual education · K–12 · Cochabamba",
+      "mascot": "Hello!",
+      "of": "of",
+      "previous": "Previous slide",
+      "next": "Next slide",
+      "pause": "Pause slideshow",
+      "play": "Play slideshow",
+      "slideLabel": "Go to slide {index} of {total}",
+      "announce": "Slide {index} of {total}: {title}",
+      "slides": [
+        {
+          "eyebrow": "Welcome to JOLA",
+          "title": "Learning here feels",
+          "accent": "like play.",
+          "description": "A bilingual school where every day is an adventure: curiosity, friendship and the joy of discovery.",
+          "cta": "Discover JOLA",
+          "alt": "JOLA students learning with tablets in class"
+        },
+        {
+          "eyebrow": "Curious minds",
+          "title": "Science comes alive",
+          "accent": "in your hands.",
+          "description": "Science, robotics and coding: spaces to experiment, make mistakes and try again.",
+          "cta": "Explore STEAM",
+          "alt": "JOLA student building a robot in class"
+        },
+        {
+          "eyebrow": "Creative souls",
+          "title": "Music and art",
+          "accent": "teach us too.",
+          "description": "Guitar, keyboard and visual arts so every student can find their own voice.",
+          "cta": "Discover arts & music",
+          "alt": "JOLA student playing the guitar"
+        },
+        {
+          "eyebrow": "A place to grow",
+          "title": "Bilingual, close-knit",
+          "accent": "and joyful.",
+          "description": "Small groups, caring guidance and a community that celebrates every achievement.",
+          "cta": "Book a visit",
+          "alt": "JOLA students playing on the school grounds"
+        }
+      ]
+    },
+    "Explore": {
+      "eyebrow": "Explore JOLA",
+      "title": "THREE DOORS TO BEGIN",
+      "intro": "Choose where to start: the first years, the school journey or admissions. Each door opens a little piece of JOLA.",
+      "hint": "Hover or tap to discover",
+      "flipHint": "Tap to discover",
+      "flipLabel": "Discover {title}",
+      "closeLabel": "Back to card",
+      "items": [
+        {
+          "kicker": "Pre-Kínder & Kínder",
+          "title": "Little explorers",
+          "description": "Play, language and curiosity in a warm environment where every first step is celebrated.",
+          "cta": "Meet Early Years",
+          "alt": "JOLA students exploring with tablets in class"
+        },
+        {
+          "kicker": "1st–9th Grade",
+          "title": "Minds that grow",
+          "description": "Strong foundations, projects, technology and close guidance so students learn with confidence.",
+          "cta": "Explore levels",
+          "alt": "JOLA students working together in class"
+        },
+        {
+          "kicker": "Admissions",
+          "title": "Your place at JOLA",
+          "description": "Visit the campus, talk with our team and discover how to begin the journey.",
+          "cta": "See admissions",
+          "alt": "JOLA students on the campus stairs"
+        }
+      ]
     },
     "Facts": {
       "label": "JOLA at a glance",

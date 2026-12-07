@@ -175,16 +175,83 @@
   },
   "Home": {
     "Hero": {
-      "eyebrow": "Un colegio bilingüe en Cochabamba, Bolivia",
-      "titleLine1": "DESAFIAMOS MENTES.",
-      "titleLine2": "NUTRIMOS ALMAS.",
-      "subtitle": "Una educación bilingüe que inspira a nuestros estudiantes a aprender, crear, liderar y transformar su mundo.",
-      "primaryCta": "Conoce JOLA",
-      "secondaryCta": "Agenda una visita",
+      "region": "Portada de JOLA School",
       "scroll": "Desliza para descubrir",
-      "mediaAlt": "Imagen de referencia para la fotografía principal de JOLA — estudiantes llegando al campus",
-      "mediaNote": "Video de portada de referencia — reemplazar con material autorizado de JOLA.",
-      "trust": "Educación bilingüe · K–12 · Cochabamba"
+      "trust": "Educación bilingüe · K–12 · Cochabamba",
+      "mascot": "¡Hola!",
+      "of": "de",
+      "previous": "Diapositiva anterior",
+      "next": "Diapositiva siguiente",
+      "pause": "Pausar recorrido",
+      "play": "Reproducir recorrido",
+      "slideLabel": "Ir a la diapositiva {index} de {total}",
+      "announce": "Diapositiva {index} de {total}: {title}",
+      "slides": [
+        {
+          "eyebrow": "Bienvenidos a JOLA",
+          "title": "Aprender aquí se siente",
+          "accent": "como jugar.",
+          "description": "Un colegio bilingüe donde cada día es una aventura: curiosidad, amistad y ganas de descubrir.",
+          "cta": "Conoce JOLA",
+          "alt": "Estudiantes de JOLA aprendiendo con tablets en el aula"
+        },
+        {
+          "eyebrow": "Mentes curiosas",
+          "title": "La ciencia se vive",
+          "accent": "con las manos.",
+          "description": "Ciencia, robótica y programación: espacios para experimentar, equivocarse y volver a intentarlo.",
+          "cta": "Explora STEAM",
+          "alt": "Estudiante de JOLA construyendo un robot en clase"
+        },
+        {
+          "eyebrow": "Almas creativas",
+          "title": "La música y el arte",
+          "accent": "también enseñan.",
+          "description": "Guitarra, teclado y plástica para que cada estudiante encuentre su propia voz.",
+          "cta": "Descubre arte y música",
+          "alt": "Estudiante de JOLA tocando la guitarra"
+        },
+        {
+          "eyebrow": "Un lugar para crecer",
+          "title": "Bilingüe, cercano",
+          "accent": "y feliz.",
+          "description": "Grupos pequeños, acompañamiento cercano y una comunidad que celebra cada logro.",
+          "cta": "Agenda una visita",
+          "alt": "Estudiantes de JOLA jugando en el patio del colegio"
+        }
+      ]
+    },
+    "Explore": {
+      "eyebrow": "Explora JOLA",
+      "title": "TRES PUERTAS PARA COMENZAR",
+      "intro": "Elige por dónde empezar: los primeros años, la etapa escolar o el camino de admisión. Cada puerta te lleva a un pedacito de JOLA.",
+      "hint": "Pasa el cursor o toca para descubrir",
+      "flipHint": "Toca para descubrir",
+      "flipLabel": "Descubrir {title}",
+      "closeLabel": "Volver a la tarjeta",
+      "items": [
+        {
+          "kicker": "Pre-Kínder y Kínder",
+          "title": "Pequeños exploradores",
+          "description": "Juego, lenguaje y curiosidad en un entorno cálido donde cada primer paso se celebra.",
+          "cta": "Conoce Early Years",
+          "alt": "Estudiantes de JOLA explorando con tablets en el aula"
+        },
+        {
+          "kicker": "1.º a 9.º grado",
+          "title": "Mentes que crecen",
+          "description": "Bases sólidas, proyectos, tecnología y acompañamiento cercano para aprender con confianza.",
+          "cta": "Explorar niveles",
+          "alt": "Estudiantes de JOLA trabajando juntos en clase"
+        },
+        {
+          "kicker": "Admisiones",
+          "title": "Tu lugar en JOLA",
+          "description": "Conoce el campus, conversa con nuestro equipo y descubre cómo comenzar el camino.",
+          "cta": "Ver admisiones",
+          "alt": "Estudiantes de JOLA bajando las escaleras del campus"
+        }
+      ]
     },
     "Facts": {
       "label": "JOLA en breve",

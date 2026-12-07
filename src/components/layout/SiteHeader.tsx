@@ -119,7 +119,7 @@ export function SiteHeader() {
             aria-label="JOLA School — home"
             className="shrink-0 rounded-sm"
           >
-            <Logo tone={tone} />
+            <Logo tone={tone} priority />
           </Link>
 
           <nav

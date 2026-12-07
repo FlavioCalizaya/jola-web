@@ -1,6 +1,16 @@
 import { getTranslations } from "next-intl/server";
 
+import { cn } from "@/lib/utils";
+
 import { Reveal } from "../ui/Reveal";
+
+const dotTones = ["bg-aqua", "bg-sun", "bg-coral", "bg-gold"];
+const valueTones = [
+  "text-aqua-soft",
+  "text-sun",
+  "text-coral-soft",
+  "text-gold-soft",
+];
 
 export async function QuickFacts() {
   const t = await getTranslations("Home.Facts");
@@ -16,12 +26,31 @@ export async function QuickFacts() {
               key={`${item.value}-${index}`}
               delay={index * 0.07}
               y={14}
-              className="flex flex-col px-4 py-7 text-center first:pl-0 last:pr-0 sm:px-6 lg:py-9"
+              className="relative flex flex-col px-4 py-7 text-center first:pl-0 last:pr-0 sm:px-6 lg:py-9"
             >
-              <dt className="order-2 mt-2 font-sans text-[0.58rem] font-bold uppercase tracking-[0.2em] text-white/50">
+              <span
+                aria-hidden="true"
+                className={cn(
+                  "absolute inset-x-0 top-0 mx-auto h-1 w-9 rounded-full opacity-80",
+                  dotTones[index % dotTones.length],
+                )}
+              />
+              <dt className="order-2 mt-2 flex items-center justify-center gap-2 font-sans text-[0.58rem] font-bold uppercase tracking-[0.2em] text-white/50">
+                <span
+                  aria-hidden="true"
+                  className={cn(
+                    "size-1.5 rounded-full",
+                    dotTones[index % dotTones.length],
+                  )}
+                />
                 {item.label}
               </dt>
-              <dd className="order-1 font-display text-[2.4rem] leading-none text-gold-soft lg:text-[3.1rem]">
+              <dd
+                className={cn(
+                  "order-1 font-display text-[2.4rem] leading-none lg:text-[3.1rem]",
+                  valueTones[index % valueTones.length],
+                )}
+              >
                 {item.value}
               </dd>
             </Reveal>

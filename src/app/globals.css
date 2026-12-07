@@ -8,6 +8,12 @@
   --color-teal-deep: #05635f;
   --color-gold: #c6a15b;
   --color-gold-soft: #dfc38d;
+  --color-aqua: #2ec4d6;
+  --color-aqua-soft: #a9edf4;
+  --color-sun: #f6c453;
+  --color-coral: #f4806c;
+  --color-coral-soft: #ffc4b7;
+  --color-terracotta: #a4543f;
   --color-cream: #fbf8f2;
   --color-mist: #f4f6f8;
   --color-sand: #efe7db;
@@ -205,5 +211,43 @@
       color-mix(in srgb, var(--color-gold) 25%, transparent) 55%,
       transparent 100%
     );
+  }
+}
+
+@keyframes jola-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-1.5deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(1.5deg);
+  }
+}
+
+@keyframes jola-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.jola-float {
+  animation: jola-float 7s ease-in-out infinite;
+}
+
+.hero-progress {
+  transform-origin: left center;
+  animation: jola-progress 7s linear forwards;
+}
+
+.hero-progress[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jola-float {
+    animation: none;
   }
 }

@@ -10,6 +10,7 @@ import { ChallengingMinds } from "@/components/home/ChallengingMinds";
 import { DayAtJola } from "@/components/home/DayAtJola";
 import { Director } from "@/components/home/Director";
 import { Experience } from "@/components/home/Experience";
+import { ExploreCards } from "@/components/home/ExploreCards";
 import { FinalCta } from "@/components/home/FinalCta";
 import { Hero } from "@/components/home/Hero";
 import { Journey } from "@/components/home/Journey";
@@ -100,6 +101,7 @@ export default async function HomePage({
         }}
       />
       <Hero />
+      <ExploreCards />
       <QuickFacts />
       <WhyJola />
       <ChallengingMinds />
