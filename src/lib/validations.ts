@@ -109,6 +109,7 @@ export type PreInscriptionMessages = {
   heardAbout: string;
   guardianName: string;
   phone: string;
+  guardianEmail: string;
   consent: string;
   tooLong: string;
 };
@@ -123,6 +124,7 @@ const defaultPreInscriptionMessages: PreInscriptionMessages = {
   heardAbout: "This value is too long.",
   guardianName: "Please enter the parent or guardian name.",
   phone: "Please enter a valid phone number.",
+  guardianEmail: "Please enter a valid email address.",
   consent: "Please confirm that we may contact you about this application.",
   tooLong: "This value is too long.",
 };

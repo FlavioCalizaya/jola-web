@@ -72,6 +72,7 @@ model PreInscription {
   heardAbout      String?               @db.VarChar(200)
   guardianName    String                @db.VarChar(160)
   phone           String                @db.VarChar(40)
+  guardianEmail   String?               @db.VarChar(180)
   status          PreInscriptionStatus  @default(NEW)
   notes           String?               @db.Text
   source          String?               @db.VarChar(80)
