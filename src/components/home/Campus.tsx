@@ -8,14 +8,14 @@ import { Reveal } from "../ui/Reveal";
 import { SectionHeading } from "../ui/SectionHeading";
 
 const campusImages = [
-  "/images/elementary/elementary-12.jpeg",
-  "/images/steam/steam-03.jpeg",
-  "/images/technology/technology-06.jpeg",
-  "/images/elementary/elementary-09.jpeg",
-  "/images/high-school/high-school-05.jpeg",
-  "/images/middle-school/middle-school-15.jpeg",
-  "/images/early-childhood/early-childhood-12.jpeg",
-  "/images/high-school/high-school-14.jpeg",
+  "/images/campus/campus-04.jpeg",
+  "/images/campus/campus-03.jpeg",
+  "/images/campus/campus-11.jpeg",
+  "/images/campus/campus-06.jpeg",
+  "/images/campus/campus-18.jpeg",
+  "/images/campus/campus-01.jpeg",
+  "/images/campus/campus-12.jpeg",
+  "/images/campus/campus-08.jpeg",
 ] as const;
 
 const spans = [

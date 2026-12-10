@@ -12,7 +12,7 @@ export async function FinalCta() {
   return (
     <section className="relative isolate flex min-h-[64svh] items-center overflow-hidden bg-cream text-ink">
       <Photo
-        src="/images/early-childhood/early-childhood-13.jpeg"
+        src="/images/campus/campus-05.jpeg"
         alt={t("alt")}
         sizes="100vw"
         className="absolute inset-0 -z-20 h-full w-full"

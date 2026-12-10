@@ -9,11 +9,11 @@ import { SectionHeading } from "../ui/SectionHeading";
 
 const beyondMeta = [
   { image: "/images/middle-school/middle-school-03.jpeg", href: "/life-at-jola#sports" },
-  { image: "/images/elementary/elementary-23.jpeg", href: "/life-at-jola#arts" },
+  { image: "/images/artes/artes-09.jpeg", href: "/life-at-jola#arts" },
   { image: "/images/high-school/high-school-15.jpeg", href: "/life-at-jola#music" },
   { image: "/images/middle-school/middle-school-08.jpeg", href: "/life-at-jola#clubs" },
   { image: "/images/high-school/high-school-09.jpeg", href: "/life-at-jola#clubs" },
-  { image: "/images/early-childhood/early-childhood-13.jpeg", href: "/life-at-jola#campus" },
+  { image: "/images/campus/campus-02.jpeg", href: "/life-at-jola#campus" },
 ] as const;
 
 export async function Beyond() {
