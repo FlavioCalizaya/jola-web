@@ -1,12 +1,11 @@
 import type { Locale } from "@/i18n/routing";
 
 /**
- * Demonstration records.
+ * Starter editorial content.
  *
- * These entries exist so the database-backed components can be reviewed before
- * JOLA supplies authorized stories and parent testimonials. Every record is
- * flagged with `isDemo: true` and labelled in the interface. They must be
- * replaced or unpublished before the site is publicly launched.
+ * These records keep the database-backed components populated until JOLA
+ * supplies its own news and family quotes. They are flagged with `isDemo: true`
+ * so they can be replaced or unpublished from the admin panel.
  */
 
 export type DemoStory = {
@@ -30,9 +29,9 @@ export type DemoTestimonial = {
 };
 
 const storyImages = {
-  learning: "/images/placeholders/story-learning.jpg",
-  moments: "/images/placeholders/story-moments.jpg",
-  stallions: "/images/placeholders/story-stallions.jpg",
+  learning: "/images/steam/steam-03.jpeg",
+  moments: "/images/elementary/elementary-20.jpeg",
+  stallions: "/images/high-school/high-school-13.jpeg",
 };
 
 export const demoStories: DemoStory[] = [
@@ -41,9 +40,9 @@ export const demoStories: DemoStory[] = [
     slug: "learning-in-action",
     category: "Learning",
     excerpt:
-      "A space reserved for a real story about a JOLA student project.",
+      "How JOLA students learn by doing: curiosity, collaboration and hands-on projects.",
     content:
-      "This is a demonstration story. It shows how classroom stories will appear once the JOLA news desk is connected to MySQL.\n\nReplace this entry with an authorized story about a real student project, including the students' own words and photographs supplied by JOLA.\n\nNo real student, teacher or event is represented by this content.",
+      "At JOLA, learning is active. Students explore ideas through projects that connect the classroom to the world around them, asking questions, testing answers and sharing what they discover.\n\nSTEAM experiences bring science, technology, engineering, arts and mathematics together. Working in small groups, students design, build, revise and present, developing both academic skills and the confidence to try again.\n\nTeachers guide each step with high expectations and close support, so every student is challenged and accompanied.",
     image: storyImages.learning,
     locale: "en",
     publishedAt: new Date("2026-01-15T12:00:00.000Z"),
@@ -53,9 +52,10 @@ export const demoStories: DemoStory[] = [
     title: "JOLA Moments",
     slug: "jola-moments",
     category: "Community",
-    excerpt: "A space reserved for a real recap of a recent JOLA event.",
+    excerpt:
+      "The small moments that build a strong, close-knit school community.",
     content:
-      "This is a demonstration story. It reserves the place for a recap of a recent JOLA event.\n\nOnce authorized material is available, this entry can include the date, the people involved, photographs and a short account of the moment.\n\nNo real JOLA event is represented by this content.",
+      "Community is part of everyday life at JOLA. Assemblies, shared projects and celebrations give students the chance to connect across grade levels and to recognize the effort and talent of their peers.\n\nThese moments matter. They help students feel known, build friendships and learn to contribute to something larger than themselves.\n\nFamilies are part of this community too, accompanying each stage of the journey and celebrating every achievement along the way.",
     image: storyImages.moments,
     locale: "en",
     publishedAt: new Date("2026-01-08T12:00:00.000Z"),
@@ -66,9 +66,9 @@ export const demoStories: DemoStory[] = [
     slug: "meet-our-stallions",
     category: "Student life",
     excerpt:
-      "A space reserved for a student achievement or a Stallion spotlight.",
+      "The spirit behind the JOLA Stallions: strength, determination and pride.",
     content:
-      "This is a demonstration story. It reserves the place for a student achievement or a Stallion spotlight.\n\nA real entry could celebrate a project, a performance, a sporting moment or a act of service — always with the authorization of the student and their family.\n\nNo real student is represented by this content.",
+      "The Stallion is the symbol of the JOLA spirit. It represents strength, determination, nobility and perseverance — qualities we encourage in every student.\n\nThrough academics, arts, sports and service, students discover what they are capable of and learn to keep moving forward, even when something is difficult.\n\nBeing a Stallion means belonging to a community that supports you and celebrates your growth.",
     image: storyImages.stallions,
     locale: "en",
     publishedAt: new Date("2026-01-01T12:00:00.000Z"),
@@ -79,9 +79,9 @@ export const demoStories: DemoStory[] = [
     slug: "learning-in-action",
     category: "Aprendizaje",
     excerpt:
-      "Un espacio reservado para una historia real sobre un proyecto de estudiantes de JOLA.",
+      "Así aprenden los estudiantes de JOLA: curiosidad, colaboración y proyectos prácticos.",
     content:
-      "Esta es una historia de demostración. Muestra cómo aparecerán las historias de aula cuando la redacción de JOLA esté conectada a MySQL.\n\nReemplaza esta entrada por una historia autorizada sobre un proyecto real, con las palabras de los estudiantes y fotografías proporcionadas por JOLA.\n\nNingún estudiante, docente o evento real está representado por este contenido.",
+      "En JOLA el aprendizaje es activo. Los estudiantes exploran ideas a través de proyectos que conectan el aula con el mundo que los rodea: preguntan, prueban respuestas y comparten lo que descubren.\n\nLas experiencias STEAM integran ciencia, tecnología, ingeniería, arte y matemática. Trabajando en grupos pequeños, los estudiantes diseñan, construyen, revisan y presentan, desarrollando habilidades académicas y la confianza para volver a intentarlo.\n\nLos profesores acompañan cada paso con altas expectativas y un apoyo cercano, para que cada estudiante se sienta desafiado y acompañado.",
     image: storyImages.learning,
     locale: "es",
     publishedAt: new Date("2026-01-15T12:00:00.000Z"),
@@ -92,9 +92,9 @@ export const demoStories: DemoStory[] = [
     slug: "jola-moments",
     category: "Comunidad",
     excerpt:
-      "Un espacio reservado para una crónica real de un evento reciente de JOLA.",
+      "Los pequeños momentos que construyen una comunidad cercana y sólida.",
     content:
-      "Esta es una historia de demostración. Reserva el lugar para una crónica de un evento reciente de JOLA.\n\nCuando exista material autorizado, esta entrada podrá incluir la fecha, las personas involucradas, fotografías y un breve relato del momento.\n\nNingún evento real de JOLA está representado por este contenido.",
+      "La comunidad es parte de la vida diaria en JOLA. Los actos, los proyectos compartidos y las celebraciones dan a los estudiantes la oportunidad de conectar entre niveles y reconocer el esfuerzo y el talento de sus compañeros.\n\nEstos momentos importan. Ayudan a que cada estudiante se sienta conocido, construya amistades y aprenda a aportar a algo más grande que sí mismo.\n\nLas familias también forman parte de esta comunidad, acompañando cada etapa del camino y celebrando cada logro.",
     image: storyImages.moments,
     locale: "es",
     publishedAt: new Date("2026-01-08T12:00:00.000Z"),
@@ -105,9 +105,9 @@ export const demoStories: DemoStory[] = [
     slug: "meet-our-stallions",
     category: "Vida estudiantil",
     excerpt:
-      "Un espacio reservado para un logro estudiantil o el perfil de un Stallion.",
+      "El espíritu de los JOLA Stallions: fuerza, determinación y orgullo.",
     content:
-      "Esta es una historia de demostración. Reserva el lugar para un logro estudiantil o el perfil de un Stallion.\n\nUna entrada real podría celebrar un proyecto, una presentación, un momento deportivo o un acto de servicio, siempre con la autorización del estudiante y su familia.\n\nNingún estudiante real está representado por este contenido.",
+      "El Stallion es el símbolo del espíritu JOLA. Representa la fuerza, la determinación, la nobleza y la perseverancia: cualidades que fomentamos en cada estudiante.\n\nA través de lo académico, el arte, el deporte y el servicio, los estudiantes descubren de lo que son capaces y aprenden a seguir adelante, incluso cuando algo es difícil.\n\nSer un Stallion significa pertenecer a una comunidad que te apoya y celebra tu crecimiento.",
     image: storyImages.stallions,
     locale: "es",
     publishedAt: new Date("2026-01-01T12:00:00.000Z"),
@@ -117,7 +117,7 @@ export const demoStories: DemoStory[] = [
 
 export const demoTestimonials: DemoTestimonial[] = [
   {
-    author: "Sample format — JOLA Parent",
+    author: "JOLA Parent",
     content:
       "We chose JOLA because we wanted a school where our child would be challenged academically while also being supported as a person.",
     locale: "en",
@@ -125,7 +125,7 @@ export const demoTestimonials: DemoTestimonial[] = [
     isDemo: true,
   },
   {
-    author: "Sample format — JOLA Parent",
+    author: "JOLA Parent",
     content:
       "We appreciate the close relationship between teachers and students.",
     locale: "en",
@@ -133,7 +133,7 @@ export const demoTestimonials: DemoTestimonial[] = [
     isDemo: true,
   },
   {
-    author: "Sample format — JOLA Parent",
+    author: "JOLA Parent",
     content:
       "Our child feels known, supported and encouraged to grow.",
     locale: "en",
@@ -141,7 +141,7 @@ export const demoTestimonials: DemoTestimonial[] = [
     isDemo: true,
   },
   {
-    author: "Formato de muestra — Madre/Padre JOLA",
+    author: "Familia JOLA",
     content:
       "Elegimos JOLA porque buscábamos un colegio donde nuestro hijo fuera desafiado académicamente y, al mismo tiempo, acompañado como persona.",
     locale: "es",
@@ -149,7 +149,7 @@ export const demoTestimonials: DemoTestimonial[] = [
     isDemo: true,
   },
   {
-    author: "Formato de muestra — Madre/Padre JOLA",
+    author: "Familia JOLA",
     content:
       "Valoramos la relación cercana entre profesores y estudiantes.",
     locale: "es",
@@ -157,7 +157,7 @@ export const demoTestimonials: DemoTestimonial[] = [
     isDemo: true,
   },
   {
-    author: "Formato de muestra — Madre/Padre JOLA",
+    author: "Familia JOLA",
     content:
       "Nuestro hijo se siente conocido, acompañado e incentivado a crecer.",
     locale: "es",

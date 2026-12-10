@@ -33,7 +33,13 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 !.env.example
+env
+env.*
+!env.example
 env.local
+
+# deploy artifacts
+deploy/cpanel/*.zip
 
 # vercel
 .vercel

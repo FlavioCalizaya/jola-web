@@ -5,7 +5,6 @@ import { notFound } from "next/navigation";
 
 import { PageCta } from "@/components/shared/PageCta";
 import { PageHero } from "@/components/ui/PageHero";
-import { PendingNotice } from "@/components/ui/PendingNotice";
 import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -52,7 +51,7 @@ export default async function AdmissionsPage({
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         description={t("hero.description")}
-        image="/images/placeholders/admissions-hero.jpg"
+        image="/images/high-school/high-school-08.jpeg"
         alt={t("hero.alt")}
         pageLabel={t("hero.eyebrow")}
       >
@@ -115,12 +114,6 @@ export default async function AdmissionsPage({
             <p className="body-lg mt-6 max-w-xl text-white/65">
               {t("requirements.body")}
             </p>
-            <PendingNotice
-              title={common("pendingConfirmation")}
-              body={t("requirements.note")}
-              tone="light"
-              className="mt-8"
-            />
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
                 href="/contact"
@@ -140,7 +133,7 @@ export default async function AdmissionsPage({
           <Reveal delay={0.08} className="relative">
             <div className="absolute -right-4 -top-4 hidden h-full w-full border border-gold/30 lg:block" />
             <Photo
-              src="/images/placeholders/admissions-hero.jpg"
+              src="/images/elementary/elementary-05.jpeg"
               alt={t("hero.alt")}
               className="relative aspect-[4/5] w-full"
               sizes="(max-width: 1024px) 100vw, 45vw"
@@ -197,7 +190,7 @@ export default async function AdmissionsPage({
         title={t("cta.title")}
         body={t("cta.body")}
         ctaLabel={t("cta.button")}
-        image="/images/placeholders/admissions-hero.jpg"
+        image="/images/high-school/high-school-09.jpeg"
         imageAlt={t("hero.alt")}
         eyebrow={t("hero.eyebrow")}
       />

@@ -8,14 +8,14 @@ import { Reveal } from "../ui/Reveal";
 import { SectionHeading } from "../ui/SectionHeading";
 
 const campusImages = [
-  "/images/placeholders/campus-classrooms.jpg",
-  "/images/placeholders/campus-science.jpg",
-  "/images/placeholders/campus-robotics.jpg",
-  "/images/placeholders/campus-arts.jpg",
-  "/images/placeholders/campus-music.jpg",
-  "/images/placeholders/campus-sports.jpg",
-  "/images/placeholders/campus-outdoor.jpg",
-  "/images/placeholders/campus-students.jpg",
+  "/images/elementary/elementary-12.jpeg",
+  "/images/steam/steam-03.jpeg",
+  "/images/technology/technology-06.jpeg",
+  "/images/elementary/elementary-09.jpeg",
+  "/images/high-school/high-school-05.jpeg",
+  "/images/middle-school/middle-school-15.jpeg",
+  "/images/early-childhood/early-childhood-12.jpeg",
+  "/images/high-school/high-school-14.jpeg",
 ] as const;
 
 const spans = [
@@ -81,7 +81,7 @@ export async function Campus() {
             </Reveal>
           ))}
         </div>
-        <p className="mt-4 text-[0.62rem] text-ink-soft/60">
+        <p className="mt-4 text-[0.62rem] text-ink-soft">
           {t("lightboxLabel")}
         </p>
       </div>

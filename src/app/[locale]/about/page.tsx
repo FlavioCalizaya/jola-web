@@ -4,7 +4,6 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
 import { PageHero } from "@/components/ui/PageHero";
-import { PendingNotice } from "@/components/ui/PendingNotice";
 import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
 import { PageCta } from "@/components/shared/PageCta";
@@ -44,7 +43,7 @@ export default async function AboutPage({
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         description={t("hero.description")}
-        image="/images/placeholders/about-hero.jpg"
+        image="/images/high-school/high-school-08.jpeg"
         alt={t("hero.alt")}
         pageLabel={t("hero.eyebrow")}
       >
@@ -65,7 +64,7 @@ export default async function AboutPage({
           <Reveal className="relative">
             <div className="absolute -left-5 -top-5 hidden h-full w-full border border-gold/40 lg:block" />
             <Photo
-              src="/images/placeholders/minds.jpg"
+              src="/images/elementary/elementary-03.jpeg"
               alt={t("hero.alt")}
               className="relative aspect-[4/5] w-full"
               sizes="(max-width: 1024px) 100vw, 44vw"
@@ -106,7 +105,7 @@ export default async function AboutPage({
         className="relative isolate scroll-mt-28 overflow-hidden bg-navy-deep py-24 text-white lg:py-32"
       >
         <Photo
-          src="/images/placeholders/campus-students.jpg"
+          src="/images/middle-school/middle-school-01.jpeg"
           alt={t("missionVision.title")}
           sizes="100vw"
           className="absolute inset-0 -z-20 h-full w-full"
@@ -184,11 +183,6 @@ export default async function AboutPage({
                 </p>
                 <p className="mt-1 text-sm text-ink-soft">{director("role")}</p>
               </div>
-              <PendingNotice
-                title={common("pendingConfirmation")}
-                body={t("team.pendingNote")}
-                className="mt-8"
-              />
             </Reveal>
           </div>
         </div>
@@ -199,7 +193,7 @@ export default async function AboutPage({
           <Reveal className="relative">
             <div className="absolute -right-4 -bottom-4 hidden h-full w-full border border-gold/35 lg:block" />
             <Photo
-              src="/images/placeholders/story-learning.jpg"
+              src="/images/elementary/elementary-09.jpeg"
               alt={t("history.title")}
               className="relative aspect-[4/5] w-full"
               sizes="(max-width: 1024px) 100vw, 45vw"
@@ -227,7 +221,7 @@ export default async function AboutPage({
         body={t("cta.body")}
         ctaLabel={t("cta.button")}
         imageAlt={t("hero.alt")}
-        image="/images/placeholders/about-hero.jpg"
+        image="/images/high-school/high-school-05.jpeg"
         eyebrow={t("hero.eyebrow")}
       />
     </>

@@ -14,32 +14,32 @@ import { buildPageMetadata } from "@/lib/metadata";
 import { routing, type Locale } from "@/i18n/routing";
 
 const experienceMeta = [
-  { image: "/images/placeholders/experience-science.jpg", anchor: "science" },
-  { image: "/images/placeholders/experience-robotics.jpg", anchor: "robotics" },
-  { image: "/images/placeholders/experience-arts.jpg", anchor: "arts" },
-  { image: "/images/placeholders/experience-music.jpg", anchor: "music" },
-  { image: "/images/placeholders/experience-sports.jpg", anchor: "sports" },
-  { image: "/images/placeholders/experience-equestrian.jpg", anchor: "equestrian" },
+  { image: "/images/steam/steam-03.jpeg", anchor: "science" },
+  { image: "/images/technology/technology-04.jpeg", anchor: "robotics" },
+  { image: "/images/elementary/elementary-09.jpeg", anchor: "arts" },
+  { image: "/images/high-school/high-school-13.jpeg", anchor: "music" },
+  { image: "/images/middle-school/middle-school-01.jpeg", anchor: "sports" },
+  { image: "/images/middle-school/middle-school-16.jpeg", anchor: "equestrian" },
 ] as const;
 
 const beyondMeta = [
-  { image: "/images/placeholders/beyond-sports.jpg", anchor: "sports" },
-  { image: "/images/placeholders/beyond-arts.jpg", anchor: "arts" },
-  { image: "/images/placeholders/beyond-music.jpg", anchor: "music" },
-  { image: "/images/placeholders/beyond-clubs.jpg", anchor: "clubs" },
-  { image: "/images/placeholders/beyond-leadership.jpg", anchor: "leadership" },
-  { image: "/images/placeholders/beyond-community.jpg", anchor: "community" },
+  { image: "/images/middle-school/middle-school-03.jpeg", anchor: "sports" },
+  { image: "/images/elementary/elementary-23.jpeg", anchor: "arts" },
+  { image: "/images/high-school/high-school-15.jpeg", anchor: "music" },
+  { image: "/images/middle-school/middle-school-08.jpeg", anchor: "clubs" },
+  { image: "/images/high-school/high-school-09.jpeg", anchor: "leadership" },
+  { image: "/images/early-childhood/early-childhood-13.jpeg", anchor: "community" },
 ] as const;
 
 const campusImages = [
-  "/images/placeholders/campus-classrooms.jpg",
-  "/images/placeholders/campus-science.jpg",
-  "/images/placeholders/campus-robotics.jpg",
-  "/images/placeholders/campus-arts.jpg",
-  "/images/placeholders/campus-music.jpg",
-  "/images/placeholders/campus-sports.jpg",
-  "/images/placeholders/campus-outdoor.jpg",
-  "/images/placeholders/campus-students.jpg",
+  "/images/early-childhood/early-childhood-04.jpeg",
+  "/images/elementary/elementary-20.jpeg",
+  "/images/middle-school/middle-school-02.jpeg",
+  "/images/technology/technology-02.jpeg",
+  "/images/elementary/elementary-22.jpeg",
+  "/images/high-school/high-school-11.jpeg",
+  "/images/early-childhood/early-childhood-03.jpeg",
+  "/images/high-school/high-school-03.jpeg",
 ] as const;
 
 export async function generateMetadata({
@@ -93,7 +93,7 @@ export default async function LifePage({
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         description={t("hero.description")}
-        image="/images/placeholders/life-hero.jpg"
+        image="/images/high-school/high-school-08.jpeg"
         alt={t("hero.alt")}
         pageLabel={t("hero.eyebrow")}
       >
@@ -237,7 +237,7 @@ export default async function LifePage({
         title={admissions("cta.title")}
         body={admissions("cta.body")}
         ctaLabel={admissions("cta.button")}
-        image="/images/placeholders/life-hero.jpg"
+        image="/images/high-school/high-school-09.jpeg"
         imageAlt={t("hero.alt")}
         eyebrow={t("hero.eyebrow")}
       />

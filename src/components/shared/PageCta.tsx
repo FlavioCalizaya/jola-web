@@ -10,7 +10,7 @@ export function PageCta({
   body,
   ctaLabel,
   href = "/admissions/book-a-visit",
-  image = "/images/placeholders/final-cta.jpg",
+  image = "/images/early-childhood/early-childhood-13.jpeg",
   imageAlt,
   eyebrow = "JOLA School",
 }: {

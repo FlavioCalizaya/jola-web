@@ -15,7 +15,7 @@ export async function WhatMakes() {
       <div className="shell grid gap-14 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:gap-20">
         <Reveal className="relative order-2 lg:order-1">
           <Photo
-            src="/images/placeholders/what-makes-jola.jpg"
+            src="/images/high-school/high-school-14.jpeg"
             alt={t("alt")}
             className="aspect-[5/4] w-full"
             sizes="(max-width: 1024px) 100vw, 50vw"

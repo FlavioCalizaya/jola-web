@@ -18,7 +18,7 @@ export async function Stallions({ showCta = true }: { showCta?: boolean }) {
       <div className="grid lg:grid-cols-2">
         <Reveal className="relative min-h-[24rem] lg:min-h-[38rem]">
           <Photo
-            src="/images/placeholders/stallions.jpg"
+            src="/images/high-school/high-school-16.jpeg"
             alt={t("alt")}
             className="absolute inset-0 h-full w-full"
             sizes="(max-width: 1024px) 100vw, 50vw"
@@ -27,12 +27,6 @@ export async function Stallions({ showCta = true }: { showCta?: boolean }) {
         </Reveal>
 
         <div className="relative flex items-center overflow-hidden px-6 py-20 sm:px-12 lg:px-16 lg:py-24">
-          <span
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-10 top-1/2 -translate-y-1/2 select-none font-display text-[13rem] leading-none tracking-tight text-white/[0.035] lg:text-[17rem]"
-          >
-            JOLA
-          </span>
           <Reveal className="relative max-w-lg">
             <p className="eyebrow text-gold-soft">{t("eyebrow")}</p>
             <h2 className="display-lg mt-5 text-white">{t("title")}</h2>

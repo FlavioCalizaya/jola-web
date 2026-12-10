@@ -193,7 +193,7 @@
           "accent": "like play.",
           "description": "A bilingual school where every day is an adventure: curiosity, friendship and the joy of discovery.",
           "cta": "Discover JOLA",
-          "alt": "JOLA students learning with tablets in class"
+          "alt": "JOLA students in class"
         },
         {
           "eyebrow": "Curious minds",
@@ -201,7 +201,7 @@
           "accent": "in your hands.",
           "description": "Science, robotics and coding: spaces to experiment, make mistakes and try again.",
           "cta": "Explore STEAM",
-          "alt": "JOLA student building a robot in class"
+          "alt": "JOLA students in a STEAM activity"
         },
         {
           "eyebrow": "Creative souls",
@@ -209,7 +209,7 @@
           "accent": "teach us too.",
           "description": "Guitar, keyboard and visual arts so every student can find their own voice.",
           "cta": "Discover arts & music",
-          "alt": "JOLA student playing the guitar"
+          "alt": "JOLA students in an arts activity"
         },
         {
           "eyebrow": "A place to grow",
@@ -217,7 +217,7 @@
           "accent": "and joyful.",
           "description": "Small groups, caring guidance and a community that celebrates every achievement.",
           "cta": "Book a visit",
-          "alt": "JOLA students playing on the school grounds"
+          "alt": "JOLA students together at school"
         }
       ]
     },
@@ -273,37 +273,37 @@
           "key": "bilingual",
           "title": "Bilingual education",
           "description": "English is part of our students' everyday learning experience.",
-          "alt": "Illustrative placeholder — teacher and students interacting in English"
+          "alt": "teacher and students interacting in English"
         },
         {
           "key": "small",
           "title": "Small classrooms",
           "description": "Our small classroom model allows teachers to know, support and challenge every student.",
-          "alt": "Illustrative placeholder — teacher working with a small group"
+          "alt": "teacher working with a small group"
         },
         {
           "key": "steam",
           "title": "STEAM learning",
           "description": "Students investigate, experiment, create and solve real problems.",
-          "alt": "Illustrative placeholder — science experiment or robotics project"
+          "alt": "science experiment or robotics project"
         },
         {
           "key": "technology",
           "title": "Technology & innovation",
           "description": "Technology becomes a tool for creativity, exploration and problem-solving.",
-          "alt": "Illustrative placeholder — student programming or digital drawing"
+          "alt": "student programming or digital drawing"
         },
         {
           "key": "personalized",
           "title": "Personalized attention",
           "description": "We seek to understand each student's strengths, needs and way of learning.",
-          "alt": "Illustrative placeholder — teacher helping an individual student"
+          "alt": "teacher helping an individual student"
         },
         {
           "key": "character",
           "title": "Character development",
           "description": "Academic growth and character development go hand in hand.",
-          "alt": "Illustrative placeholder — students collaborating"
+          "alt": "students collaborating"
         }
       ]
     },
@@ -319,7 +319,7 @@
         { "title": "Innovation", "description": "Create, test and improve" }
       ],
       "cta": "Explore our academics",
-      "alt": "Illustrative placeholder — students engaged in a science and robotics project"
+      "alt": "students engaged in a science and robotics project"
     },
     "Souls": {
       "eyebrow": "Human development",
@@ -328,7 +328,7 @@
       "valuesLabel": "The values that guide us",
       "values": ["Empathy", "Respect", "Responsibility", "Perseverance", "Integrity"],
       "cta": "Our values",
-      "alt": "Illustrative placeholder — teacher and students sharing a warm moment"
+      "alt": "teacher and students sharing a warm moment"
     },
     "Journey": {
       "eyebrow": "Our educational journey",
@@ -342,7 +342,7 @@
           "grades": "Pre-Kínder & Kínder",
           "description": "Curiosity begins here. Learning through exploration, play, relationships and meaningful experiences.",
           "cta": "Explore Early Years",
-          "alt": "Illustrative placeholder — Early Years students"
+          "alt": "Early Years students"
         },
         {
           "key": "elementary",
@@ -350,7 +350,7 @@
           "grades": "1st–6th Grade",
           "description": "Building strong foundations. Developing academic skills, independence, creativity and confidence.",
           "cta": "Explore Elementary",
-          "alt": "Illustrative placeholder — Elementary students"
+          "alt": "Elementary students"
         },
         {
           "key": "middleSchool",
@@ -358,7 +358,7 @@
           "grades": "7th–9th Grade",
           "description": "Discovering who I am. Students develop deeper thinking, responsibility, independence and self-awareness.",
           "cta": "Explore Middle School",
-          "alt": "Illustrative placeholder — Middle School students"
+          "alt": "Middle School students"
         },
         {
           "key": "highSchool",
@@ -366,7 +366,7 @@
           "grades": "10th–12th Grade",
           "description": "Preparing for what comes next. Students strengthen academic skills, leadership, independence and readiness for university and beyond.",
           "cta": "Explore High School",
-          "alt": "Illustrative placeholder — High School students"
+          "alt": "High School students"
         }
       ]
     },
@@ -380,37 +380,37 @@
           "key": "science",
           "title": "Science",
           "tagline": "Explore. Question. Discover.",
-          "alt": "Illustrative placeholder — students conducting an experiment"
+          "alt": "students conducting an experiment"
         },
         {
           "key": "robotics",
           "title": "Robotics & programming",
           "tagline": "Imagine. Build. Program.",
-          "alt": "Illustrative placeholder — robotics project in action"
+          "alt": "robotics project in action"
         },
         {
           "key": "arts",
           "title": "Arts",
           "tagline": "Create. Express. Inspire.",
-          "alt": "Illustrative placeholder — drawing, painting or digital art"
+          "alt": "drawing, painting or digital art"
         },
         {
           "key": "music",
           "title": "Music",
           "tagline": "Discover. Practice. Perform.",
-          "alt": "Illustrative placeholder — students playing instruments"
+          "alt": "students playing instruments"
         },
         {
           "key": "sports",
           "title": "Sports",
           "tagline": "Challenge. Persevere. Achieve.",
-          "alt": "Illustrative placeholder — JOLA sports activities"
+          "alt": "JOLA sports activities"
         },
         {
           "key": "equestrian",
           "title": "Equestrian",
           "tagline": "Discipline. Confidence. Connection.",
-          "alt": "Illustrative placeholder — JOLA equestrian programme"
+          "alt": "JOLA equestrian programme"
         }
       ]
     },
@@ -423,7 +423,7 @@
       "body": "Our small classroom model allows teachers to know their students, understand their learning needs and provide more individualized support.",
       "footnote": "*Class size subject to verification by grade level before publication.",
       "cta": "Discover our approach",
-      "alt": "Illustrative placeholder — one teacher with a small group of students"
+      "alt": "one teacher with a small group of students"
     },
     "Academics": {
       "eyebrow": "Curriculum",
@@ -448,12 +448,12 @@
       "intro": "Discover your interests. Develop your talents. Find your passion.",
       "cta": "Explore life at JOLA",
       "items": [
-        { "key": "sports", "title": "Sports", "alt": "Illustrative placeholder — JOLA sports" },
-        { "key": "arts", "title": "Arts", "alt": "Illustrative placeholder — JOLA arts" },
-        { "key": "music", "title": "Music", "alt": "Illustrative placeholder — JOLA music" },
-        { "key": "clubs", "title": "Clubs", "alt": "Illustrative placeholder — JOLA clubs" },
-        { "key": "leadership", "title": "Leadership", "alt": "Illustrative placeholder — student leadership" },
-        { "key": "community", "title": "Community", "alt": "Illustrative placeholder — community activities" }
+        { "key": "sports", "title": "Sports", "alt": "JOLA sports" },
+        { "key": "arts", "title": "Arts", "alt": "JOLA arts" },
+        { "key": "music", "title": "Music", "alt": "JOLA music" },
+        { "key": "clubs", "title": "Clubs", "alt": "JOLA clubs" },
+        { "key": "leadership", "title": "Leadership", "alt": "student leadership" },
+        { "key": "community", "title": "Community", "alt": "community activities" }
       ]
     },
     "Values": {
@@ -485,14 +485,14 @@
       "intro": "A learning environment designed to inspire curiosity, creativity, collaboration and growth.",
       "cta": "Explore our campus",
       "items": [
-        { "title": "Classrooms", "alt": "Illustrative placeholder — classrooms" },
-        { "title": "Science", "alt": "Illustrative placeholder — science spaces" },
-        { "title": "Robotics", "alt": "Illustrative placeholder — robotics spaces" },
-        { "title": "Arts", "alt": "Illustrative placeholder — arts spaces" },
-        { "title": "Music", "alt": "Illustrative placeholder — music spaces" },
-        { "title": "Sports", "alt": "Illustrative placeholder — sports facilities" },
-        { "title": "Outdoor spaces", "alt": "Illustrative placeholder — outdoor spaces" },
-        { "title": "Students", "alt": "Illustrative placeholder — JOLA students" }
+        { "title": "Classrooms", "alt": "classrooms" },
+        { "title": "Science", "alt": "science spaces" },
+        { "title": "Robotics", "alt": "robotics spaces" },
+        { "title": "Arts", "alt": "arts spaces" },
+        { "title": "Music", "alt": "music spaces" },
+        { "title": "Sports", "alt": "sports facilities" },
+        { "title": "Outdoor spaces", "alt": "outdoor spaces" },
+        { "title": "Students", "alt": "JOLA students" }
       ],
       "lightboxLabel": "Campus photo gallery"
     },
@@ -502,7 +502,7 @@
       "keywords": ["Strength", "Determination", "Nobility", "Perseverance"],
       "body": "The Stallion represents the spirit we want our students to develop: confidence, determination and the courage to keep moving forward.",
       "cta": "Meet the Stallions",
-      "alt": "Illustrative placeholder — JOLA students representing the Stallion spirit"
+      "alt": "JOLA students representing the Stallion spirit"
     },
     "Stories": {
       "eyebrow": "JOLA stories",
@@ -522,7 +522,7 @@
       "name": "Lic. María Teresa Alvestegui",
       "role": "Director",
       "cta": "Read the full message",
-      "alt": "Portrait placeholder for Lic. María Teresa Alvestegui"
+      "alt": "Portrait of Lic. María Teresa Alvestegui"
     },
     "Testimonials": {
       "eyebrow": "Family voices",
@@ -561,13 +561,28 @@
         "Real experiences",
         "A caring community"
       ],
-      "alt": "Illustrative placeholder — a group of JOLA students together"
+      "alt": "a group of JOLA students together"
+    },
+    "Location": {
+      "eyebrow": "Location & contact",
+      "title": "VISIT US IN TIQUIPAYA",
+      "intro": "We are on Calle Santiaguilla casi Cuba, Tiquipaya, Cochabamba. Write to us or book a visit to see the campus.",
+      "addressTitle": "Address",
+      "phoneTitle": "Phone",
+      "hoursTitle": "Hours",
+      "hours": "Monday to Friday, 08:00 – 16:00",
+      "emailTitle": "Email",
+      "admissionsTitle": "Admissions",
+      "mapLabel": "JOLA School location map",
+      "mapTitle": "Calle Santiaguilla casi Cuba, Tiquipaya",
+      "directions": "Get directions",
+      "visitCta": "Book a visit"
     },
     "FinalCta": {
       "title": "THE FUTURE STARTS WITH A LOVE FOR LEARNING.",
       "subtitle": "Discover what makes JOLA different.",
       "cta": "Book a visit",
-      "alt": "Illustrative placeholder — students walking together"
+      "alt": "students walking together"
     }
   },
   "About": {
@@ -575,7 +590,7 @@
       "eyebrow": "About JOLA",
       "title": "WHO WE ARE",
       "description": "A bilingual school in Cochabamba, Bolivia, where academic challenge and human development go hand in hand.",
-      "alt": "Illustrative placeholder — JOLA campus life"
+      "alt": "JOLA campus life"
     },
     "philosophy": {
       "eyebrow": "Our philosophy",
@@ -621,7 +636,7 @@
       "eyebrow": "Academics",
       "title": "A CURRICULUM BUILT ON CURIOSITY",
       "description": "Strong academic foundations. Meaningful learning experiences. High expectations.",
-      "alt": "Illustrative placeholder — JOLA academic life"
+      "alt": "JOLA academic life"
     },
     "levels": {
       "eyebrow": "Our educational journey",
@@ -651,23 +666,23 @@
     "english": {
       "title": "ENGLISH",
       "body": "English is part of our students' everyday learning experience.",
-      "alt": "Illustrative placeholder — bilingual learning in action"
+      "alt": "bilingual learning in action"
     },
     "steam": {
       "title": "STEAM",
       "body": "Students investigate, experiment, create and solve real problems.",
-      "alt": "Illustrative placeholder — science and robotics learning"
+      "alt": "science and robotics learning"
     },
     "technology": {
       "title": "TECHNOLOGY & INNOVATION",
       "body": "Technology becomes a tool for creativity, exploration and problem-solving.",
-      "alt": "Illustrative placeholder — technology and innovation"
+      "alt": "technology and innovation"
     },
     "smallClasses": {
       "title": "SMALL CLASSES",
       "body": "Our small classroom model allows teachers to know, support and challenge every student.",
       "cta": "Read about small classes",
-      "alt": "Illustrative placeholder — a teacher working with a small group of students"
+      "alt": "a teacher working with a small group of students"
     },
     "cta": {
       "title": "READY TO SEE LEARNING IN ACTION?",
@@ -690,7 +705,7 @@
     "early-years": {
       "title": "Early Years",
       "description": "Our youngest learners explore the world through play, relationships and meaningful experiences. Curiosity leads the way as they build confidence, language and independence.",
-      "alt": "Illustrative placeholder - Early Years students exploring",
+      "alt": "Early Years students exploring",
       "approach": "Learning is hands-on and play-based. Teachers observe each child, follow their interests and create rich experiences that connect the classroom with the world around them.",
       "highlights": [
         "Curiosity and a love of learning",
@@ -701,7 +716,7 @@
     "elementary": {
       "title": "Elementary",
       "description": "The elementary years build strong foundations in literacy, numeracy and understanding of the world, while nurturing creativity, independence and a growth mindset.",
-      "alt": "Illustrative placeholder - Elementary students learning",
+      "alt": "Elementary students learning",
       "approach": "Clear foundations meet inquiry-led projects. Students learn to ask questions, explain their thinking and work with others while teachers give focused support.",
       "highlights": [
         "Strong literacy and numeracy foundations",
@@ -712,7 +727,7 @@
     "middle-school": {
       "title": "Middle School",
       "description": "Adolescents develop deeper thinking, stronger responsibility and a clearer sense of who they are as learners and as people.",
-      "alt": "Illustrative placeholder - Middle School students",
+      "alt": "Middle School students",
       "approach": "Greater independence is paired with close guidance. Students take ownership of their learning, explore interests and learn to reflect on their strengths and next steps.",
       "highlights": [
         "Critical and independent thinking",
@@ -723,7 +738,7 @@
     "high-school": {
       "title": "High School",
       "description": "The final stages strengthen academic skills, leadership and independence, preparing students for university and for life beyond school.",
-      "alt": "Illustrative placeholder - High School students",
+      "alt": "High School students",
       "approach": "Rigorous learning is combined with personal support. Students refine their ideas, manage their time and grow into young people ready to lead and contribute.",
       "highlights": [
         "University-ready academic skills",
@@ -734,7 +749,7 @@
     "english": {
       "title": "English",
       "description": "English is part of everyday learning at JOLA. Students read, write, discuss and present with growing confidence across the curriculum.",
-      "alt": "Illustrative placeholder - bilingual learning in action",
+      "alt": "bilingual learning in action",
       "approach": "English is taught as a living language, not as an isolated subject. Students use it to explore ideas, collaborate with peers and share what they have learned.",
       "highlights": [
         "Reading and writing with confidence",
@@ -745,7 +760,7 @@
     "mathematics": {
       "title": "Mathematics",
       "description": "Students build number sense, reasoning and problem-solving skills that help them approach unfamiliar challenges with confidence.",
-      "alt": "Illustrative placeholder - students working on mathematics",
+      "alt": "students working on mathematics",
       "approach": "Concepts are introduced through concrete experiences and visual models, then developed through practice, discussion and real-world problems.",
       "highlights": [
         "Number sense and fluency",
@@ -756,7 +771,7 @@
     "science": {
       "title": "Science",
       "description": "Science at JOLA begins with questions. Students observe, investigate and explain the world around them through hands-on exploration.",
-      "alt": "Illustrative placeholder - students conducting an experiment",
+      "alt": "students conducting an experiment",
       "approach": "Lessons combine exploration, experimentation and discussion. Students learn to make predictions, test ideas and communicate what they discover.",
       "highlights": [
         "Observation and inquiry",
@@ -767,7 +782,7 @@
     "social-studies": {
       "title": "Social Studies",
       "description": "Students explore people, places, history and communities, building an understanding of how the world works and their place in it.",
-      "alt": "Illustrative placeholder - students exploring history and community",
+      "alt": "students exploring history and community",
       "approach": "Topics are explored through stories, sources, maps and discussion, helping students connect the past with the present and care about their community.",
       "highlights": [
         "Understanding communities and cultures",
@@ -778,7 +793,7 @@
     "reading": {
       "title": "Reading",
       "description": "Reading opens every other subject. We nurture thoughtful readers who enjoy books and read to learn across the curriculum.",
-      "alt": "Illustrative placeholder - students reading together",
+      "alt": "students reading together",
       "approach": "Daily reading, shared texts and guided discussion help students make meaning, build vocabulary and develop their own voice as readers.",
       "highlights": [
         "Reading fluency and comprehension",
@@ -789,7 +804,7 @@
     "steam": {
       "title": "STEAM",
       "description": "STEAM brings science, technology, engineering, arts and mathematics together. Students investigate, design, build and solve real problems.",
-      "alt": "Illustrative placeholder - science and robotics learning",
+      "alt": "science and robotics learning",
       "approach": "Projects connect disciplines. Students ask questions, build prototypes, test and improve their ideas, learning that mistakes are part of discovery.",
       "highlights": [
         "Design and problem-solving",
@@ -800,7 +815,7 @@
     "technology": {
       "title": "Technology and Innovation",
       "description": "Technology becomes a tool for creativity, exploration and problem-solving rather than an end in itself.",
-      "alt": "Illustrative placeholder - technology and innovation",
+      "alt": "technology and innovation",
       "approach": "Students learn to use technology thoughtfully and responsibly, creating and sharing work while understanding the ideas behind the tools.",
       "highlights": [
         "Digital literacy and confidence",
@@ -811,7 +826,7 @@
     "arts": {
       "title": "Arts",
       "description": "The arts give students another language for ideas and emotions, developing creativity, expression and appreciation.",
-      "alt": "Illustrative placeholder - students creating art",
+      "alt": "students creating art",
       "approach": "Students explore music, visual art and movement, experimenting with materials and ideas and sharing their work with others.",
       "highlights": [
         "Creative expression",
@@ -822,7 +837,7 @@
     "self-society": {
       "title": "Self and Society",
       "description": "Students learn about themselves, their relationships and the wider community, developing empathy, responsibility and resilience.",
-      "alt": "Illustrative placeholder - students working together",
+      "alt": "students working together",
       "approach": "Reflection, conversation and real experiences help students understand their emotions, care for others and take an active role in their community.",
       "highlights": [
         "Self-awareness and confidence",
@@ -833,7 +848,7 @@
     "small-classes": {
       "title": "Small Classes",
       "description": "Small classes help teachers know every student well: how they learn, what challenges them and what helps them thrive.",
-      "alt": "Illustrative placeholder - a teacher working with a small group",
+      "alt": "a teacher working with a small group",
       "approach": "With fewer students in the room, teachers can notice needs early, adapt lessons and give feedback that helps every child make steady progress.",
       "highlights": [
         "Individual attention",
@@ -847,7 +862,7 @@
       "eyebrow": "Life at JOLA",
       "title": "MORE THAN A CLASSROOM",
       "description": "What students experience beyond lessons: campus, sport, art, music, clubs, equestrian and the Stallion spirit.",
-      "alt": "Illustrative placeholder — student life at JOLA"
+      "alt": "student life at JOLA"
     },
     "experience": {
       "eyebrow": "The JOLA experience",
@@ -869,7 +884,7 @@
       "eyebrow": "Admissions",
       "title": "YOUR CHILD'S JOURNEY STARTS HERE",
       "description": "Discover JOLA, visit the campus, begin the process and join the community.",
-      "alt": "Illustrative placeholder — the JOLA community"
+      "alt": "the JOLA community"
     },
     "process": {
       "eyebrow": "The admissions journey",
@@ -894,7 +909,7 @@
       "eyebrow": "Pre-registration",
       "title": "START YOUR APPLICATION",
       "description": "Complete the student's information to start the admissions process. The admissions team will contact you about availability and next steps.",
-      "alt": "Illustrative image — JOLA admissions process"
+      "alt": "JOLA admissions process"
     },
     "aside": {
       "eyebrow": "What to expect",
@@ -959,7 +974,7 @@
       "eyebrow": "Contact",
       "title": "WE WOULD BE GLAD TO HEAR FROM YOU",
       "description": "Contact JOLA School in Cochabamba, Bolivia, or request a campus visit through the admissions team.",
-      "alt": "Illustrative placeholder — JOLA campus"
+      "alt": "JOLA campus"
     },
     "details": {
       "eyebrow": "Contact details",
@@ -991,7 +1006,7 @@
       "eyebrow": "JOLA stories",
       "title": "LEARNING IN ACTION",
       "description": "What is happening now at JOLA: learning, community moments and Stallion spotlights.",
-      "alt": "Illustrative placeholder — JOLA stories"
+      "alt": "JOLA stories"
     },
     "demoNote": "Some entries are clearly labelled demonstration content. Authorized JOLA stories will replace them before publication.",
     "empty": "Stories will be published here soon.",

@@ -45,7 +45,7 @@ export default async function PreInscriptionPage({
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         description={t("hero.description")}
-        image="/images/placeholders/admissions-hero.jpg"
+        image="/images/high-school/high-school-08.jpeg"
         alt={t("hero.alt")}
         pageLabel={t("hero.eyebrow")}
       />

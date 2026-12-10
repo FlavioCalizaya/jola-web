@@ -22,22 +22,12 @@ export function SiteHeader() {
   const common = useTranslations("Common");
   const pathname = usePathname();
   const prefersReducedMotion = useReducedMotion();
-  const [scrolled, setScrolled] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const mobilePanelRef = useRef<HTMLDivElement>(null);
 
-  const isHome = pathname === "/";
-  const transparent = isHome && !scrolled && !mobileOpen;
-  const tone = transparent ? "light" : "dark";
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 32);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  const tone = "dark";
 
   useEffect(() => {
     if (!mobileOpen) return;
@@ -106,12 +96,7 @@ export function SiteHeader() {
   return (
     <>
       <header
-        className={cn(
-          "fixed inset-x-0 top-0 z-50 transition-all duration-500",
-          transparent
-            ? "bg-gradient-to-b from-navy-deep/55 to-transparent"
-            : "border-b border-navy/8 bg-cream/95 shadow-[0_10px_40px_-30px_rgba(18,38,61,0.55)] backdrop-blur-xl",
-        )}
+        className="fixed inset-x-0 top-0 z-50 border-b border-navy/8 bg-cream/95 shadow-[0_10px_40px_-30px_rgba(18,38,61,0.55)] backdrop-blur-xl"
       >
         <div className="shell flex h-20 items-center justify-between gap-4 lg:h-[5.5rem]">
           <Link
@@ -136,11 +121,8 @@ export function SiteHeader() {
                     href={item.href}
                     className={cn(
                       "relative py-2 text-[0.64rem] font-bold uppercase tracking-[0.15em] transition-colors xl:text-[0.68rem] xl:tracking-[0.17em]",
-                      tone === "light"
-                        ? "text-white/78 hover:text-white"
-                        : "text-navy/70 hover:text-navy",
-                      active &&
-                        (tone === "light" ? "text-white" : "text-navy"),
+                      "text-navy/70 hover:text-navy",
+                      active && "text-navy",
                     )}
                   >
                     {t(item.key)}
@@ -170,11 +152,8 @@ export function SiteHeader() {
                       href={item.href}
                       className={cn(
                         "py-2 text-[0.64rem] font-bold uppercase tracking-[0.15em] transition-colors xl:text-[0.68rem] xl:tracking-[0.17em]",
-                        tone === "light"
-                          ? "text-white/78 hover:text-white"
-                          : "text-navy/70 hover:text-navy",
-                        active &&
-                          (tone === "light" ? "text-white" : "text-navy"),
+                        "text-navy/70 hover:text-navy",
+                        active && "text-navy",
                       )}
                     >
                       {t(item.key)}
@@ -188,10 +167,7 @@ export function SiteHeader() {
                         setOpenDropdown(menuOpen ? null : item.key)
                       }
                       className={cn(
-                        "rounded-sm p-1 transition-colors",
-                        tone === "light"
-                          ? "text-white/60 hover:text-white"
-                          : "text-navy/45 hover:text-navy",
+                        "rounded-sm p-1 text-navy/45 transition-colors hover:text-navy",
                       )}
                     >
                       <ChevronDown
@@ -242,7 +218,7 @@ export function SiteHeader() {
             <LanguageSwitcher tone={tone} />
             <ButtonLink
               href="/admissions/book-a-visit"
-              variant={transparent ? "primary" : "navy"}
+              variant="navy"
               size="sm"
             >
               {common("bookVisit")}
@@ -256,10 +232,7 @@ export function SiteHeader() {
             aria-controls="mobile-navigation"
             aria-label={t("openMenu")}
             className={cn(
-              "inline-flex size-11 items-center justify-center rounded-full border transition-colors lg:hidden",
-              tone === "light"
-                ? "border-white/30 text-white hover:bg-white/10"
-                : "border-navy/15 text-navy hover:bg-navy/5",
+              "inline-flex size-11 items-center justify-center rounded-full border border-navy/15 text-navy transition-colors hover:bg-navy/5 lg:hidden",
             )}
           >
             <span className="flex flex-col gap-1.5" aria-hidden="true">

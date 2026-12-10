@@ -54,11 +54,6 @@ export function TestimonialCarousel({
                 <span className="font-sans text-[0.62rem] font-bold uppercase tracking-[0.18em] text-gold-soft">
                   {current.author}
                 </span>
-                {current.isDemo && (
-                  <span className="rounded-full border border-gold/50 px-2.5 py-1 text-[0.5rem] font-bold uppercase tracking-[0.14em] text-gold-soft/80">
-                    {t("badge")}
-                  </span>
-                )}
               </footer>
             </motion.blockquote>
           </AnimatePresence>

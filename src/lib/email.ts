@@ -19,7 +19,8 @@ function getTransporter() {
   const host = process.env.SMTP_HOST?.trim();
   const port = Number(process.env.SMTP_PORT ?? 587);
   const user = process.env.SMTP_USER?.trim();
-  const pass = process.env.SMTP_PASS?.trim();
+  // Gmail app passwords are often copied with spaces; strip them.
+  const pass = process.env.SMTP_PASS?.trim().replace(/\s+/g, "");
 
   if (!host || !user || !pass) {
     return null;
@@ -69,7 +70,10 @@ export async function sendVisitRequestNotification(data: VisitNotificationData) 
     return { ok: false, reason: "no_recipient" };
   }
 
-  const from = process.env.SMTP_FROM ?? process.env.SMTP_USER;
+  const from =
+    process.env.SMTP_FROM?.trim() ||
+    process.env.SMTP_USER?.trim() ||
+    "JOLA School <jola.school.web@gmail.com>";
   const student = data.studentName ? data.studentName : "No indicado";
   const grade = data.grade ? data.grade : "No indicado";
   const time = data.preferredTime ? data.preferredTime : "Sin preferencia";
@@ -155,6 +159,7 @@ Responda a este correo o contacte directamente a la familia usando los datos ant
     await transporter.sendMail({
       from,
       to,
+      replyTo: data.email,
       subject,
       text,
       html,
@@ -209,7 +214,10 @@ export async function sendPreInscriptionNotification(
     return { ok: false, reason: "no_recipient" };
   }
 
-  const from = process.env.SMTP_FROM ?? process.env.SMTP_USER;
+  const from =
+    process.env.SMTP_FROM?.trim() ||
+    process.env.SMTP_USER?.trim() ||
+    "JOLA School <jola.school.web@gmail.com>";
   const heardAbout = data.heardAbout ? data.heardAbout : "No indicado";
   const subject = `Nueva pre-inscripción — ${data.studentName}`;
 

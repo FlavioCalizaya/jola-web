@@ -42,7 +42,15 @@ export type HeroLabels = {
   visit: string;
 };
 
-const AUTOPLAY_MS = 7000;
+const AUTOPLAY_MS = 4000;
+
+const STEAM_LETTERS = [
+  { key: "S", src: "/images/site/S-min.png" },
+  { key: "T", src: "/images/site/T-min.png" },
+  { key: "E", src: "/images/site/E-min.png" },
+  { key: "A", src: "/images/site/A-min.png" },
+  { key: "M", src: "/images/site/M-min.png" },
+] as const;
 
 function fill(template: string, values: Record<string, string | number>) {
   return template.replace(/\{(\w+)\}/g, (match, key: string) =>
@@ -59,8 +67,6 @@ export function HeroSlider({
 }) {
   const [index, setIndex] = useState(0);
   const [userPaused, setUserPaused] = useState<boolean | null>(null);
-  const [hovered, setHovered] = useState(false);
-  const [focused, setFocused] = useState(false);
   const [pageHidden, setPageHidden] = useState(false);
   const touchStart = useRef<number | null>(null);
   const reduceMotion = useReducedMotion();
@@ -68,7 +74,7 @@ export function HeroSlider({
   const total = slides.length;
   const current = slides[index] ?? slides[0];
   const playing = userPaused === null ? !reduceMotion : !userPaused;
-  const running = playing && !hovered && !focused && !pageHidden && total > 1;
+  const running = playing && !pageHidden && total > 1;
 
   useEffect(() => {
     if (!running) return;
@@ -102,15 +108,7 @@ export function HeroSlider({
       role="region"
       aria-roledescription="carousel"
       aria-label={labels.region}
-      className="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-navy-deep text-white"
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
-      onFocusCapture={() => setFocused(true)}
-      onBlurCapture={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
-          setFocused(false);
-        }
-      }}
+      className="relative isolate flex min-h-[92svh] flex-col overflow-hidden bg-cream text-ink lg:min-h-[100svh]"
       onKeyDown={(event) => {
         if (event.key === "ArrowLeft") {
           event.preventDefault();
@@ -132,58 +130,70 @@ export function HeroSlider({
         touchStart.current = null;
       }}
     >
-      {slides.map((slide, slideIndex) => (
-        <motion.div
-          key={slide.image}
-          aria-hidden={slideIndex !== index}
-          className="absolute inset-0 -z-20"
-          initial={false}
-          animate={{ opacity: slideIndex === index ? 1 : 0 }}
-          transition={{ duration: reduceMotion ? 0 : 1.1, ease: "easeOut" }}
-        >
-          <Image
-            src={slide.image}
-            alt={slide.alt}
-            fill
-            priority={slideIndex === 0}
-            sizes="100vw"
-            quality={88}
-            className={cn(
-              "object-cover",
-              slide.position ?? "object-[center_45%]",
-            )}
-          />
-        </motion.div>
-      ))}
+      {slides.map((slide, slideIndex) => {
+        const isActive = slideIndex === index;
+        // Alternate between a slow zoom-out and a slow zoom-in so each slide
+        // feels like the old Revolution Slider pan/zoom banner.
+        const zoomOut = slideIndex % 2 === 0;
+
+        return (
+          <motion.div
+            key={slide.image}
+            aria-hidden={!isActive}
+            className="absolute inset-0 -z-20 overflow-hidden"
+            initial={false}
+            animate={{ opacity: isActive ? 1 : 0 }}
+            transition={{ duration: reduceMotion ? 0 : 1.1, ease: "easeOut" }}
+          >
+            <motion.div
+              className="absolute inset-0"
+              initial={
+                reduceMotion
+                  ? false
+                  : {
+                      scale: zoomOut ? 1.14 : 1,
+                      x: zoomOut ? "-1%" : "1%",
+                    }
+              }
+              animate={
+                reduceMotion
+                  ? { scale: 1, x: "0%" }
+                  : isActive
+                    ? { scale: zoomOut ? 1 : 1.12, x: "0%" }
+                    : {
+                        scale: zoomOut ? 1.14 : 1,
+                        x: zoomOut ? "-1%" : "1%",
+                      }
+              }
+              transition={{
+                duration: reduceMotion ? 0 : (AUTOPLAY_MS + 800) / 1000,
+                ease: "linear",
+              }}
+            >
+              <Image
+                src={slide.image}
+                alt={slide.alt}
+                fill
+                priority={slideIndex === 0}
+                sizes="100vw"
+                quality={88}
+                className={cn(
+                  "object-cover",
+                  slide.position ?? "object-[center_45%]",
+                )}
+              />
+            </motion.div>
+          </motion.div>
+        );
+      })}
 
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-r from-navy-deep via-navy-deep/82 to-navy-deep/15"
+        className="absolute inset-0 -z-10 bg-gradient-to-r from-white via-white/85 to-white/15 sm:via-white/70"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-t from-navy-deep via-navy-deep/20 to-navy-deep/60"
-      />
-      <div
-        aria-hidden="true"
-        className="texture-grain absolute inset-0 -z-10 opacity-40"
-      />
-
-      <div
-        aria-hidden="true"
-        className="absolute -right-32 top-16 -z-10 size-[30rem] rounded-full bg-aqua/25 blur-[120px]"
-      />
-      <div
-        aria-hidden="true"
-        className="absolute -left-24 bottom-24 -z-10 size-[22rem] rounded-full bg-coral/20 blur-[110px]"
-      />
-      <div
-        aria-hidden="true"
-        className="absolute right-[16%] top-[30%] -z-10 hidden size-3 rounded-full bg-sun/80 lg:block"
-      />
-      <div
-        aria-hidden="true"
-        className="absolute right-[22%] top-[22%] -z-10 hidden size-2 rounded-full bg-aqua/80 lg:block"
+        className="absolute inset-x-0 bottom-0 -z-10 h-1/3 bg-gradient-to-t from-white/90 to-transparent"
       />
 
       <div className="shell relative flex flex-1 flex-col justify-end pb-24 pt-32 sm:pb-10 lg:pt-40">
@@ -195,19 +205,19 @@ export function HeroSlider({
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="max-w-4xl"
           >
-            <p className="eyebrow text-aqua-soft">{current.eyebrow}</p>
-            <h1 className="mt-6 font-display text-[clamp(2.35rem,6.4vw,5.2rem)] leading-[0.94] tracking-[-0.025em] text-white">
+            <p className="eyebrow text-teal-deep">{current.eyebrow}</p>
+            <h1 className="mt-6 font-display text-[clamp(2.15rem,5.6vw,4.6rem)] leading-[1.02] tracking-[-0.01em] text-navy">
               {current.title}{" "}
-              <span className="italic text-gold-soft">{current.accent}</span>
+              <span className="text-teal">{current.accent}</span>
             </h1>
-            <p className="body-lg mt-6 max-w-xl text-white/78">
+            <p className="body-lg mt-6 max-w-xl text-ink-soft">
               {current.description}
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <Link
                 href={current.href}
-                className="group inline-flex min-h-13 items-center justify-center gap-3 rounded-full bg-gold px-8 py-4 font-sans text-[0.68rem] font-bold uppercase tracking-[0.18em] text-navy-deep transition-all duration-300 hover:bg-gold-soft"
+                className="group inline-flex min-h-13 items-center justify-center gap-3 rounded-full bg-teal px-8 py-4 font-sans text-[0.68rem] font-bold uppercase tracking-[0.18em] text-white shadow-[0_14px_34px_-18px_rgba(43,108,176,0.9)] transition-all duration-300 hover:bg-teal-deep"
               >
                 {current.cta}
                 <ArrowUpRight
@@ -219,7 +229,7 @@ export function HeroSlider({
               {current.href !== "/admissions/book-a-visit" && (
                 <Link
                   href="/admissions/book-a-visit"
-                  className="group inline-flex min-h-13 items-center justify-center gap-3 rounded-full border border-white/35 px-8 py-4 font-sans text-[0.68rem] font-bold uppercase tracking-[0.18em] text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-navy-deep"
+                  className="group inline-flex min-h-13 items-center justify-center gap-3 rounded-full border border-navy/25 px-8 py-4 font-sans text-[0.68rem] font-bold uppercase tracking-[0.18em] text-navy transition-all duration-300 hover:border-navy hover:bg-navy hover:text-white"
                 >
                   {labels.visit}
                   <ArrowUpRight
@@ -231,7 +241,7 @@ export function HeroSlider({
               )}
             </div>
 
-            <p className="mt-8 flex items-center gap-3 text-[0.6rem] font-bold uppercase tracking-[0.2em] text-white/55">
+            <p className="mt-8 flex items-center gap-3 text-[0.6rem] font-bold uppercase tracking-[0.2em] text-navy/55">
               <span
                 aria-hidden="true"
                 className="size-1.5 rounded-full bg-aqua"
@@ -241,7 +251,7 @@ export function HeroSlider({
           </motion.div>
 
           <div className="hidden flex-col items-end gap-4 lg:flex">
-            <div className="jola-float flex items-center gap-3 rounded-full border border-white/20 bg-cream py-2 pl-2 pr-5 shadow-[0_24px_50px_-24px_rgba(0,0,0,0.65)]">
+            <div className="jola-float flex items-center gap-3 rounded-full border border-navy/10 bg-white py-2 pl-2 pr-5 shadow-[0_24px_50px_-24px_rgba(2,27,85,0.45)]">
               <span className="grid size-16 shrink-0 place-items-center rounded-full bg-white">
                 <Image
                   src="/images/site/cabeza.png"
@@ -257,16 +267,50 @@ export function HeroSlider({
             </div>
             <p
               aria-hidden="true"
-              className="font-sans text-[0.62rem] font-bold tracking-[0.28em] text-white/55"
+              className="font-sans text-[0.62rem] font-bold tracking-[0.28em] text-navy/55"
             >
               {String(position).padStart(2, "0")}{" "}
-              <span className="text-white/25">{labels.of}</span>{" "}
+              <span className="text-navy/25">{labels.of}</span>{" "}
               {String(total).padStart(2, "0")}
             </p>
           </div>
         </div>
 
-        <div className="mt-10 flex items-center justify-between gap-4 border-t border-white/15 pt-5">
+        <motion.div
+          key={`steam-${index}`}
+          aria-hidden="true"
+          style={{ perspective: 900 }}
+          className="mt-7 flex items-end gap-1.5 sm:gap-2.5"
+        >
+          {STEAM_LETTERS.map((letter, letterIndex) => (
+            <motion.span
+              key={letter.key}
+              initial={
+                reduceMotion
+                  ? false
+                  : { opacity: 0, rotateY: 360, scale: 0.85 }
+              }
+              animate={{ opacity: 1, rotateY: 0, scale: 1 }}
+              transition={{
+                duration: 0.5,
+                delay: 0.18 + letterIndex * 0.24,
+                ease: [0.34, 1.56, 0.64, 1],
+              }}
+              className="block"
+            >
+              <Image
+                src={letter.src}
+                alt=""
+                width={900}
+                height={1095}
+                sizes="(max-width: 640px) 52px, 112px"
+                className="h-[clamp(3rem,9vw,7rem)] w-auto drop-shadow-[0_10px_18px_rgba(2,27,85,0.16)]"
+              />
+            </motion.span>
+          ))}
+        </motion.div>
+
+        <div className="mt-10 flex items-center justify-between gap-4 border-t border-navy/12 pt-5">
           <div className="flex items-center gap-1">
             {slides.map((slide, slideIndex) => {
               const isActive = slideIndex === index;
@@ -286,30 +330,31 @@ export function HeroSlider({
                     className={cn(
                       "relative block overflow-hidden rounded-full transition-all duration-500",
                       isActive
-                        ? "h-1.5 w-14 bg-white/25"
-                        : "size-2.5 bg-white/35 group-hover/dot:bg-white/75",
+                        ? "h-1.5 w-14 bg-navy/20"
+                        : "size-2.5 bg-navy/30 group-hover/dot:bg-navy/60",
                     )}
                   >
                     {isActive && (
                       <span
                         key={`${index}-progress`}
                         data-paused={!running}
-                        className="hero-progress absolute inset-0 rounded-full bg-gold"
+                        style={{ animationDuration: `${AUTOPLAY_MS}ms` }}
+                        className="hero-progress absolute inset-0 rounded-full bg-teal"
                       />
                     )}
                   </span>
                 </button>
               );
             })}
-            <span className="ml-2 hidden font-sans text-[0.6rem] font-bold tracking-[0.22em] text-white/45 sm:inline">
+            <span className="ml-2 hidden font-sans text-[0.6rem] font-bold tracking-[0.22em] text-navy/45 sm:inline">
               {String(position).padStart(2, "0")}{" "}
-              <span className="text-white/25">/</span>{" "}
+              <span className="text-navy/25">/</span>{" "}
               {String(total).padStart(2, "0")}
             </span>
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="mr-3 hidden items-center gap-2 text-[0.56rem] font-bold uppercase tracking-[0.18em] text-white/50 xl:flex">
+            <span className="mr-3 hidden items-center gap-2 text-[0.56rem] font-bold uppercase tracking-[0.18em] text-navy/50 xl:flex">
               {labels.scroll}
               <ArrowDown
                 aria-hidden="true"
@@ -321,7 +366,7 @@ export function HeroSlider({
               type="button"
               onClick={() => setUserPaused(!playing)}
               aria-label={playing ? labels.pause : labels.play}
-              className="inline-flex size-10 items-center justify-center rounded-full border border-white/25 bg-white/[0.06] text-white/75 backdrop-blur-sm transition-colors hover:border-white hover:bg-white hover:text-navy-deep"
+              className="inline-flex size-10 items-center justify-center rounded-full border border-navy/20 bg-white/70 text-navy/70 backdrop-blur-sm transition-colors hover:border-teal hover:bg-teal hover:text-white"
             >
               {playing ? (
                 <Pause
@@ -341,7 +386,7 @@ export function HeroSlider({
               type="button"
               onClick={() => go(-1)}
               aria-label={labels.previous}
-              className="inline-flex size-10 items-center justify-center rounded-full border border-white/25 bg-white/[0.06] text-white/75 backdrop-blur-sm transition-colors hover:border-white hover:bg-white hover:text-navy-deep"
+              className="inline-flex size-10 items-center justify-center rounded-full border border-navy/20 bg-white/70 text-navy/70 backdrop-blur-sm transition-colors hover:border-teal hover:bg-teal hover:text-white"
             >
               <ArrowLeft
                 aria-hidden="true"
@@ -353,7 +398,7 @@ export function HeroSlider({
               type="button"
               onClick={() => go(1)}
               aria-label={labels.next}
-              className="inline-flex size-10 items-center justify-center rounded-full border border-white/25 bg-white/[0.06] text-white/75 backdrop-blur-sm transition-colors hover:border-white hover:bg-white hover:text-navy-deep"
+              className="inline-flex size-10 items-center justify-center rounded-full border border-navy/20 bg-white/70 text-navy/70 backdrop-blur-sm transition-colors hover:border-teal hover:bg-teal hover:text-white"
             >
               <ArrowRight
                 aria-hidden="true"

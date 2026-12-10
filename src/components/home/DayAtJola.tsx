@@ -52,9 +52,6 @@ export async function DayAtJola() {
               </Reveal>
             ))}
           </ol>
-          <p className="mt-10 border-t border-navy/10 pt-5 text-xs leading-relaxed text-ink-soft/65">
-            {t("note")}
-          </p>
         </div>
       </div>
     </section>

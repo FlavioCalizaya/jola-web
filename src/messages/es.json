@@ -193,7 +193,7 @@
           "accent": "como jugar.",
           "description": "Un colegio bilingüe donde cada día es una aventura: curiosidad, amistad y ganas de descubrir.",
           "cta": "Conoce JOLA",
-          "alt": "Estudiantes de JOLA aprendiendo con tablets en el aula"
+          "alt": "Estudiantes de JOLA en clase"
         },
         {
           "eyebrow": "Mentes curiosas",
@@ -201,7 +201,7 @@
           "accent": "con las manos.",
           "description": "Ciencia, robótica y programación: espacios para experimentar, equivocarse y volver a intentarlo.",
           "cta": "Explora STEAM",
-          "alt": "Estudiante de JOLA construyendo un robot en clase"
+          "alt": "Estudiantes de JOLA en una actividad STEAM"
         },
         {
           "eyebrow": "Almas creativas",
@@ -209,7 +209,7 @@
           "accent": "también enseñan.",
           "description": "Guitarra, teclado y plástica para que cada estudiante encuentre su propia voz.",
           "cta": "Descubre arte y música",
-          "alt": "Estudiante de JOLA tocando la guitarra"
+          "alt": "Estudiantes de JOLA en una actividad artística"
         },
         {
           "eyebrow": "Un lugar para crecer",
@@ -217,7 +217,7 @@
           "accent": "y feliz.",
           "description": "Grupos pequeños, acompañamiento cercano y una comunidad que celebra cada logro.",
           "cta": "Agenda una visita",
-          "alt": "Estudiantes de JOLA jugando en el patio del colegio"
+          "alt": "Estudiantes de JOLA compartiendo en el colegio"
         }
       ]
     },
@@ -273,37 +273,37 @@
           "key": "bilingual",
           "title": "Educación bilingüe",
           "description": "El inglés forma parte de la experiencia diaria de aprendizaje de nuestros estudiantes.",
-          "alt": "Imagen de referencia — docente y estudiantes interactuando en inglés"
+          "alt": "docente y estudiantes interactuando en inglés"
         },
         {
           "key": "small",
           "title": "Aulas pequeñas",
           "description": "Nuestro modelo de aulas pequeñas permite que los profesores conozcan, apoyen y desafíen a cada estudiante.",
-          "alt": "Imagen de referencia — docente trabajando con un grupo pequeño"
+          "alt": "docente trabajando con un grupo pequeño"
         },
         {
           "key": "steam",
           "title": "Aprendizaje STEAM",
           "description": "Los estudiantes investigan, experimentan, crean y resuelven problemas reales.",
-          "alt": "Imagen de referencia — experimento de ciencias o proyecto de robótica"
+          "alt": "experimento de ciencias o proyecto de robótica"
         },
         {
           "key": "technology",
           "title": "Tecnología e innovación",
           "description": "La tecnología se convierte en una herramienta para la creatividad, la exploración y la resolución de problemas.",
-          "alt": "Imagen de referencia — estudiante programando o dibujando digitalmente"
+          "alt": "estudiante programando o dibujando digitalmente"
         },
         {
           "key": "personalized",
           "title": "Atención personalizada",
           "description": "Buscamos comprender las fortalezas, necesidades y formas de aprender de cada estudiante.",
-          "alt": "Imagen de referencia — docente apoyando a un estudiante"
+          "alt": "docente apoyando a un estudiante"
         },
         {
           "key": "character",
           "title": "Desarrollo del carácter",
           "description": "El crecimiento académico y el desarrollo del carácter van de la mano.",
-          "alt": "Imagen de referencia — estudiantes colaborando"
+          "alt": "estudiantes colaborando"
         }
       ]
     },
@@ -319,7 +319,7 @@
         { "title": "Innovación", "description": "Crear, probar y mejorar" }
       ],
       "cta": "Explora nuestra propuesta académica",
-      "alt": "Imagen de referencia — estudiantes trabajando en ciencias y robótica"
+      "alt": "estudiantes trabajando en ciencias y robótica"
     },
     "Souls": {
       "eyebrow": "Desarrollo humano",
@@ -328,7 +328,7 @@
       "valuesLabel": "Los valores que nos guían",
       "values": ["Empatía", "Respeto", "Responsabilidad", "Perseverancia", "Integridad"],
       "cta": "Nuestros valores",
-      "alt": "Imagen de referencia — docente y estudiantes compartiendo un momento cercano"
+      "alt": "docente y estudiantes compartiendo un momento cercano"
     },
     "Journey": {
       "eyebrow": "Nuestro recorrido educativo",
@@ -342,7 +342,7 @@
           "grades": "Pre-Kínder y Kínder",
           "description": "La curiosidad comienza aquí. Aprendizaje a través de la exploración, el juego, las relaciones y experiencias significativas.",
           "cta": "Explorar Early Years",
-          "alt": "Imagen de referencia — estudiantes de Early Years"
+          "alt": "estudiantes de Early Years"
         },
         {
           "key": "elementary",
@@ -350,7 +350,7 @@
           "grades": "1.º a 6.º grado",
           "description": "Construir bases sólidas. Desarrollar habilidades académicas, independencia, creatividad y confianza.",
           "cta": "Explorar Elementary",
-          "alt": "Imagen de referencia — estudiantes de Elementary"
+          "alt": "estudiantes de Elementary"
         },
         {
           "key": "middleSchool",
@@ -358,7 +358,7 @@
           "grades": "7.º a 9.º grado",
           "description": "Descubrir quién soy. Los estudiantes desarrollan pensamiento profundo, responsabilidad, independencia y autoconocimiento.",
           "cta": "Explorar Middle School",
-          "alt": "Imagen de referencia — estudiantes de Middle School"
+          "alt": "estudiantes de Middle School"
         },
         {
           "key": "highSchool",
@@ -366,7 +366,7 @@
           "grades": "10.º a 12.º grado",
           "description": "Prepararse para lo que viene. Los estudiantes fortalecen habilidades académicas, liderazgo, independencia y preparación para la universidad y más allá.",
           "cta": "Explorar High School",
-          "alt": "Imagen de referencia — estudiantes de High School"
+          "alt": "estudiantes de High School"
         }
       ]
     },
@@ -380,37 +380,37 @@
           "key": "science",
           "title": "Ciencias",
           "tagline": "Explorar. Preguntar. Descubrir.",
-          "alt": "Imagen de referencia — estudiantes realizando un experimento"
+          "alt": "estudiantes realizando un experimento"
         },
         {
           "key": "robotics",
           "title": "Robótica y programación",
           "tagline": "Imaginar. Construir. Programar.",
-          "alt": "Imagen de referencia — proyecto de robótica en acción"
+          "alt": "proyecto de robótica en acción"
         },
         {
           "key": "arts",
           "title": "Arte",
           "tagline": "Crear. Expresar. Inspirar.",
-          "alt": "Imagen de referencia — dibujo, pintura o arte digital"
+          "alt": "dibujo, pintura o arte digital"
         },
         {
           "key": "music",
           "title": "Música",
           "tagline": "Descubrir. Practicar. Interpretar.",
-          "alt": "Imagen de referencia — estudiantes tocando instrumentos"
+          "alt": "estudiantes tocando instrumentos"
         },
         {
           "key": "sports",
           "title": "Deportes",
           "tagline": "Desafiar. Perseverar. Lograr.",
-          "alt": "Imagen de referencia — actividades deportivas de JOLA"
+          "alt": "actividades deportivas de JOLA"
         },
         {
           "key": "equestrian",
           "title": "Equitación",
           "tagline": "Disciplina. Confianza. Conexión.",
-          "alt": "Imagen de referencia — programa de equitación de JOLA"
+          "alt": "programa de equitación de JOLA"
         }
       ]
     },
@@ -423,7 +423,7 @@
       "body": "Nuestro modelo de aulas pequeñas permite que nuestros profesores conozcan a sus estudiantes, comprendan sus necesidades de aprendizaje y brinden una atención más individualizada.",
       "footnote": "*Cifra sujeta a verificación por nivel antes de su publicación.",
       "cta": "Conoce nuestro enfoque",
-      "alt": "Imagen de referencia — un docente con un grupo pequeño de estudiantes"
+      "alt": "un docente con un grupo pequeño de estudiantes"
     },
     "Academics": {
       "eyebrow": "Currículo",
@@ -448,12 +448,12 @@
       "intro": "Descubre tus intereses. Desarrolla tus talentos. Encuentra tu pasión.",
       "cta": "Explora la vida en JOLA",
       "items": [
-        { "key": "sports", "title": "Deportes", "alt": "Imagen de referencia — deportes en JOLA" },
-        { "key": "arts", "title": "Arte", "alt": "Imagen de referencia — arte en JOLA" },
-        { "key": "music", "title": "Música", "alt": "Imagen de referencia — música en JOLA" },
-        { "key": "clubs", "title": "Clubes", "alt": "Imagen de referencia — clubes en JOLA" },
-        { "key": "leadership", "title": "Liderazgo", "alt": "Imagen de referencia — liderazgo estudiantil" },
-        { "key": "community", "title": "Comunidad", "alt": "Imagen de referencia — actividades comunitarias" }
+        { "key": "sports", "title": "Deportes", "alt": "deportes en JOLA" },
+        { "key": "arts", "title": "Arte", "alt": "arte en JOLA" },
+        { "key": "music", "title": "Música", "alt": "música en JOLA" },
+        { "key": "clubs", "title": "Clubes", "alt": "clubes en JOLA" },
+        { "key": "leadership", "title": "Liderazgo", "alt": "liderazgo estudiantil" },
+        { "key": "community", "title": "Comunidad", "alt": "actividades comunitarias" }
       ]
     },
     "Values": {
@@ -485,14 +485,14 @@
       "intro": "Un entorno de aprendizaje diseñado para inspirar curiosidad, creatividad, colaboración y crecimiento.",
       "cta": "Explora nuestro campus",
       "items": [
-        { "title": "Aulas", "alt": "Imagen de referencia — aulas" },
-        { "title": "Ciencias", "alt": "Imagen de referencia — espacios de ciencias" },
-        { "title": "Robótica", "alt": "Imagen de referencia — espacios de robótica" },
-        { "title": "Arte", "alt": "Imagen de referencia — espacios de arte" },
-        { "title": "Música", "alt": "Imagen de referencia — espacios de música" },
-        { "title": "Deportes", "alt": "Imagen de referencia — instalaciones deportivas" },
-        { "title": "Espacios al aire libre", "alt": "Imagen de referencia — espacios al aire libre" },
-        { "title": "Estudiantes", "alt": "Imagen de referencia — estudiantes de JOLA" }
+        { "title": "Aulas", "alt": "aulas" },
+        { "title": "Ciencias", "alt": "espacios de ciencias" },
+        { "title": "Robótica", "alt": "espacios de robótica" },
+        { "title": "Arte", "alt": "espacios de arte" },
+        { "title": "Música", "alt": "espacios de música" },
+        { "title": "Deportes", "alt": "instalaciones deportivas" },
+        { "title": "Espacios al aire libre", "alt": "espacios al aire libre" },
+        { "title": "Estudiantes", "alt": "estudiantes de JOLA" }
       ],
       "lightboxLabel": "Galería fotográfica del campus"
     },
@@ -502,7 +502,7 @@
       "keywords": ["Fuerza", "Determinación", "Nobleza", "Perseverancia"],
       "body": "El Stallion representa el espíritu que queremos desarrollar en nuestros estudiantes: confianza, determinación y el valor de seguir avanzando.",
       "cta": "Conoce a los Stallions",
-      "alt": "Imagen de referencia — estudiantes de JOLA representando el espíritu Stallion"
+      "alt": "estudiantes de JOLA representando el espíritu Stallion"
     },
     "Stories": {
       "eyebrow": "Historias JOLA",
@@ -522,7 +522,7 @@
       "name": "Lic. María Teresa Alvestegui",
       "role": "Directora",
       "cta": "Lee el mensaje completo",
-      "alt": "Retrato de referencia de la Lic. María Teresa Alvestegui"
+      "alt": "Retrato de la Lic. María Teresa Alvestegui"
     },
     "Testimonials": {
       "eyebrow": "Voces de familias",
@@ -561,13 +561,28 @@
         "Experiencias reales",
         "Una comunidad cercana"
       ],
-      "alt": "Imagen de referencia — un grupo de estudiantes de JOLA"
+      "alt": "un grupo de estudiantes de JOLA"
+    },
+    "Location": {
+      "eyebrow": "Ubicación y contacto",
+      "title": "VISÍTANOS EN TIQUIPAYA",
+      "intro": "Estamos en Calle Santiaguilla casi Cuba, Tiquipaya, Cochabamba. Escríbenos o agenda una visita para conocer el campus.",
+      "addressTitle": "Dirección",
+      "phoneTitle": "Teléfono",
+      "hoursTitle": "Horario",
+      "hours": "Lunes a viernes, 08:00 – 16:00",
+      "emailTitle": "Correo",
+      "admissionsTitle": "Admisiones",
+      "mapLabel": "Mapa de ubicación de JOLA School",
+      "mapTitle": "Calle Santiaguilla casi Cuba, Tiquipaya",
+      "directions": "Cómo llegar",
+      "visitCta": "Agenda una visita"
     },
     "FinalCta": {
       "title": "EL FUTURO COMIENZA CON EL AMOR POR APRENDER.",
       "subtitle": "Descubre lo que hace diferente a JOLA.",
       "cta": "Agenda una visita",
-      "alt": "Imagen de referencia — estudiantes caminando juntos"
+      "alt": "estudiantes caminando juntos"
     }
   },
   "About": {
@@ -575,7 +590,7 @@
       "eyebrow": "Sobre JOLA",
       "title": "QUIÉNES SOMOS",
       "description": "Un colegio bilingüe en Cochabamba, Bolivia, donde el desafío académico y el desarrollo humano van de la mano.",
-      "alt": "Imagen de referencia — vida en el campus de JOLA"
+      "alt": "vida en el campus de JOLA"
     },
     "philosophy": {
       "eyebrow": "Nuestra filosofía",
@@ -621,7 +636,7 @@
       "eyebrow": "Académico",
       "title": "UN CURRÍCULO BASADO EN LA CURIOSIDAD",
       "description": "Bases académicas sólidas. Experiencias de aprendizaje significativas. Altas expectativas.",
-      "alt": "Imagen de referencia — vida académica en JOLA"
+      "alt": "vida académica en JOLA"
     },
     "levels": {
       "eyebrow": "Nuestro recorrido educativo",
@@ -651,23 +666,23 @@
     "english": {
       "title": "INGLÉS",
       "body": "El inglés forma parte de la experiencia diaria de aprendizaje de nuestros estudiantes.",
-      "alt": "Imagen de referencia — aprendizaje bilingüe en acción"
+      "alt": "aprendizaje bilingüe en acción"
     },
     "steam": {
       "title": "STEAM",
       "body": "Los estudiantes investigan, experimentan, crean y resuelven problemas reales.",
-      "alt": "Imagen de referencia — aprendizaje de ciencias y robótica"
+      "alt": "aprendizaje de ciencias y robótica"
     },
     "technology": {
       "title": "TECNOLOGÍA E INNOVACIÓN",
       "body": "La tecnología se convierte en una herramienta para la creatividad, la exploración y la resolución de problemas.",
-      "alt": "Imagen de referencia — tecnología e innovación"
+      "alt": "tecnología e innovación"
     },
     "smallClasses": {
       "title": "AULAS PEQUEÑAS",
       "body": "Nuestro modelo de aulas pequeñas permite que los profesores conozcan, apoyen y desafíen a cada estudiante.",
       "cta": "Conoce las aulas pequeñas",
-      "alt": "Imagen de referencia — un docente trabajando con un grupo pequeño de estudiantes"
+      "alt": "un docente trabajando con un grupo pequeño de estudiantes"
     },
     "cta": {
       "title": "¿LISTO PARA VER EL APRENDIZAJE EN ACCIÓN?",
@@ -690,7 +705,7 @@
     "early-years": {
       "title": "Early Years (Primeros años)",
       "description": "Nuestros estudiantes más pequeños exploran el mundo a través del juego, las relaciones y experiencias con sentido. La curiosidad guía el camino mientras desarrollan confianza, lenguaje e independencia.",
-      "alt": "Imagen de referencia — estudiantes de Early Years explorando",
+      "alt": "estudiantes de Early Years explorando",
       "approach": "El aprendizaje es práctico y se basa en el juego. Los docentes observan a cada niño, siguen sus intereses y crean experiencias enriquecedoras que conectan el aula con el mundo que lo rodea.",
       "highlights": [
         "Curiosidad y amor por el aprendizaje",
@@ -701,7 +716,7 @@
     "elementary": {
       "title": "Elementary (Primaria)",
       "description": "Los años de primaria construyen bases sólidas de lectura, escritura, matemáticas y comprensión del mundo, al tiempo que fomentan la creatividad, la independencia y una mentalidad de crecimiento.",
-      "alt": "Imagen de referencia — estudiantes de primaria aprendiendo",
+      "alt": "estudiantes de primaria aprendiendo",
       "approach": "Las bases claras se combinan con proyectos de indagación. Los estudiantes aprenden a hacer preguntas, explicar su pensamiento y trabajar con otros, mientras los docentes brindan apoyo focalizado.",
       "highlights": [
         "Bases sólidas de lectura y matemáticas",
@@ -712,7 +727,7 @@
     "middle-school": {
       "title": "Middle School (Secuencia media)",
       "description": "Los adolescentes desarrollan un pensamiento más profundo, mayor responsabilidad y una comprensión más clara de quiénes son como estudiantes y como personas.",
-      "alt": "Imagen de referencia — estudiantes de secuencia media",
+      "alt": "estudiantes de secuencia media",
       "approach": "La mayor independencia se acompaña de una guía cercana. Los estudiantes asumen la responsabilidad de su aprendizaje, exploran sus intereses y aprenden a reflexionar sobre sus fortalezas y próximos pasos.",
       "highlights": [
         "Pensamiento crítico e independiente",
@@ -723,7 +738,7 @@
     "high-school": {
       "title": "High School (Secundaria)",
       "description": "Las etapas finales fortalecen las habilidades académicas, el liderazgo y la independencia, preparando a los estudiantes para la universidad y para la vida más allá de la escuela.",
-      "alt": "Imagen de referencia — estudiantes de secundaria",
+      "alt": "estudiantes de secundaria",
       "approach": "El aprendizaje exigente se combina con el apoyo personal. Los estudiantes refinan sus ideas, gestionan su tiempo y crecen como jóvenes listos para liderar y aportar a la comunidad.",
       "highlights": [
         "Habilidades académicas listas para la universidad",
@@ -734,7 +749,7 @@
     "english": {
       "title": "Inglés",
       "description": "El inglés forma parte del aprendizaje diario en JOLA. Los estudiantes leen, escriben, conversan y presentan con creciente confianza en todas las áreas del currículo.",
-      "alt": "Imagen de referencia — aprendizaje bilingüe en acción",
+      "alt": "aprendizaje bilingüe en acción",
       "approach": "El inglés se enseña como un idioma vivo, no como una materia aislada. Los estudiantes lo usan para explorar ideas, colaborar con sus compañeros y compartir lo que han aprendido.",
       "highlights": [
         "Lectura y escritura con confianza",
@@ -745,7 +760,7 @@
     "mathematics": {
       "title": "Matemáticas",
       "description": "Los estudiantes desarrollan sentido numérico, razonamiento y habilidades de resolución de problemas que les permiten enfrentar desafíos nuevos con confianza.",
-      "alt": "Imagen de referencia — estudiantes trabajando en matemáticas",
+      "alt": "estudiantes trabajando en matemáticas",
       "approach": "Los conceptos se introducen a través de experiencias concretas y modelos visuales, y se desarrollan luego con práctica, diálogo y problemas de la vida real.",
       "highlights": [
         "Sentido numérico y fluidez",
@@ -756,7 +771,7 @@
     "science": {
       "title": "Ciencias",
       "description": "Las ciencias en JOLA comienzan con preguntas. Los estudiantes observan, investigan y explican el mundo que los rodea mediante la exploración práctica.",
-      "alt": "Imagen de referencia — estudiantes realizando un experimento",
+      "alt": "estudiantes realizando un experimento",
       "approach": "Las clases combinan exploración, experimentación y conversación. Los estudiantes aprenden a hacer predicciones, probar ideas y comunicar sus descubrimientos.",
       "highlights": [
         "Observación e indagación",
@@ -767,7 +782,7 @@
     "social-studies": {
       "title": "Ciencias Sociales",
       "description": "Los estudiantes exploran personas, lugares, historia y comunidades, y construyen una comprensión de cómo funciona el mundo y cuál es su lugar en él.",
-      "alt": "Imagen de referencia — estudiantes explorando historia y comunidad",
+      "alt": "estudiantes explorando historia y comunidad",
       "approach": "Los temas se exploran a través de historias, fuentes, mapas y conversaciones, ayudando a los estudiantes a conectar el pasado con el presente y a valorar su comunidad.",
       "highlights": [
         "Comprensión de comunidades y culturas",
@@ -778,7 +793,7 @@
     "reading": {
       "title": "Lectura",
       "description": "La lectura abre todas las demás áreas. Formamos lectores atentos que disfrutan los libros y leen para aprender en todo el currículo.",
-      "alt": "Imagen de referencia — estudiantes leyendo juntos",
+      "alt": "estudiantes leyendo juntos",
       "approach": "La lectura diaria, los textos compartidos y el diálogo guiado ayudan a los estudiantes a construir significado, ampliar su vocabulario y desarrollar su propia voz como lectores.",
       "highlights": [
         "Fluidez y comprensión lectora",
@@ -789,7 +804,7 @@
     "steam": {
       "title": "STEAM",
       "description": "STEAM reúne ciencia, tecnología, ingeniería, artes y matemáticas. Los estudiantes investigan, diseñan, construyen y resuelven problemas reales.",
-      "alt": "Imagen de referencia — aprendizaje de ciencias y robótica",
+      "alt": "aprendizaje de ciencias y robótica",
       "approach": "Los proyectos conectan distintas disciplinas. Los estudiantes hacen preguntas, crean prototipos, prueban y mejoran sus ideas, y aprenden que los errores son parte del descubrimiento.",
       "highlights": [
         "Diseño y resolución de problemas",
@@ -800,7 +815,7 @@
     "technology": {
       "title": "Tecnología e Innovación",
       "description": "La tecnología se convierte en una herramienta de creatividad, exploración y resolución de problemas, no en un fin en sí misma.",
-      "alt": "Imagen de referencia — tecnología e innovación",
+      "alt": "tecnología e innovación",
       "approach": "Los estudiantes aprenden a usar la tecnología de forma reflexiva y responsable, creando y compartiendo trabajos mientras comprenden las ideas detrás de las herramientas.",
       "highlights": [
         "Alfabetización y confianza digital",
@@ -811,7 +826,7 @@
     "arts": {
       "title": "Artes",
       "description": "Las artes dan a los estudiantes otro lenguaje para sus ideas y emociones, y desarrollan la creatividad, la expresión y la apreciación.",
-      "alt": "Imagen de referencia — estudiantes creando arte",
+      "alt": "estudiantes creando arte",
       "approach": "Los estudiantes exploran la música, el arte visual y el movimiento, experimentan con materiales e ideas y comparten su trabajo con los demás.",
       "highlights": [
         "Expresión creativa",
@@ -822,7 +837,7 @@
     "self-society": {
       "title": "Uno mismo y la Sociedad",
       "description": "Los estudiantes aprenden sobre sí mismos, sus relaciones y la comunidad, desarrollando empatía, responsabilidad y resiliencia.",
-      "alt": "Imagen de referencia — estudiantes trabajando juntos",
+      "alt": "estudiantes trabajando juntos",
       "approach": "La reflexión, la conversación y las experiencias reales ayudan a los estudiantes a comprender sus emociones, cuidar de los demás y participar activamente en su comunidad.",
       "highlights": [
         "Autoconocimiento y confianza",
@@ -833,7 +848,7 @@
     "small-classes": {
       "title": "Aulas pequeñas",
       "description": "Las aulas pequeñas permiten que los docentes conozcan bien a cada estudiante: cómo aprende, qué lo desafía y qué lo ayuda a crecer.",
-      "alt": "Imagen de referencia — un docente trabajando con un grupo pequeño",
+      "alt": "un docente trabajando con un grupo pequeño",
       "approach": "Con menos estudiantes en el aula, los docentes pueden detectar las necesidades a tiempo, adaptar las clases y dar una retroalimentación que ayude a cada niño a progresar de forma constante.",
       "highlights": [
         "Atención individual",
@@ -847,7 +862,7 @@
       "eyebrow": "Vida en JOLA",
       "title": "MUCHO MÁS QUE UN AULA",
       "description": "Lo que los estudiantes viven más allá de las lecciones: campus, deporte, arte, música, clubes, equitación y el espíritu Stallion.",
-      "alt": "Imagen de referencia — vida estudiantil en JOLA"
+      "alt": "vida estudiantil en JOLA"
     },
     "experience": {
       "eyebrow": "La experiencia JOLA",
@@ -869,7 +884,7 @@
       "eyebrow": "Admisiones",
       "title": "EL CAMINO DE TU HIJO COMIENZA AQUÍ",
       "description": "Conoce JOLA, visita el campus, inicia el proceso y únete a la comunidad.",
-      "alt": "Imagen de referencia — la comunidad de JOLA"
+      "alt": "la comunidad de JOLA"
     },
     "process": {
       "eyebrow": "El recorrido de admisiones",
@@ -894,7 +909,7 @@
       "eyebrow": "Pre-inscripción",
       "title": "INICIA TU POSTULACIÓN",
       "description": "Completa la información del estudiante para iniciar el proceso de admisión. El equipo de admisiones se comunicará contigo para informarte del cupo y los pasos a seguir.",
-      "alt": "Imagen de referencia — proceso de admisión de JOLA"
+      "alt": "proceso de admisión de JOLA"
     },
     "aside": {
       "eyebrow": "Qué puedes esperar",
@@ -959,7 +974,7 @@
       "eyebrow": "Contacto",
       "title": "SERÁ UN GUSTO ESCUCHARTE",
       "description": "Contacta a JOLA School en Cochabamba, Bolivia, o solicita una visita al campus con el equipo de admisiones.",
-      "alt": "Imagen de referencia — campus de JOLA"
+      "alt": "campus de JOLA"
     },
     "details": {
       "eyebrow": "Datos de contacto",
@@ -991,7 +1006,7 @@
       "eyebrow": "Historias JOLA",
       "title": "APRENDER EN ACCIÓN",
       "description": "Lo que está pasando ahora en JOLA: aprendizaje, momentos de comunidad y perfiles de nuestros Stallions.",
-      "alt": "Imagen de referencia — historias de JOLA"
+      "alt": "historias de JOLA"
     },
     "demoNote": "Algunas entradas son contenido de demostración claramente identificado. Las historias autorizadas de JOLA las reemplazarán antes de la publicación.",
     "empty": "Las historias se publicarán aquí pronto.",

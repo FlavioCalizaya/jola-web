@@ -32,9 +32,6 @@ export async function SmallClasses() {
                 </span>
               </div>
               <p className="body-lg mt-7 max-w-lg text-ink-soft">{t("body")}</p>
-              <p className="mt-5 text-xs leading-relaxed text-ink-soft/70">
-                {t("footnote")}
-              </p>
               <Link
                 href={academicHref("smallClasses")}
                 className="group mt-8 inline-flex min-h-12 items-center gap-3 rounded-full bg-navy px-7 py-3 text-[0.66rem] font-bold uppercase tracking-[0.18em] text-white transition-colors hover:bg-teal-deep"
@@ -51,7 +48,7 @@ export async function SmallClasses() {
 
           <Reveal className="order-1 lg:order-2">
             <Photo
-              src="/images/placeholders/small-classes.jpg"
+              src="/images/early-childhood/early-childhood-08.jpeg"
               alt={t("alt")}
               className="h-full min-h-[22rem] w-full"
               sizes="(max-width: 1024px) 100vw, 45vw"

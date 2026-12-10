@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { Archivo_Black, Roboto } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -12,22 +12,23 @@ import { siteConfig } from "@/lib/site";
 
 import "../globals.css";
 
-const manrope = Manrope({
-  variable: "--font-manrope",
+const roboto = Roboto({
+  variable: "--font-roboto",
   subsets: ["latin"],
-  display: "swap",
-});
-
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["300", "400", "500", "700", "900"],
   style: ["normal", "italic"],
   display: "swap",
 });
 
+const archivoBlack = Archivo_Black({
+  variable: "--font-archivo",
+  subsets: ["latin"],
+  weight: "400",
+  display: "swap",
+});
+
 export const viewport: Viewport = {
-  themeColor: "#12263d",
+  themeColor: "#ffffff",
   colorScheme: "light",
 };
 
@@ -53,12 +54,46 @@ export async function generateMetadata({
         ? "JOLA School es un colegio bilingüe en Cochabamba, Bolivia. Una educación bilingüe que inspira a los estudiantes a aprender, crear, liderar y transformar su mundo."
         : "JOLA School is a bilingual school in Cochabamba, Bolivia. A bilingual education that inspires students to learn, create, lead and make a difference in their world.",
     applicationName: siteConfig.name,
-    authors: [{ name: siteConfig.name }],
+    authors: [{ name: siteConfig.name, url: siteConfig.url }],
     creator: siteConfig.name,
     publisher: siteConfig.name,
+    category: "education",
+    keywords:
+      locale === "es"
+        ? [
+            "jolaschool",
+            "JOLA School",
+            "colegio bilingüe Cochabamba",
+            "colegio Tiquipaya",
+            "educación bilingüe Bolivia",
+            "colegio privado Cochabamba",
+          ]
+        : [
+            "jolaschool",
+            "JOLA School",
+            "bilingual school Cochabamba",
+            "school in Tiquipaya",
+            "bilingual education Bolivia",
+            "private school Cochabamba",
+          ],
     formatDetection: { email: false, address: false, telephone: false },
     icons: {
       icon: "/favicon.ico",
+      apple: "/logo.png",
+    },
+    verification: siteConfig.googleSiteVerification
+      ? { google: siteConfig.googleSiteVerification }
+      : undefined,
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
     },
     openGraph: {
       type: "website",
@@ -100,7 +135,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       data-scroll-behavior="smooth"
-      className={`${manrope.variable} ${cormorant.variable} h-full`}
+      className={`${roboto.variable} ${archivoBlack.variable} h-full`}
     >
       <body className="flex min-h-full flex-col bg-cream text-ink antialiased">
         <NextIntlClientProvider messages={messages}>

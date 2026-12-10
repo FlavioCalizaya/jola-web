@@ -63,7 +63,7 @@ export async function NurturingSouls() {
         <Reveal className="relative order-1 lg:order-2">
           <div className="absolute -right-5 -top-5 hidden h-full w-full border border-gold/40 lg:block" />
           <Photo
-            src="/images/placeholders/souls.jpg"
+            src="/images/early-childhood/early-childhood-04.jpeg"
             alt={t("alt")}
             className="relative aspect-[4/5] w-full"
             sizes="(max-width: 1024px) 100vw, 44vw"

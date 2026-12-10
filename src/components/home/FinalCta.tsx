@@ -10,9 +10,9 @@ export async function FinalCta() {
   const t = await getTranslations("Home.FinalCta");
 
   return (
-    <section className="relative isolate flex min-h-[72svh] items-center overflow-hidden bg-navy-deep text-white">
+    <section className="relative isolate flex min-h-[64svh] items-center overflow-hidden bg-cream text-ink">
       <Photo
-        src="/images/placeholders/final-cta.jpg"
+        src="/images/early-childhood/early-childhood-13.jpeg"
         alt={t("alt")}
         sizes="100vw"
         className="absolute inset-0 -z-20 h-full w-full"
@@ -20,26 +20,26 @@ export async function FinalCta() {
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-navy-deep/72"
+        className="absolute inset-0 -z-10 bg-white/85"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-t from-navy-deep via-transparent to-navy-deep/40"
+        className="absolute inset-0 -z-10 bg-gradient-to-t from-white via-white/80 to-white/40"
       />
 
       <div className="shell relative py-24 text-center">
         <Reveal>
-          <p className="eyebrow justify-center text-gold-soft">JOLA School</p>
-          <h2 className="display-lg mx-auto mt-7 max-w-4xl text-white">
+          <p className="eyebrow justify-center text-teal-deep">JOLA School</p>
+          <h2 className="display-lg mx-auto mt-7 max-w-4xl text-navy">
             {t("title")}
           </h2>
-          <p className="body-lg mx-auto mt-6 max-w-xl text-white/70">
+          <p className="body-lg mx-auto mt-6 max-w-xl text-ink-soft">
             {t("subtitle")}
           </p>
           <div className="mt-10 flex justify-center">
             <Link
               href="/admissions/book-a-visit"
-              className="group inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-gold px-9 py-4 text-[0.7rem] font-bold uppercase tracking-[0.18em] text-navy-deep transition-colors hover:bg-gold-soft"
+              className="group inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-teal px-9 py-4 text-[0.7rem] font-bold uppercase tracking-[0.18em] text-white shadow-[0_14px_34px_-18px_rgba(43,108,176,0.9)] transition-colors hover:bg-teal-deep"
             >
               {t("cta")}
               <ArrowUpRight

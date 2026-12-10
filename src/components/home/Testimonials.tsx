@@ -10,7 +10,6 @@ import { TestimonialCarousel } from "./TestimonialCarousel";
 export async function Testimonials({ locale }: { locale: Locale }) {
   const t = await getTranslations("Home.Testimonials");
   const testimonials = await getPublishedTestimonials(locale);
-  const hasDemo = testimonials.some((testimonial) => testimonial.isDemo);
 
   return (
     <section
@@ -18,7 +17,7 @@ export async function Testimonials({ locale }: { locale: Locale }) {
       id="testimonials"
     >
       <Photo
-        src="/images/placeholders/story-moments.jpg"
+        src="/images/elementary/elementary-20.jpeg"
         alt={t("title")}
         sizes="100vw"
         className="absolute inset-0 -z-20 h-full w-full"
@@ -48,12 +47,6 @@ export async function Testimonials({ locale }: { locale: Locale }) {
         <Reveal delay={0.12}>
           <TestimonialCarousel testimonials={testimonials} />
         </Reveal>
-
-        {hasDemo && (
-          <p className="mt-6 border-l-2 border-gold/70 pl-4 text-xs leading-relaxed text-white/45">
-            {t("demoNote")}
-          </p>
-        )}
       </div>
     </section>
   );

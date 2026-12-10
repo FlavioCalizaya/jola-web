@@ -31,30 +31,30 @@ type CardMeta = {
 const cardMeta: CardMeta[] = [
   {
     href: "/academics/early-years",
-    image: "/images/site/P1030123-MIN.jpg",
+    image: "/images/early-childhood/early-childhood-02.jpeg",
     icon: Baby,
-    chip: "bg-aqua text-navy-deep",
+    chip: "bg-aqua text-navy",
     glow: "from-aqua/70",
     back: "bg-navy-deep",
     ring: "group-hover:ring-aqua/60",
   },
   {
     href: "/academics",
-    image: "/images/site/P1030083-MIN.jpg",
+    image: "/images/elementary/elementary-06.jpeg",
     icon: GraduationCap,
-    chip: "bg-sun text-navy-deep",
-    glow: "from-sun/70",
-    back: "bg-teal-deep",
-    ring: "group-hover:ring-sun/60",
+    chip: "bg-lagoon text-white",
+    glow: "from-lagoon/70",
+    back: "bg-navy-deep",
+    ring: "group-hover:ring-lagoon/60",
   },
   {
     href: "/admissions",
-    image: "/images/site/P1030293-MIN.jpg",
+    image: "/images/middle-school/middle-school-01.jpeg",
     icon: ClipboardCheck,
-    chip: "bg-coral text-navy-deep",
-    glow: "from-coral/70",
-    back: "bg-terracotta",
-    ring: "group-hover:ring-coral/60",
+    chip: "bg-pine text-white",
+    glow: "from-pine/70",
+    back: "bg-navy-deep",
+    ring: "group-hover:ring-pine/60",
   },
 ];
 
@@ -270,7 +270,7 @@ export function ExploreCards() {
             title={t("title")}
             intro={t("intro")}
           />
-          <p className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-navy/10 bg-white/70 px-3 py-1.5 text-[0.56rem] font-bold uppercase tracking-[0.16em] text-navy/55 lg:self-end">
+          <p className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-navy/10 bg-white/70 px-3 py-1.5 text-[0.56rem] font-bold uppercase tracking-[0.16em] text-navy/70 lg:self-end">
             <ArrowUpRight
               aria-hidden="true"
               className="size-3.5 text-teal-deep"

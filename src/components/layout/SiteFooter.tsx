@@ -22,11 +22,10 @@ const socialIcons = {
 export async function SiteFooter() {
   const t = await getTranslations("Footer");
   const nav = await getTranslations("Nav");
-  const common = await getTranslations("Common");
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative overflow-hidden bg-navy-deep text-white">
+    <footer className="relative overflow-hidden bg-navy text-white">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -right-40 top-0 size-[34rem] rounded-full border border-white/[0.06]"
@@ -174,32 +173,27 @@ export async function SiteFooter() {
           </div>
 
           <div className="flex items-center gap-2">
-            {siteConfig.social.map((item) => {
-              const Icon = socialIcons[item.key];
-              return item.url ? (
-                <a
-                  key={item.key}
-                  href={item.url}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  aria-label={item.label}
-                  className="inline-flex size-10 items-center justify-center rounded-full border border-white/15 text-white/70 transition-colors hover:border-gold hover:text-gold"
-                >
-                  <Icon aria-hidden="true" className="size-4" strokeWidth={1.6} />
-                </a>
-              ) : (
-                <span
-                  key={item.key}
-                  title={`${item.label}: ${t("contact.socialPending")}`}
-                  className="inline-flex size-10 items-center justify-center rounded-full border border-dashed border-white/10 text-white/25"
-                >
-                  <Icon aria-hidden="true" className="size-4" strokeWidth={1.6} />
-                  <span className="sr-only">
-                    {item.label}: {t("contact.socialPending")}
-                  </span>
-                </span>
-              );
-            })}
+            {siteConfig.social
+              .filter((item) => Boolean(item.url))
+              .map((item) => {
+                const Icon = socialIcons[item.key];
+                return (
+                  <a
+                    key={item.key}
+                    href={item.url ?? "#"}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    aria-label={item.label}
+                    className="inline-flex size-10 items-center justify-center rounded-full border border-white/15 text-white/70 transition-colors hover:border-gold hover:text-gold"
+                  >
+                    <Icon
+                      aria-hidden="true"
+                      className="size-4"
+                      strokeWidth={1.6}
+                    />
+                  </a>
+                );
+              })}
             <Link
               href="/admissions/book-a-visit"
               className="ml-2 inline-flex min-h-10 items-center rounded-full bg-gold px-5 text-[0.6rem] font-bold uppercase tracking-[0.16em] text-navy-deep transition-colors hover:bg-gold-soft"
@@ -209,12 +203,11 @@ export async function SiteFooter() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-4 pt-7 text-[0.68rem] leading-relaxed text-white/35 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-4 pt-7 text-[0.68rem] leading-relaxed text-white/60 sm:flex-row sm:items-center sm:justify-between">
           <p>{t("rights", { year })}</p>
-          <p className="max-w-xl sm:text-right">{t("contentNote")}</p>
         </div>
-        <p className="mt-3 text-[0.62rem] text-white/25">
-          {common("pendingConfirmation")} · {t("contact.pendingNote")}
+        <p className="mt-3 text-[0.62rem] text-white/60">
+          {siteConfig.openingHours.label}
         </p>
       </div>
     </footer>

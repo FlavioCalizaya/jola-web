@@ -36,10 +36,8 @@ export default async function StoriesPage({
   setRequestLocale(locale);
 
   const t = await getTranslations("StoriesPage");
-  const home = await getTranslations("Home.Stories");
   const common = await getTranslations("Common");
   const stories = await getPublishedStories(locale, 24);
-  const hasDemo = stories.some((story) => story.isDemo);
 
   return (
     <>
@@ -47,21 +45,13 @@ export default async function StoriesPage({
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         description={t("hero.description")}
-        image="/images/placeholders/stories-hero.jpg"
+        image="/images/elementary/elementary-20.jpeg"
         alt={t("hero.alt")}
         pageLabel={t("hero.eyebrow")}
       />
 
       <section className="bg-cream py-24 lg:py-32">
         <div className="shell">
-          {hasDemo && (
-            <Reveal>
-              <p className="mb-12 max-w-3xl border-l-2 border-gold pl-4 text-xs leading-relaxed text-ink-soft/70">
-                {t("demoNote")}
-              </p>
-            </Reveal>
-          )}
-
           {stories.length === 0 ? (
             <p className="border-y border-navy/10 py-16 text-center text-ink-soft">
               {t("empty")}
@@ -88,11 +78,6 @@ export default async function StoriesPage({
                         {story.category && (
                           <span className="text-teal-deep">
                             {story.category}
-                          </span>
-                        )}
-                        {story.isDemo && (
-                          <span className="rounded-full border border-gold/60 px-2 py-0.5 text-[0.5rem] text-gold">
-                            {home("demoLabel")}
                           </span>
                         )}
                         {story.publishedAt && (
@@ -131,7 +116,7 @@ export default async function StoriesPage({
         title={t("hero.title")}
         body={t("hero.description")}
         ctaLabel={common("bookVisit")}
-        image="/images/placeholders/stories-hero.jpg"
+        image="/images/elementary/elementary-20.jpeg"
         imageAlt={t("hero.alt")}
         eyebrow={t("hero.eyebrow")}
       />

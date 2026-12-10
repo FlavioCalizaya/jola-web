@@ -5,7 +5,6 @@ import { notFound } from "next/navigation";
 
 import { DirectContact } from "@/components/shared/DirectContact";
 import { PageHero } from "@/components/ui/PageHero";
-import { PendingNotice } from "@/components/ui/PendingNotice";
 import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
 import { Link } from "@/i18n/navigation";
@@ -44,7 +43,7 @@ export default async function ContactPage({
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         description={t("hero.description")}
-        image="/images/placeholders/contact-hero.jpg"
+        image="/images/early-childhood/early-childhood-03.jpeg"
         alt={t("hero.alt")}
         pageLabel={t("hero.eyebrow")}
       >
@@ -162,12 +161,6 @@ export default async function ContactPage({
               </div>
             </dl>
 
-            <PendingNotice
-              title={t("details.pendingTitle")}
-              body={t("details.pendingBody")}
-              className="mt-8"
-            />
-
             <div className="mt-10 border-t border-navy/10 pt-10">
               <DirectContact />
             </div>
@@ -176,41 +169,35 @@ export default async function ContactPage({
           <Reveal delay={0.08}>
             <div className="relative">
               <Photo
-                src="/images/placeholders/campus-outdoor.jpg"
+                src="/images/middle-school/middle-school-16.jpeg"
                 alt={t("hero.alt")}
                 className="aspect-[4/3] w-full"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
               <div className="border border-t-0 border-navy/10 bg-white p-6 sm:p-8">
-                {siteConfig.mapUrl ? (
-                  <a
-                    href={siteConfig.mapUrl}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4"
-                  >
-                    {t("details.locationTitle")}
-                    <ExternalLink
-                      aria-hidden="true"
-                      className="size-3.5"
-                      strokeWidth={1.7}
-                    />
-                  </a>
-                ) : (
-                  <div className="flex min-h-40 flex-col items-center justify-center border border-dashed border-navy/20 bg-mist px-6 py-10 text-center">
-                    <MapPin
-                      aria-hidden="true"
-                      className="size-6 text-teal-deep"
-                      strokeWidth={1.5}
-                    />
-                    <p className="mt-3 text-sm font-semibold text-navy">
-                      {t("details.mapPending")}
-                    </p>
-                    <p className="mt-1 text-xs text-ink-soft/65">
-                      {t("details.pendingTitle")}
-                    </p>
-                  </div>
-                )}
+                <div className="overflow-hidden rounded-xl border border-navy/10">
+                  <iframe
+                    title={`${t("details.locationTitle")} — JOLA School`}
+                    src={siteConfig.mapEmbedUrl}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="aspect-[4/3] w-full border-0"
+                    allowFullScreen
+                  />
+                </div>
+                <a
+                  href={siteConfig.mapUrl ?? "#"}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4"
+                >
+                  {siteConfig.addressLine}
+                  <ExternalLink
+                    aria-hidden="true"
+                    className="size-3.5"
+                    strokeWidth={1.7}
+                  />
+                </a>
 
                 <div className="mt-7 border-t border-navy/10 pt-6">
                   <p className="font-display text-2xl text-navy">

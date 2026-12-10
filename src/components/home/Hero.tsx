@@ -4,22 +4,22 @@ import { HeroSlider, type HeroSlide } from "./HeroSlider";
 
 const slideMeta = [
   {
-    image: "/images/site/P1030123-MIN.jpg",
+    image: "/images/elementary/elementary-03.jpeg",
     href: "/about",
     position: "object-[center_42%]",
   },
   {
-    image: "/images/site/P1030388-MIN.jpg",
+    image: "/images/steam/steam-03.jpeg",
     href: "/academics/steam",
     position: "object-center",
   },
   {
-    image: "/images/site/P1030301-MIN.jpg",
+    image: "/images/high-school/high-school-13.jpeg",
     href: "/academics/arts",
     position: "object-center",
   },
   {
-    image: "/images/site/P1030293-MIN.jpg",
+    image: "/images/early-childhood/early-childhood-03.jpeg",
     href: "/admissions/book-a-visit",
     position: "object-center",
   },

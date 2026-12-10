@@ -15,10 +15,10 @@ import { routing, type Locale } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 
 const levelImages = [
-  "/images/placeholders/journey-early-years.jpg",
-  "/images/placeholders/journey-elementary.jpg",
-  "/images/placeholders/journey-middle.jpg",
-  "/images/placeholders/journey-high.jpg",
+  "/images/early-childhood/early-childhood-03.jpeg",
+  "/images/elementary/elementary-03.jpeg",
+  "/images/middle-school/middle-school-03.jpeg",
+  "/images/high-school/high-school-13.jpeg",
 ] as const;
 
 const levelAnchors = [
@@ -32,22 +32,22 @@ const pillars = [
   {
     key: "english",
     anchor: "english",
-    image: "/images/placeholders/why-bilingual.jpg",
+    image: "/images/elementary/elementary-06.jpeg",
   },
   {
     key: "steam",
     anchor: "steam",
-    image: "/images/placeholders/why-steam.jpg",
+    image: "/images/steam/steam-03.jpeg",
   },
   {
     key: "technology",
     anchor: "technology",
-    image: "/images/placeholders/why-technology.jpg",
+    image: "/images/technology/technology-02.jpeg",
   },
   {
     key: "smallClasses",
     anchor: "small-classes",
-    image: "/images/placeholders/why-small-classes.jpg",
+    image: "/images/early-childhood/early-childhood-07.jpeg",
   },
 ] as const;
 
@@ -97,7 +97,7 @@ export default async function AcademicsPage({
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         description={t("hero.description")}
-        image="/images/placeholders/academics-hero.jpg"
+        image="/images/high-school/high-school-08.jpeg"
         alt={t("hero.alt")}
         pageLabel={t("hero.eyebrow")}
       >
@@ -302,7 +302,7 @@ export default async function AcademicsPage({
         title={t("cta.title")}
         body={t("cta.body")}
         ctaLabel={t("cta.button")}
-        image="/images/placeholders/academics-hero.jpg"
+        image="/images/high-school/high-school-09.jpeg"
         imageAlt={t("hero.alt")}
         eyebrow={t("hero.eyebrow")}
       />

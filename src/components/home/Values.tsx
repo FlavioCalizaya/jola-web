@@ -23,7 +23,7 @@ export async function Values() {
       id="values"
     >
       <Photo
-        src="/images/placeholders/campus-outdoor.jpg"
+        src="/images/middle-school/middle-school-16.jpeg"
         alt={t("title")}
         sizes="100vw"
         className="absolute inset-0 -z-20 h-full w-full"

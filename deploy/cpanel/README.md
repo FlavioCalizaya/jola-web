@@ -4,6 +4,12 @@ This guide deploys the Next.js app on a **subdomain** of `jolaschool.org` using 
 cPanel feature **Setup Node.js App** (Phusion Passenger). The WordPress site on the
 root domain stays untouched.
 
+> **Why a subdomain and not `jolaschool.edu.bo`?**
+> This cPanel plan (`Bana-Starter-Deluxe-SSD`) allows **0 addon domains**, so a
+> second top-level domain cannot be hosted here. Subdomains are unlimited. Validate
+> on `nuevo.jolaschool.org` first. If `.edu.bo` is required at launch, run the app
+> on a VPS (or keep the `jolaschool.org` subdomain).
+
 ## Facts verified on the account
 
 | Item | Value |
@@ -11,30 +17,30 @@ root domain stays untouched.
 | cPanel | `https://jolaschool.org:2083` |
 | cPanel user / home | `uubimuuf` / `/home/uubimuuf` |
 | Shared IP | `75.102.22.57` |
-| Node.js support | **Yes** – *Setup Node.js App* + *Application Manager* (Passenger) |
-| Python / Ruby | Also available |
-| Databases | *Manage My Databases* (MySQL), phpMyAdmin, remote access |
-| Existing database | `uubimuuf_wp99` (WordPress, ~21.6 MB) – do not touch |
-| Email | *Email Accounts*, forwarders, deliverability, spam filters |
-| Extras | Terminal, Cron Jobs, JetBackup 5, MultiPHP, SSL active |
-
-**Still to confirm inside cPanel:**
-
-- [ ] Node.js versions offered by *Setup Node.js App* (must include >= 20.9).
-- [ ] Memory / CPU limits (`Resource Usage`, `LVE`).
-- [ ] Email account quota and per-mailbox size (*Email Accounts*).
+| Node.js | **20.20.2** available (default 10.24.1 — select 20) |
+| Node/Passenger apps | Unlimited |
+| Addon domains | **0 allowed** |
+| Subdomains | Unlimited |
+| Databases | Unlimited, MariaDB **11.4.13** |
+| Disk | 10 GB total, ~8.5 GB free |
+| RAM / I/O | 2 GB / 2 MB/s, 1024 IOPS, 20 entry processes |
+| Email sending | ~400 messages/hour |
+| Email | `admisiones@jolaschool.org` created (1 GB quota), IMAP/SMTP verified |
 
 ## Requirements
 
 - **Node.js >= 20.9** (Next.js 16 refuses to run on older versions).
 - **MySQL 5.7+ / MariaDB 10.3+** (Prisma `mysql` provider).
-- A subdomain, recommended: `app.jolaschool.org`.
+- A subdomain, recommended: `nuevo.jolaschool.org`.
 
 ## Step 1 – Create the subdomain
 
-cPanel → **Domains** → *Create A New Domain* → `app.jolaschool.org`.
-Leave the document root as proposed (e.g. `/home/uubimuuf/app.jolaschool.org`);
+cPanel → **Domains** → *Create A New Domain* → `nuevo.jolaschool.org`.
+Leave the document root as proposed (e.g. `/home/uubimuuf/nuevo.jolaschool.org`);
 cPanel's Node.js app will attach Passenger to it automatically.
+
+> `jolaschool.edu.bo` is currently NXDOMAIN and has no A record. Do not point the
+> subdomain at it unless the domain is registered and delegated first.
 
 ## Step 2 – Create the database and user
 
@@ -73,10 +79,10 @@ cPanel → **Software** → **Setup Node.js App** → *Create Application*:
 
 | Field | Value |
 | --- | --- |
-| Node.js version | highest available **>= 20.9** (20.x / 22.x / 24.x) |
+| Node.js version | **20.20.2** (or the highest 20.x/22.x offered) |
 | Application mode | `Production` |
 | Application root | `jola-app` |
-| Application URL | `app.jolaschool.org` |
+| Application URL | `nuevo.jolaschool.org` |
 | Application startup file | `server.js` |
 
 Save. cPanel creates the `.htaccess`/Passenger wiring; `server.js` already exists
@@ -100,18 +106,33 @@ Add them in *Setup Node.js App* → your app → **Environment variables**, or c
 ```ini
 DATABASE_URL="mysql://uubimuuf_jolaapp:...@127.0.0.1:3306/uubimuuf_jola"
 ADMIN_SESSION_SECRET="..."          # long random string, different from local
-NEXT_PUBLIC_SITE_URL="https://app.jolaschool.org"
-# SMTP (start with the current Gmail app password, switch to cPanel mail later)
+NEXT_PUBLIC_SITE_URL="https://nuevo.jolaschool.org"
+
+# Contact details shown on the site (real values)
+NEXT_PUBLIC_CONTACT_PHONE="+591 75472182"
+NEXT_PUBLIC_CONTACT_EMAIL="infojola@jolaschool.org"
+NEXT_PUBLIC_ADMISSIONS_EMAIL="admisiones@jolaschool.org"
+NEXT_PUBLIC_WHATSAPP_NUMBER="59175472182"
+NEXT_PUBLIC_CONTACT_ADDRESS_LINE="Calle Santiaguilla casi Cuba, Tiquipaya, Cochabamba, Bolivia"
+NEXT_PUBLIC_MAP_URL="https://www.google.com/maps/search/?api=1&query=-17.350246,-66.213632"
+NEXT_PUBLIC_MAP_LAT="-17.350246"
+NEXT_PUBLIC_MAP_LNG="-66.213632"
+NEXT_PUBLIC_YOUTUBE_URL="https://www.youtube.com/channel/UCi1FKFRqKMT0GKv1JBkv5Xg"
+NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=""
+
+# Outgoing notifications: Gmail sender -> admissions inbox
 SMTP_HOST="smtp.gmail.com"
 SMTP_PORT="465"
-SMTP_SECURE="true"
 SMTP_USER="jola.school.web@gmail.com"
-SMTP_PASS="..."
-SMTP_TO="admisiones@jolaschool.org"
-```
+SMTP_PASS="..."                       # Gmail 16-character app password
+SMTP_FROM="JOLA School <jola.school.web@gmail.com>"
+ADMISSIONS_NOTIFY_EMAIL="admisiones@jolaschool.org"
 
-Keep the WhatsApp/Meta values as they are; the app degrades gracefully while the
-Meta token is a placeholder.
+# Leave WhatsApp blank until Meta credentials are real; otherwise it logs 401s.
+WHATSAPP_ACCESS_TOKEN=""
+WHATSAPP_PHONE_NUMBER_ID=""
+WHATSAPP_TO="59175472182"
+```
 
 ## Step 6 – Migrate and build
 
@@ -128,13 +149,14 @@ npx prisma db seed        # only the first time, if you want demo data
 ## Step 7 – Smoke test
 
 ```bash
-curl -I https://app.jolaschool.org/
-curl -I https://app.jolaschool.org/es
-curl -I https://app.jolaschool.org/admin          # -> 307 to /admin/login
+curl -I https://nuevo.jolaschool.org/
+curl -I https://nuevo.jolaschool.org/es
+curl -I https://nuevo.jolaschool.org/admin          # -> 307 to /admin/login
 ```
 
-Then in the browser: submit a pre-inscription, open `/admin`, log in, export
-CSV / Excel / PDF.
+Then in the browser: submit a pre-registration, open `/admin`, log in, export
+CSV / Excel / PDF, and check that the notification arrived at
+`admisiones@jolaschool.org`.
 
 ## Troubleshooting
 
@@ -154,13 +176,21 @@ CSV / Excel / PDF.
 
 ## Email accounts (separate from the app)
 
-cPanel → **Email Accounts** → *Create*:
+`admisiones@jolaschool.org` is already created on cPanel (1 GB quota). Keep email
+hosted on cPanel even if the web app later moves to a VPS.
 
-- `admisiones@jolaschool.org` – main admissions inbox.
-- `no-reply@jolaschool.org` – optional sender for automated notifications.
+- cPanel → **Email Deliverability** → enable **DKIM** and **SPF** for the domain.
+- Add a **DMARC** record (`_dmarc` TXT):
+  `v=DMARC1; p=none; rua=mailto:admisiones@jolaschool.org`.
+- Webmail: `https://webmail.jolaschool.org` (IMAP 993 / SMTP 465).
 
-Per-mailbox settings: quota, forward to Gmail if desired. After creating them,
-add **DKIM** (cPanel → *Email Deliverability* → DKIM) and a **DMARC** record
-(`_dmarc` TXT, `v=DMARC1; p=none; rua=mailto:admisiones@jolaschool.org`) to
-improve deliverability. The app can then switch from Gmail SMTP to
-`mail.jolaschool.org:465` using the mailbox password.
+The app currently sends through Gmail (`jola.school.web@gmail.com`) and delivers
+to `admisiones@jolaschool.org`. To send from the cPanel mailbox instead, point
+`SMTP_HOST` to `mail.jolaschool.org` and `SMTP_USER`/`SMTP_PASS` to that mailbox.
+
+## After validation
+
+1. Confirm forms, email, map, and admin exports on `nuevo.jolaschool.org`.
+2. When ready, move the app to the final domain/VPS and update
+   `NEXT_PUBLIC_SITE_URL` so canonical URLs, sitemap, and JSON-LD point there.
+3. Submit the final domain to Google Search Console and request indexing.

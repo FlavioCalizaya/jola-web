@@ -9,10 +9,10 @@ import { Reveal } from "../ui/Reveal";
 import { SectionHeading } from "../ui/SectionHeading";
 
 const journeyImages = [
-  "/images/placeholders/journey-early-years.jpg",
-  "/images/placeholders/journey-elementary.jpg",
-  "/images/placeholders/journey-middle.jpg",
-  "/images/placeholders/journey-high.jpg",
+  "/images/early-childhood/early-childhood-06.jpeg",
+  "/images/elementary/elementary-19.jpeg",
+  "/images/middle-school/middle-school-07.jpeg",
+  "/images/high-school/high-school-08.jpeg",
 ] as const;
 
 export async function Journey() {

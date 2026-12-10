@@ -8,12 +8,12 @@ import { Reveal } from "../ui/Reveal";
 import { SectionHeading } from "../ui/SectionHeading";
 
 const beyondMeta = [
-  { image: "/images/placeholders/beyond-sports.jpg", href: "/life-at-jola#sports" },
-  { image: "/images/placeholders/beyond-arts.jpg", href: "/life-at-jola#arts" },
-  { image: "/images/placeholders/beyond-music.jpg", href: "/life-at-jola#music" },
-  { image: "/images/placeholders/beyond-clubs.jpg", href: "/life-at-jola#clubs" },
-  { image: "/images/placeholders/beyond-leadership.jpg", href: "/life-at-jola#clubs" },
-  { image: "/images/placeholders/beyond-community.jpg", href: "/life-at-jola#campus" },
+  { image: "/images/middle-school/middle-school-03.jpeg", href: "/life-at-jola#sports" },
+  { image: "/images/elementary/elementary-23.jpeg", href: "/life-at-jola#arts" },
+  { image: "/images/high-school/high-school-15.jpeg", href: "/life-at-jola#music" },
+  { image: "/images/middle-school/middle-school-08.jpeg", href: "/life-at-jola#clubs" },
+  { image: "/images/high-school/high-school-09.jpeg", href: "/life-at-jola#clubs" },
+  { image: "/images/early-childhood/early-childhood-13.jpeg", href: "/life-at-jola#campus" },
 ] as const;
 
 export async function Beyond() {

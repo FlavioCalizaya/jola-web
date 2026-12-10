@@ -19,7 +19,7 @@ export async function ChallengingMinds() {
         <Reveal className="relative">
           <div className="absolute -left-5 -top-5 hidden h-full w-full border border-gold/40 lg:block" />
           <Photo
-            src="/images/placeholders/minds.jpg"
+            src="/images/elementary/elementary-08.jpeg"
             alt={t("alt")}
             className="relative aspect-[4/5] w-full"
             sizes="(max-width: 1024px) 100vw, 44vw"

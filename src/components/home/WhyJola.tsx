@@ -10,32 +10,32 @@ import { SectionHeading } from "../ui/SectionHeading";
 
 const cardMeta = [
   {
-    image: "/images/placeholders/why-bilingual.jpg",
+    image: "/images/elementary/elementary-06.jpeg",
     href: academicHref("english"),
     number: "01",
   },
   {
-    image: "/images/placeholders/why-small-classes.jpg",
+    image: "/images/early-childhood/early-childhood-07.jpeg",
     href: academicHref("smallClasses"),
     number: "02",
   },
   {
-    image: "/images/placeholders/why-steam.jpg",
+    image: "/images/steam/steam-03.jpeg",
     href: academicHref("steam"),
     number: "03",
   },
   {
-    image: "/images/placeholders/why-technology.jpg",
+    image: "/images/technology/technology-04.jpeg",
     href: academicHref("technology"),
     number: "04",
   },
   {
-    image: "/images/placeholders/why-personalized.jpg",
+    image: "/images/middle-school/middle-school-07.jpeg",
     href: "/about#philosophy",
     number: "05",
   },
   {
-    image: "/images/placeholders/why-character.jpg",
+    image: "/images/high-school/high-school-14.jpeg",
     href: "/about#values",
     number: "06",
   },

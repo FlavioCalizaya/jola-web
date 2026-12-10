@@ -6,7 +6,6 @@ import { notFound } from "next/navigation";
 
 import { PageCta } from "@/components/shared/PageCta";
 import { PageHero } from "@/components/ui/PageHero";
-import { PendingNotice } from "@/components/ui/PendingNotice";
 import { Reveal } from "@/components/ui/Reveal";
 import { Link } from "@/i18n/navigation";
 import { absoluteUrl } from "@/lib/site";
@@ -110,11 +109,6 @@ export default async function StoryPage({
               </time>
             </>
           )}
-          {story.isDemo && (
-            <span className="rounded-full border border-gold/60 px-2.5 py-1 text-[0.52rem] text-gold-soft">
-              {home("demoLabel")}
-            </span>
-          )}
         </div>
       </PageHero>
 
@@ -133,16 +127,6 @@ export default async function StoryPage({
                 ))}
               </div>
             </Reveal>
-
-            {story.isDemo && (
-              <Reveal delay={0.08}>
-                <PendingNotice
-                  title={t("article.demoTitle")}
-                  body={t("article.demoBody")}
-                  className="mt-10"
-                />
-              </Reveal>
-            )}
 
             <Reveal delay={0.1}>
               <div className="mt-12 border-t border-navy/10 pt-7">
@@ -189,7 +173,7 @@ export default async function StoryPage({
         title={t("article.relatedCta")}
         body={t("hero.description")}
         ctaLabel={common("bookVisit")}
-        image="/images/placeholders/stories-hero.jpg"
+        image="/images/elementary/elementary-20.jpeg"
         imageAlt={t("hero.alt")}
         eyebrow={t("hero.eyebrow")}
       />

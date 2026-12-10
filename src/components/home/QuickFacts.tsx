@@ -56,9 +56,6 @@ export async function QuickFacts() {
             </Reveal>
           ))}
         </dl>
-        <p className="border-t border-white/10 py-3 text-center text-[0.62rem] leading-relaxed text-white/35">
-          {t("footnote")}
-        </p>
       </div>
     </section>
   );

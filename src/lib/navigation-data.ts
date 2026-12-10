@@ -110,8 +110,24 @@ export const footerColumns = [
 ] as const;
 
 export const academicLevels = [
-  { key: "earlyYears", anchor: "early-years", image: "/images/placeholders/journey-early-years.jpg" },
-  { key: "elementary", anchor: "elementary", image: "/images/placeholders/journey-elementary.jpg" },
-  { key: "middleSchool", anchor: "middle-school", image: "/images/placeholders/journey-middle.jpg" },
-  { key: "highSchool", anchor: "high-school", image: "/images/placeholders/journey-high.jpg" },
+  {
+    key: "earlyYears",
+    anchor: "early-years",
+    image: "/images/early-childhood/early-childhood-06.jpeg",
+  },
+  {
+    key: "elementary",
+    anchor: "elementary",
+    image: "/images/elementary/elementary-19.jpeg",
+  },
+  {
+    key: "middleSchool",
+    anchor: "middle-school",
+    image: "/images/middle-school/middle-school-07.jpeg",
+  },
+  {
+    key: "highSchool",
+    anchor: "high-school",
+    image: "/images/high-school/high-school-08.jpeg",
+  },
 ] as const;

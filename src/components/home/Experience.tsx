@@ -8,12 +8,12 @@ import { Photo } from "../ui/Photo";
 import { Reveal } from "../ui/Reveal";
 
 const experienceMeta = [
-  { image: "/images/placeholders/experience-science.jpg", href: academicHref("steam") },
-  { image: "/images/placeholders/experience-robotics.jpg", href: academicHref("technology") },
-  { image: "/images/placeholders/experience-arts.jpg", href: "/life-at-jola#arts" },
-  { image: "/images/placeholders/experience-music.jpg", href: "/life-at-jola#music" },
-  { image: "/images/placeholders/experience-sports.jpg", href: "/life-at-jola#sports" },
-  { image: "/images/placeholders/experience-equestrian.jpg", href: "/life-at-jola#equestrian" },
+  { image: "/images/steam/steam-03.jpeg", href: academicHref("steam") },
+  { image: "/images/technology/technology-04.jpeg", href: academicHref("technology") },
+  { image: "/images/elementary/elementary-09.jpeg", href: "/life-at-jola#arts" },
+  { image: "/images/high-school/high-school-13.jpeg", href: "/life-at-jola#music" },
+  { image: "/images/middle-school/middle-school-01.jpeg", href: "/life-at-jola#sports" },
+  { image: "/images/middle-school/middle-school-16.jpeg", href: "/life-at-jola#equestrian" },
 ] as const;
 
 export async function Experience() {

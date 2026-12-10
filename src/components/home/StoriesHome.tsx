@@ -12,7 +12,6 @@ import { Reveal } from "../ui/Reveal";
 export async function StoriesHome({ locale }: { locale: Locale }) {
   const t = await getTranslations("Home.Stories");
   const stories = await getPublishedStories(locale, 3);
-  const hasDemo = stories.some((story) => story.isDemo);
 
   return (
     <section className="bg-cream py-24 lg:py-32" id="stories">
@@ -64,11 +63,6 @@ export async function StoriesHome({ locale }: { locale: Locale }) {
                       {story.category && (
                         <span className="text-teal-deep">{story.category}</span>
                       )}
-                      {story.isDemo && (
-                        <span className="rounded-full border border-gold/60 px-2 py-0.5 text-[0.5rem] text-gold">
-                          {t("demoLabel")}
-                        </span>
-                      )}
                       {story.publishedAt && (
                         <time
                           dateTime={story.publishedAt}
@@ -99,11 +93,6 @@ export async function StoriesHome({ locale }: { locale: Locale }) {
           </div>
         )}
 
-        {hasDemo && (
-          <p className="mt-10 border-l-2 border-gold pl-4 text-xs leading-relaxed text-ink-soft/70">
-            {t("demoNote")}
-          </p>
-        )}
       </div>
     </section>
   );

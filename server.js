@@ -4,6 +4,7 @@
  * Phusion Passenger starts this file and expects the app to listen on the
  * port given in process.env.PORT. It is not used for `next dev` or Vercel.
  */
+/* eslint-disable @typescript-eslint/no-require-imports */
 const http = require("node:http");
 const next = require("next");
 

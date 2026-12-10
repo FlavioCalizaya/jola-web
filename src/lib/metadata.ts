@@ -28,11 +28,46 @@ export async function buildPageMetadata({
     routing.locales.map((item) => [item, item === locale ? localizedPath : `/${item}${path}`]),
   );
 
+  const keywords =
+    locale === "es"
+      ? [
+          "jolaschool",
+          "JOLA School",
+          "JOLA",
+          "colegio bilingüe Cochabamba",
+          "colegio Tiquipaya",
+          "mejor colegio Cochabamba",
+          "educación bilingüe Bolivia",
+          "colegio privado Cochabamba",
+          "pre-inscripción colegio Cochabamba",
+          "Early Years",
+          "High School Bolivia",
+        ]
+      : [
+          "jolaschool",
+          "JOLA School",
+          "JOLA",
+          "bilingual school Cochabamba",
+          "school in Tiquipaya",
+          "best school Cochabamba",
+          "bilingual education Bolivia",
+          "private school Cochabamba",
+          "school admissions Cochabamba",
+          "Early Years",
+          "High School Bolivia",
+        ];
+
   return {
     // The root layout's title template does not apply to the locale home page
     // because page and layout share the same route segment.
     title: path === "" ? `${siteConfig.name} — ${title}` : title,
     description,
+    keywords,
+    category: "education",
+    applicationName: siteConfig.name,
+    authors: [{ name: siteConfig.name, url: siteConfig.url }],
+    creator: siteConfig.name,
+    publisher: siteConfig.name,
     alternates: {
       canonical: localizedPath,
       languages,
