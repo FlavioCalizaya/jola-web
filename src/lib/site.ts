@@ -11,8 +11,8 @@ const rawSiteUrl =
 const defaultAddress =
   "Calle Santiaguilla casi Cuba, Tiquipaya, Cochabamba, Bolivia";
 const defaultPhone = "+591 75472182";
-const defaultContactEmail = "infojola@jolaschool.org";
-const defaultAdmissionsEmail = "admisiones@jolaschool.org";
+const defaultContactEmail = "admissions@jolaschool.edu.bo";
+const defaultAdmissionsEmail = "admissions@jolaschool.edu.bo";
 const defaultWhatsapp = "59175472182";
 const defaultCoordinates = {
   latitude: -17.350246,
