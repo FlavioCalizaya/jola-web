@@ -61,6 +61,7 @@ export function PreInscriptionForm() {
       heardAbout: t("errors.heardAbout"),
       guardianName: t("errors.guardianName"),
       phone: t("errors.phone"),
+      guardianEmail: t("errors.guardianEmail"),
       consent: t("errors.consent"),
       tooLong: t("errors.tooLong"),
     }),
