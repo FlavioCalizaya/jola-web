@@ -63,7 +63,9 @@
       "music": "Music",
       "clubs": "Clubs",
       "equestrian": "Equestrian",
-      "stallions": "Stallions"
+      "stallions": "Stallions",
+      "seguimiento": "Virtual Agenda",
+      "catering": "Catering"
     },
     "admissionsMenu": {
       "process": "Process",

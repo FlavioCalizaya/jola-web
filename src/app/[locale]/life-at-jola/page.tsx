@@ -19,7 +19,6 @@ const experienceMeta = [
   { image: "/images/elementary/elementary-09.jpeg", anchor: "arts" },
   { image: "/images/high-school/high-school-13.jpeg", anchor: "music" },
   { image: "/images/middle-school/middle-school-01.jpeg", anchor: "sports" },
-  { image: "/images/middle-school/middle-school-16.jpeg", anchor: "equestrian" },
 ] as const;
 
 const beyondMeta = [
@@ -71,12 +70,15 @@ export default async function LifePage({
   const admissions = await getTranslations("Admissions");
   const common = await getTranslations("Common");
 
-  const experienceItems = homeExperience.raw("items") as Array<{
-    key: string;
-    title: string;
-    tagline: string;
-    alt: string;
-  }>;
+  // The equestrian card is only shown on the homepage.
+  const experienceItems = (
+    homeExperience.raw("items") as Array<{
+      key: string;
+      title: string;
+      tagline: string;
+      alt: string;
+    }>
+  ).filter((item) => item.key !== "equestrian");
   const beyondItems = homeBeyond.raw("items") as Array<{
     key: string;
     title: string;

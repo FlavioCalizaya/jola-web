@@ -45,7 +45,7 @@ export const primaryNav: PrimaryNavItem[] = [
       { key: "music", href: "/life-at-jola#music" },
       { key: "clubs", href: "/life-at-jola#clubs" },
       { key: "stallions", href: "/life-at-jola#stallions" },
-      { key: "seguimiento", title: "Agenda de seguimiento estudiantil", href: "https://seguimiento.jolaschool.edu.bo" },
+      { key: "seguimiento", title: "Virtual Agenda", href: "https://seguimiento.jolaschool.edu.bo" },
       { key: "catering", title: "Catering", href: "https://catering.jolaschool.edu.bo" },
     ],
   },
