@@ -31,7 +31,6 @@ export type HeroLabels = {
   region: string;
   scroll: string;
   trust: string;
-  mascot: string;
   of: string;
   previous: string;
   next: string;
@@ -250,21 +249,7 @@ export function HeroSlider({
             </p>
           </motion.div>
 
-          <div className="hidden flex-col items-end gap-4 lg:flex">
-            <div className="jola-float flex items-center gap-3 rounded-full border border-navy/10 bg-white py-2 pl-2 pr-5 shadow-[0_24px_50px_-24px_rgba(2,27,85,0.45)]">
-              <span className="grid size-16 shrink-0 place-items-center rounded-full bg-white">
-                <Image
-                  src="/images/site/cabeza.png"
-                  alt=""
-                  width={1168}
-                  height={668}
-                  className="h-12 w-auto"
-                />
-              </span>
-              <span className="font-display text-xl italic leading-none text-navy">
-                {labels.mascot}
-              </span>
-            </div>
+          <div className="hidden flex-col items-end lg:flex">
             <p
               aria-hidden="true"
               className="font-sans text-[0.62rem] font-bold tracking-[0.28em] text-navy/55"

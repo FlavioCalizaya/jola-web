@@ -50,7 +50,6 @@ export async function Hero() {
         region: t("region"),
         scroll: t("scroll"),
         trust: t("trust"),
-        mascot: t("mascot"),
         of: t("of"),
         previous: t("previous"),
         next: t("next"),
