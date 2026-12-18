@@ -18,7 +18,7 @@ export async function Stallions({ showCta = true }: { showCta?: boolean }) {
       <div className="grid lg:grid-cols-2">
         <Reveal className="relative min-h-[24rem] lg:min-h-[38rem]">
           <Photo
-            src="/images/high-school/high-school-16.jpeg"
+            src="/images/home-campus/stallions.jpeg"
             alt={t("alt")}
             className="absolute inset-0 h-full w-full"
             sizes="(max-width: 1024px) 100vw, 50vw"

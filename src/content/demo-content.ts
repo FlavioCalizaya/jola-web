@@ -29,9 +29,9 @@ export type DemoTestimonial = {
 };
 
 const storyImages = {
-  learning: "/images/steam/steam-03.jpeg",
-  moments: "/images/elementary/elementary-20.jpeg",
-  stallions: "/images/high-school/high-school-13.jpeg",
+  learning: "/images/stories/learning-in-action.jpeg",
+  moments: "/images/stories/jola-moments.jpeg",
+  stallions: "/images/stories/meet-our-stallions.jpeg",
 };
 
 export const demoStories: DemoStory[] = [

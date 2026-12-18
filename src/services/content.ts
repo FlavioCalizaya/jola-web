@@ -40,6 +40,14 @@ export type PublicTestimonial = {
   isDemo: boolean;
 };
 
+/** Starter stories always use the image defined in code, even when seeded. */
+function storyImage(story: { slug: string; image: string; isDemo: boolean }) {
+  if (!story.isDemo) return story.image;
+  return (
+    demoStories.find((demo) => demo.slug === story.slug)?.image ?? story.image
+  );
+}
+
 function demoStorySummaries(locale: string): StorySummary[] {
   return demoStories
     .filter((story) => story.locale === locale)
@@ -85,6 +93,7 @@ export async function getPublishedStories(
 
     return stories.map((story) => ({
       ...story,
+      image: storyImage(story),
       publishedAt: story.publishedAt?.toISOString() ?? null,
     }));
   } catch (error) {
@@ -109,7 +118,7 @@ export async function getStoryBySlug(
         slug: story.slug,
         excerpt: story.excerpt,
         content: story.content,
-        image: story.image,
+        image: storyImage(story),
         category: story.category,
         locale: story.locale,
         publishedAt: story.publishedAt?.toISOString() ?? null,
