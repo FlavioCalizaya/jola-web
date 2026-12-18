@@ -12,10 +12,10 @@ export async function DayAtJola() {
 
   return (
     <section className="bg-cream py-24 lg:py-32" id="a-day-at-jola">
-      <div className="shell grid gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+      <div className="shell grid gap-14 lg:grid-cols-2 lg:gap-20">
         <Reveal className="lg:sticky lg:top-32 lg:self-start">
           <p className="eyebrow text-teal-deep">{t("eyebrow")}</p>
-          <h2 className="display-lg mt-5 max-w-md text-navy">{t("title")}</h2>
+          <h2 className="display-md mt-5 text-navy">{t("title")}</h2>
           <p className="body-lg mt-6 max-w-sm text-ink-soft">{t("intro")}</p>
           <p className="mt-10 max-w-sm font-display text-xl italic leading-snug text-teal-deep">
             {t("closing")}
