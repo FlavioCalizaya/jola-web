@@ -9,11 +9,11 @@ import { Photo } from "../ui/Photo";
 import { Reveal } from "../ui/Reveal";
 
 const experienceMeta = [
-  { image: "/images/steam/steam-03.jpeg", href: academicHref("steam") },
-  { image: "/images/technology/technology-04.jpeg", href: academicHref("technology") },
-  { image: "/images/elementary/elementary-09.jpeg", href: "/life-at-jola#arts" },
-  { image: "/images/high-school/high-school-13.jpeg", href: "/life-at-jola#music" },
-  { image: "/images/middle-school/middle-school-01.jpeg", href: "/life-at-jola#sports" },
+  { image: "/images/experience/science.jpeg", href: academicHref("steam") },
+  { image: "/images/experience/robotics.jpeg", href: academicHref("technology") },
+  { image: "/images/experience/arts.jpeg", href: "/life-at-jola#arts" },
+  { image: "/images/experience/music.jpeg", href: "/life-at-jola#music" },
+  { image: "/images/experience/sports.jpeg", href: "/life-at-jola#sports" },
 ] as const;
 
 export async function Experience() {
