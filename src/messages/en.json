@@ -152,6 +152,10 @@
       "title": "Life at JOLA",
       "description": "Campus, sports, arts, music, clubs and the JOLA Stallions: discover life beyond the classroom at JOLA School."
     },
+    "clubs": {
+      "title": "Clubs",
+      "description": "Discover the clubs at JOLA School: games, robotics, music, journalism, art, dance and drama."
+    },
     "admissions": {
       "title": "Admissions",
       "description": "Discover the JOLA admissions journey: discover, visit, apply and join the school community in Cochabamba, Bolivia."
@@ -840,6 +844,53 @@
         "Support matched to each learner"
       ]
     }
+  },
+  "Clubs": {
+    "hero": {
+      "eyebrow": "Life at JOLA",
+      "pageLabel": "Clubs",
+      "title": "DISCOVER YOUR INTERESTS",
+      "description": "Find your passion, develop your talents and share them with friends in our clubs.",
+      "alt": "JOLA students sharing time together"
+    },
+    "logoAlt": "{name} logo",
+    "items": [
+      {
+        "key": "mafiqui",
+        "title": "Mafiqui Club",
+        "description": "Card and board games to think, plan and have fun with friends."
+      },
+      {
+        "key": "robotics",
+        "title": "Robotics Club",
+        "description": "Design, build and program robots while solving real challenges."
+      },
+      {
+        "key": "music",
+        "title": "Music Club",
+        "description": "Play instruments, discover new sounds and make music together."
+      },
+      {
+        "key": "journalism",
+        "title": "Journalism Club",
+        "description": "Research, interview and tell the stories of our school."
+      },
+      {
+        "key": "art",
+        "title": "Art Club",
+        "description": "Draw, paint and express ideas through color and creativity."
+      },
+      {
+        "key": "dance",
+        "title": "Dance Club",
+        "description": "Move, express yourself and gain confidence through dance."
+      },
+      {
+        "key": "drama",
+        "title": "Drama Club",
+        "description": "Act, imagine and bring characters to life on stage."
+      }
+    ]
   },
   "Life": {
     "hero": {

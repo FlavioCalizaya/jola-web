@@ -9,6 +9,11 @@ const staticRoutes = [
   { path: "/about", priority: 0.8, changeFrequency: "yearly" as const },
   { path: "/academics", priority: 0.9, changeFrequency: "yearly" as const },
   { path: "/life-at-jola", priority: 0.8, changeFrequency: "yearly" as const },
+  {
+    path: "/life-at-jola/clubs",
+    priority: 0.7,
+    changeFrequency: "yearly" as const,
+  },
   { path: "/admissions", priority: 0.9, changeFrequency: "yearly" as const },
   {
     path: "/admissions/book-a-visit",

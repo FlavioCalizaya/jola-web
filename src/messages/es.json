@@ -152,6 +152,10 @@
       "title": "Vida en JOLA",
       "description": "Campus, deportes, arte, música, clubes y los JOLA Stallions: descubre la vida más allá del aula en JOLA School."
     },
+    "clubs": {
+      "title": "Clubes",
+      "description": "Conoce los clubes de JOLA School: juegos, robótica, música, periodismo, arte, danza y teatro."
+    },
     "admissions": {
       "title": "Admisiones",
       "description": "Conoce el proceso de admisiones de JOLA: conoce, visita, postula y únete a la comunidad educativa en Cochabamba, Bolivia."
@@ -840,6 +844,53 @@
         "Apoyo adaptado a cada estudiante"
       ]
     }
+  },
+  "Clubs": {
+    "hero": {
+      "eyebrow": "Vida en JOLA",
+      "pageLabel": "Clubes",
+      "title": "DESCUBRE TUS INTERESES",
+      "description": "Encuentra tu pasión, desarrolla tus talentos y compártelos con amigos en nuestros clubes.",
+      "alt": "estudiantes de JOLA compartiendo un momento"
+    },
+    "logoAlt": "Logo de {name}",
+    "items": [
+      {
+        "key": "mafiqui",
+        "title": "Club Mafiqui",
+        "description": "Juegos de cartas y de mesa para pensar, planear y divertirse con amigos."
+      },
+      {
+        "key": "robotics",
+        "title": "Club de Robótica",
+        "description": "Diseña, construye y programa robots mientras resuelves retos reales."
+      },
+      {
+        "key": "music",
+        "title": "Club de Música",
+        "description": "Toca instrumentos, descubre nuevos sonidos y haz música en grupo."
+      },
+      {
+        "key": "journalism",
+        "title": "Club de Periodismo",
+        "description": "Investiga, entrevista y cuenta las historias de nuestro colegio."
+      },
+      {
+        "key": "art",
+        "title": "Club de Arte",
+        "description": "Dibuja, pinta y expresa ideas con color y creatividad."
+      },
+      {
+        "key": "dance",
+        "title": "Club de Danza",
+        "description": "Muévete, exprésate y gana confianza a través del baile."
+      },
+      {
+        "key": "drama",
+        "title": "Club de Teatro",
+        "description": "Actúa, imagina y da vida a personajes en el escenario."
+      }
+    ]
   },
   "Life": {
     "hero": {
