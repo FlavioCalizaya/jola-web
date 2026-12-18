@@ -263,13 +263,13 @@
           "key": "bilingual",
           "title": "Educación bilingüe",
           "description": "El inglés forma parte de la experiencia diaria de aprendizaje de nuestros estudiantes.",
-          "alt": "docente y estudiantes interactuando en inglés"
+          "alt": "estudiantes trabajando juntos con tarjetas"
         },
         {
           "key": "small",
-          "title": "Aulas pequeñas",
+          "title": "Grupos reducidos",
           "description": "Nuestro modelo de aulas pequeñas permite que los profesores conozcan, apoyen y desafíen a cada estudiante.",
-          "alt": "docente trabajando con un grupo pequeño"
+          "alt": "grupo reducido de estudiantes trabajando en clase"
         },
         {
           "key": "steam",
@@ -287,13 +287,13 @@
           "key": "personalized",
           "title": "Atención personalizada",
           "description": "Buscamos comprender las fortalezas, necesidades y formas de aprender de cada estudiante.",
-          "alt": "docente apoyando a un estudiante"
+          "alt": "docente apoyando a una estudiante de forma individual"
         },
         {
           "key": "character",
           "title": "Desarrollo del carácter",
           "description": "El crecimiento académico y el desarrollo del carácter van de la mano.",
-          "alt": "estudiantes colaborando"
+          "alt": "estudiante hablando con un micrófono"
         }
       ]
     },

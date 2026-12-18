@@ -263,13 +263,13 @@
           "key": "bilingual",
           "title": "Bilingual education",
           "description": "English is part of our students' everyday learning experience.",
-          "alt": "teacher and students interacting in English"
+          "alt": "students working together with word cards"
         },
         {
           "key": "small",
-          "title": "Small classrooms",
+          "title": "Reduced class groups",
           "description": "Our small classroom model allows teachers to know, support and challenge every student.",
-          "alt": "teacher working with a small group"
+          "alt": "small group of students working at their desks"
         },
         {
           "key": "steam",
@@ -287,13 +287,13 @@
           "key": "personalized",
           "title": "Personalized attention",
           "description": "We seek to understand each student's strengths, needs and way of learning.",
-          "alt": "teacher helping an individual student"
+          "alt": "teacher helping a student one-on-one"
         },
         {
           "key": "character",
           "title": "Character development",
           "description": "Academic growth and character development go hand in hand.",
-          "alt": "students collaborating"
+          "alt": "student speaking into a microphone"
         }
       ]
     },

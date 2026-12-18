@@ -10,12 +10,12 @@ import { SectionHeading } from "../ui/SectionHeading";
 
 const cardMeta = [
   {
-    image: "/images/elementary/elementary-06.jpeg",
+    image: "/images/why/bilingual-education.jpeg",
     href: academicHref("english"),
     number: "01",
   },
   {
-    image: "/images/early-childhood/early-childhood-07.jpeg",
+    image: "/images/why/reduced-class-groups.jpeg",
     href: academicHref("smallClasses"),
     number: "02",
   },
@@ -30,12 +30,12 @@ const cardMeta = [
     number: "04",
   },
   {
-    image: "/images/middle-school/middle-school-07.jpeg",
+    image: "/images/why/personalized-attention.jpeg",
     href: "/about#philosophy",
     number: "05",
   },
   {
-    image: "/images/high-school/high-school-14.jpeg",
+    image: "/images/why/character-development.jpeg",
     href: "/about#values",
     number: "06",
   },
