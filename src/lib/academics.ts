@@ -64,18 +64,30 @@ export const academicDetailKind: Record<AcademicDetailSlug, AcademicDetailKind> 
 };
 
 export const academicDetailImages: Record<AcademicDetailSlug, string> = {
-  "early-years": "/images/early-childhood/early-childhood-04.jpeg",
+  "early-years": "/images/journey/early-years-wide.jpeg",
   elementary: "/images/elementary/elementary-08.jpeg",
-  "middle-school": "/images/middle-school/middle-school-03.jpeg",
-  "high-school": "/images/high-school/high-school-14.jpeg",
-  english: "/images/elementary/elementary-23.jpeg",
+  "middle-school": "/images/journey/middle-school-wide.jpeg",
+  "high-school": "/images/journey/high-school-wide.jpeg",
+  english: "/images/why/bilingual-education.jpeg",
   mathematics: "/images/middle-school/middle-school-07.jpeg",
-  science: "/images/steam/steam-03.jpeg",
+  science: "/images/home-campus/science.jpeg",
   "social-studies": "/images/high-school/high-school-05.jpeg",
   reading: "/images/early-childhood/early-childhood-05.jpeg",
   steam: "/images/steam/steam-03.jpeg",
   technology: "/images/technology/technology-04.jpeg",
-  arts: "/images/elementary/elementary-09.jpeg",
+  arts: "/images/experience/arts.jpeg",
   "self-society": "/images/middle-school/middle-school-08.jpeg",
-  "small-classes": "/images/early-childhood/early-childhood-12.jpeg",
+  "small-classes": "/images/why/reduced-class-groups.jpeg",
+};
+
+/** Keeps faces visible in the wide page header. Others stay centred. */
+export const academicDetailImagePositions: Partial<
+  Record<AcademicDetailSlug, string>
+> = {
+  "middle-school": "object-top",
+  "high-school": "object-top",
+  english: "object-top",
+  science: "object-top",
+  arts: "object-[center_30%]",
+  "small-classes": "object-top",
 };

@@ -268,7 +268,7 @@
         {
           "key": "small",
           "title": "Reduced class groups",
-          "description": "Our small classroom model allows teachers to know, support and challenge every student.",
+          "description": "Our reduced class groups allow teachers to know, support and challenge every student.",
           "alt": "small group of students working at their desks"
         },
         {
@@ -399,12 +399,12 @@
       ]
     },
     "SmallClasses": {
-      "eyebrow": "Small classes",
-      "titleLine1": "SMALL CLASSES.",
+      "eyebrow": "Reduced class groups",
+      "titleLine1": "REDUCED CLASS GROUPS.",
       "titleLine2": "BIG POSSIBILITIES.",
       "stat": "12",
       "statLabel": "STUDENTS PER CLASSROOM*",
-      "body": "Our small classroom model allows teachers to know their students, understand their learning needs and provide more individualized support.",
+      "body": "Our reduced class groups allow teachers to know their students, understand their learning needs and provide more individualized support.",
       "footnote": "*Class size subject to verification by grade level before publication.",
       "cta": "Discover our approach",
       "alt": "one teacher with a small group of students"
@@ -538,7 +538,7 @@
       "subtitle": "So education should be, too.",
       "cta": "Discover JOLA",
       "pillars": [
-        "Small classes",
+        "Reduced class groups",
         "High expectations",
         "Strong relationships",
         "Bilingual learning",
@@ -663,9 +663,9 @@
       "alt": "technology and innovation"
     },
     "smallClasses": {
-      "title": "SMALL CLASSES",
-      "body": "Our small classroom model allows teachers to know, support and challenge every student.",
-      "cta": "Read about small classes",
+      "title": "REDUCED CLASS GROUPS",
+      "body": "Our reduced class groups allow teachers to know, support and challenge every student.",
+      "cta": "Read about reduced class groups",
       "alt": "a teacher working with a small group of students"
     },
     "cta": {
@@ -830,8 +830,8 @@
       ]
     },
     "small-classes": {
-      "title": "Small Classes",
-      "description": "Small classes help teachers know every student well: how they learn, what challenges them and what helps them thrive.",
+      "title": "Reduced Class Groups",
+      "description": "Reduced class groups help teachers know every student well: how they learn, what challenges them and what helps them thrive.",
       "alt": "a teacher working with a small group",
       "approach": "With fewer students in the room, teachers can notice needs early, adapt lessons and give feedback that helps every child make steady progress.",
       "highlights": [

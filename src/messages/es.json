@@ -268,7 +268,7 @@
         {
           "key": "small",
           "title": "Grupos reducidos",
-          "description": "Nuestro modelo de aulas pequeñas permite que los profesores conozcan, apoyen y desafíen a cada estudiante.",
+          "description": "Nuestros grupos reducidos permiten que los profesores conozcan, apoyen y desafíen a cada estudiante.",
           "alt": "grupo reducido de estudiantes trabajando en clase"
         },
         {
@@ -399,12 +399,12 @@
       ]
     },
     "SmallClasses": {
-      "eyebrow": "Aulas pequeñas",
-      "titleLine1": "AULAS PEQUEÑAS.",
+      "eyebrow": "Grupos reducidos",
+      "titleLine1": "GRUPOS REDUCIDOS.",
       "titleLine2": "GRANDES POSIBILIDADES.",
       "stat": "12",
       "statLabel": "ESTUDIANTES POR AULA*",
-      "body": "Nuestro modelo de aulas pequeñas permite que nuestros profesores conozcan a sus estudiantes, comprendan sus necesidades de aprendizaje y brinden una atención más individualizada.",
+      "body": "Nuestros grupos reducidos permiten que nuestros profesores conozcan a sus estudiantes, comprendan sus necesidades de aprendizaje y brinden una atención más individualizada.",
       "footnote": "*Cifra sujeta a verificación por nivel antes de su publicación.",
       "cta": "Conoce nuestro enfoque",
       "alt": "un docente con un grupo pequeño de estudiantes"
@@ -538,7 +538,7 @@
       "subtitle": "Por eso, la educación también debería serlo.",
       "cta": "Descubre JOLA",
       "pillars": [
-        "Aulas pequeñas",
+        "Grupos reducidos",
         "Altas expectativas",
         "Relaciones sólidas",
         "Aprendizaje bilingüe",
@@ -663,9 +663,9 @@
       "alt": "tecnología e innovación"
     },
     "smallClasses": {
-      "title": "AULAS PEQUEÑAS",
-      "body": "Nuestro modelo de aulas pequeñas permite que los profesores conozcan, apoyen y desafíen a cada estudiante.",
-      "cta": "Conoce las aulas pequeñas",
+      "title": "GRUPOS REDUCIDOS",
+      "body": "Nuestros grupos reducidos permiten que los profesores conozcan, apoyen y desafíen a cada estudiante.",
+      "cta": "Conoce los grupos reducidos",
       "alt": "un docente trabajando con un grupo pequeño de estudiantes"
     },
     "cta": {
@@ -830,8 +830,8 @@
       ]
     },
     "small-classes": {
-      "title": "Aulas pequeñas",
-      "description": "Las aulas pequeñas permiten que los docentes conozcan bien a cada estudiante: cómo aprende, qué lo desafía y qué lo ayuda a crecer.",
+      "title": "Grupos reducidos",
+      "description": "Los grupos reducidos permiten que los docentes conozcan bien a cada estudiante: cómo aprende, qué lo desafía y qué lo ayuda a crecer.",
       "alt": "un docente trabajando con un grupo pequeño",
       "approach": "Con menos estudiantes en el aula, los docentes pueden detectar las necesidades a tiempo, adaptar las clases y dar una retroalimentación que ayude a cada niño a progresar de forma constante.",
       "highlights": [

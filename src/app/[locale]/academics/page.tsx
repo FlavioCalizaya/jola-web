@@ -15,10 +15,10 @@ import { routing, type Locale } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 
 const levelImages = [
-  "/images/early-childhood/early-childhood-03.jpeg",
+  "/images/journey/early-years-wide.jpeg",
   "/images/elementary/elementary-03.jpeg",
-  "/images/middle-school/middle-school-03.jpeg",
-  "/images/high-school/high-school-13.jpeg",
+  "/images/journey/middle-school-wide.jpeg",
+  "/images/journey/high-school-wide.jpeg",
 ] as const;
 
 const levelAnchors = [
@@ -32,7 +32,7 @@ const pillars = [
   {
     key: "english",
     anchor: "english",
-    image: "/images/elementary/elementary-06.jpeg",
+    image: "/images/why/bilingual-education.jpeg",
   },
   {
     key: "steam",
@@ -47,7 +47,7 @@ const pillars = [
   {
     key: "smallClasses",
     anchor: "small-classes",
-    image: "/images/early-childhood/early-childhood-07.jpeg",
+    image: "/images/why/reduced-class-groups.jpeg",
   },
 ] as const;
 

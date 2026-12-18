@@ -11,6 +11,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import {
+  academicDetailImagePositions,
   academicDetailImages,
   academicDetailKind,
   academicDetailSlugs,
@@ -98,6 +99,7 @@ export default async function AcademicDetailPage({ params }: PageProps) {
         title={title}
         description={description}
         image={image}
+        imagePosition={academicDetailImagePositions[slug]}
         alt={alt}
         pageLabel={title}
       >

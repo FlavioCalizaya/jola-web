@@ -1,4 +1,5 @@
 import { Link } from "@/i18n/navigation";
+import { cn } from "@/lib/utils";
 
 import { Photo } from "./Photo";
 
@@ -10,6 +11,7 @@ export function PageHero({
   alt,
   children,
   pageLabel,
+  imagePosition,
 }: {
   eyebrow: string;
   title: string;
@@ -18,6 +20,8 @@ export function PageHero({
   alt: string;
   children?: React.ReactNode;
   pageLabel: string;
+  /** Optional object-position class, for photos whose subject is off-centre. */
+  imagePosition?: string;
 }) {
   return (
     <section className="relative isolate flex min-h-[52svh] items-end overflow-hidden bg-cream pb-14 pt-32 text-ink sm:min-h-[58svh] lg:pb-20 lg:pt-40">
@@ -27,7 +31,7 @@ export function PageHero({
         priority
         sizes="100vw"
         className="absolute inset-0 -z-20 h-full w-full"
-        imageClassName="object-cover"
+        imageClassName={cn("object-cover", imagePosition)}
       />
       <div
         aria-hidden="true"
