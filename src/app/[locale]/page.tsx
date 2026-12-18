@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 
 import { AcademicsHome } from "@/components/home/AcademicsHome";
 import { AdmissionsSection } from "@/components/home/AdmissionsSection";
-import { Beyond } from "@/components/home/Beyond";
 import { Campus } from "@/components/home/Campus";
 import { ChallengingMinds } from "@/components/home/ChallengingMinds";
 import { DayAtJola } from "@/components/home/DayAtJola";
@@ -145,7 +144,6 @@ export default async function HomePage({
       <Experience />
       <SmallClasses />
       <AcademicsHome />
-      <Beyond />
       <Values />
       <DayAtJola />
       <Campus />
