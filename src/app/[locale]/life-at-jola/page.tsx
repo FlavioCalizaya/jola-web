@@ -11,6 +11,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Link } from "@/i18n/navigation";
 import { buildPageMetadata } from "@/lib/metadata";
+import { cn } from "@/lib/utils";
 import { routing, type Locale } from "@/i18n/routing";
 
 const experienceMeta = [
@@ -70,15 +71,12 @@ export default async function LifePage({
   const admissions = await getTranslations("Admissions");
   const common = await getTranslations("Common");
 
-  // The equestrian card is only shown on the homepage.
-  const experienceItems = (
-    homeExperience.raw("items") as Array<{
-      key: string;
-      title: string;
-      tagline: string;
-      alt: string;
-    }>
-  ).filter((item) => item.key !== "equestrian");
+  const experienceItems = homeExperience.raw("items") as Array<{
+    key: string;
+    title: string;
+    tagline: string;
+    alt: string;
+  }>;
   const beyondItems = homeBeyond.raw("items") as Array<{
     key: string;
     title: string;
@@ -118,7 +116,7 @@ export default async function LifePage({
             />
           </Reveal>
 
-          <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
             {experienceItems.map((item, index) => {
               const meta = experienceMeta[index];
               return (
@@ -126,14 +124,22 @@ export default async function LifePage({
                   key={item.key}
                   as="article"
                   delay={(index % 3) * 0.06}
-                  className="group scroll-mt-28"
+                  className={cn(
+                    "group scroll-mt-28",
+                    index < 3 ? "lg:col-span-2" : "lg:col-span-3",
+                    index === 4 && "sm:col-span-2",
+                  )}
                 >
                   <div id={meta.anchor} className="relative overflow-hidden">
                     <Photo
                       src={meta.image}
                       alt={item.alt}
-                      className="aspect-[4/3] w-full"
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className={cn(
+                        "aspect-[4/3] w-full",
+                        index === 4 && "sm:aspect-[8/3]",
+                        index > 2 && "lg:aspect-[2/1]",
+                      )}
+                      sizes="(max-width: 640px) 100vw, 50vw"
                       imageClassName="transition-transform duration-[1100ms] group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/90 via-navy-deep/15 to-transparent" />

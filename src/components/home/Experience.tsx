@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 
 import { Link } from "@/i18n/navigation";
 import { academicHref } from "@/lib/academics";
+import { cn } from "@/lib/utils";
 
 import { Photo } from "../ui/Photo";
 import { Reveal } from "../ui/Reveal";
@@ -13,7 +14,6 @@ const experienceMeta = [
   { image: "/images/elementary/elementary-09.jpeg", href: "/life-at-jola#arts" },
   { image: "/images/high-school/high-school-13.jpeg", href: "/life-at-jola#music" },
   { image: "/images/middle-school/middle-school-01.jpeg", href: "/life-at-jola#sports" },
-  { image: "/images/middle-school/middle-school-16.jpeg", href: "/life-at-jola#equestrian" },
 ] as const;
 
 export async function Experience() {
@@ -62,7 +62,7 @@ export async function Experience() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
           {items.map((item, index) => {
             const meta = experienceMeta[index];
             return (
@@ -70,15 +70,23 @@ export async function Experience() {
                 key={item.key}
                 as="article"
                 delay={(index % 3) * 0.07}
-                className="group"
+                className={cn(
+                  "group",
+                  index < 3 ? "lg:col-span-2" : "lg:col-span-3",
+                  index === 4 && "sm:col-span-2",
+                )}
               >
                 <Link href={meta.href} className="block">
                   <div className="relative overflow-hidden">
                     <Photo
                       src={meta.image}
                       alt={item.alt}
-                      className="aspect-[4/3] w-full"
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className={cn(
+                        "aspect-[4/3] w-full",
+                        index === 4 && "sm:aspect-[8/3]",
+                        index > 2 && "lg:aspect-[2/1]",
+                      )}
+                      sizes="(max-width: 640px) 100vw, 50vw"
                       imageClassName="transition-transform duration-[1100ms] group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/90 via-navy-deep/10 to-transparent" />

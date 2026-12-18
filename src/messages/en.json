@@ -62,7 +62,6 @@
       "arts": "Arts",
       "music": "Music",
       "clubs": "Clubs",
-      "equestrian": "Equestrian",
       "stallions": "Stallions",
       "seguimiento": "Virtual Agenda",
       "catering": "Catering"
@@ -108,7 +107,6 @@
           "arts": "Arts",
           "music": "Music",
           "clubs": "Clubs",
-          "equestrian": "Equestrian",
           "stallions": "Stallions"
         }
       },
@@ -152,7 +150,7 @@
     },
     "life": {
       "title": "Life at JOLA",
-      "description": "Campus, sports, arts, music, clubs, equestrian and the JOLA Stallions: discover life beyond the classroom at JOLA School."
+      "description": "Campus, sports, arts, music, clubs and the JOLA Stallions: discover life beyond the classroom at JOLA School."
     },
     "admissions": {
       "title": "Admissions",
@@ -226,32 +224,22 @@
     "Explore": {
       "eyebrow": "Explore JOLA",
       "title": "THREE DOORS TO BEGIN",
-      "intro": "Choose where to start: the first years, the school journey or admissions. Each door opens a little piece of JOLA.",
-      "hint": "Hover or tap to discover",
-      "flipHint": "Tap to discover",
-      "flipLabel": "Discover {title}",
-      "closeLabel": "Back to card",
+      "intro": "Choose where to start: the first years, the school journey or the final chapter. Each door opens a little piece of JOLA.",
       "items": [
         {
           "kicker": "Pre-Kínder & Kínder",
           "title": "Little explorers",
-          "description": "Play, language and curiosity in a warm environment where every first step is celebrated.",
-          "cta": "Meet Early Years",
-          "alt": "JOLA students exploring with tablets in class"
+          "alt": "JOLA children in traditional costumes dancing on stage"
         },
         {
-          "kicker": "1st–9th Grade",
+          "kicker": "1st–8th Grade",
           "title": "Minds that grow",
-          "description": "Strong foundations, projects, technology and close guidance so students learn with confidence.",
-          "cta": "Explore levels",
-          "alt": "JOLA students working together in class"
+          "alt": "JOLA students drawing together at a table"
         },
         {
-          "kicker": "Admissions",
-          "title": "Your place at JOLA",
-          "description": "Visit the campus, talk with our team and discover how to begin the journey.",
-          "cta": "See admissions",
-          "alt": "JOLA students on the campus stairs"
+          "kicker": "9th–12th Grade",
+          "title": "Final chapter",
+          "alt": "JOLA students listening to a presentation in class"
         }
       ]
     },
@@ -357,7 +345,7 @@
         {
           "key": "middleSchool",
           "title": "Middle School",
-          "grades": "7th–9th Grade",
+          "grades": "7th–8th Grade",
           "description": "Discovering who I am. Students develop deeper thinking, responsibility, independence and self-awareness.",
           "cta": "Explore Middle School",
           "alt": "Middle School students"
@@ -365,7 +353,7 @@
         {
           "key": "highSchool",
           "title": "High School",
-          "grades": "10th–12th Grade",
+          "grades": "9th–12th Grade",
           "description": "Preparing for what comes next. Students strengthen academic skills, leadership, independence and readiness for university and beyond.",
           "cta": "Explore High School",
           "alt": "High School students"
@@ -407,12 +395,6 @@
           "title": "Sports",
           "tagline": "Challenge. Persevere. Achieve.",
           "alt": "JOLA sports activities"
-        },
-        {
-          "key": "equestrian",
-          "title": "Equestrian",
-          "tagline": "Discipline. Confidence. Connection.",
-          "alt": "JOLA equestrian programme"
         }
       ]
     },
@@ -863,7 +845,7 @@
     "hero": {
       "eyebrow": "Life at JOLA",
       "title": "MORE THAN A CLASSROOM",
-      "description": "What students experience beyond lessons: campus, sport, art, music, clubs, equestrian and the Stallion spirit.",
+      "description": "What students experience beyond lessons: campus, sport, art, music, clubs and the Stallion spirit.",
       "alt": "student life at JOLA"
     },
     "experience": {
@@ -1036,8 +1018,8 @@
     "gradeOptions": {
       "earlyYears": "Early Years (Pre-Kínder & Kínder)",
       "elementary": "Elementary (1st–6th Grade)",
-      "middleSchool": "Middle School (7th–9th Grade)",
-      "highSchool": "High School (10th–12th Grade)",
+      "middleSchool": "Middle School (7th–8th Grade)",
+      "highSchool": "High School (9th–12th Grade)",
       "notSure": "Not sure yet"
     },
     "timeOptions": {

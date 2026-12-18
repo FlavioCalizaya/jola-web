@@ -96,7 +96,6 @@ export const footerColumns = [
       { key: "arts", href: "/life-at-jola#arts" },
       { key: "music", href: "/life-at-jola#music" },
       { key: "clubs", href: "/life-at-jola#clubs" },
-      { key: "equestrian", href: "/life-at-jola#equestrian" },
       { key: "stallions", href: "/life-at-jola#stallions" },
     ],
   },
